@@ -85541,6 +85541,63 @@
     "slug": "adultos",
     "products": [
       {
+        "id": "marin-kitagawa-statue-mx2ih9qp",
+        "n": "Marin Kitagawa Statue",
+        "i": "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/ee347804b06367b2317bc2a281195aab.jpg?v=1794220521",
+        "franquicia": "Anime",
+        "marca": "BBpink x RUA RUA",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3400",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/ee347804b06367b2317bc2a281195aab.jpg?v=1794220521",
+          "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/2026-11-09_181009_105__72167.webp?v=1794220521",
+          "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/2026-11-09_181011_411__41703.jpg?v=1794220522",
+          "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/2026-11-09_181006_875__27959.jpg?v=1794220522",
+          "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/2026-11-09_181013_289__82120.webp?v=1794220521"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua premium de Marin Kitagawa en pose dinámica sobre una pelota de ejercicio rosa, capturando su carisma en una escena íntima. Pieza limitada a 188 unidades con acabados de alta calidad y detalles meticulosos. Decoración ideal para coleccionistas de figuras premium de anime."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 30 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Profundidad: 14 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Ancho: 16 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 188 piezas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Figura principal"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base/accesorios según especificaciones"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-11-30",
+        "reserva": "680",
+        "entrega": "Q3 2027",
+        "cantidad": "1"
+      },
+      {
         "id": "prinz-eugen-bunny-girl-statue-mww8j4ic",
         "n": "Prinz Eugen Bunny Girl Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4euP-1lcS2IQiacxW0G721795491586745.jpg",
