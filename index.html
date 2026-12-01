@@ -1368,12 +1368,14 @@ var DATA=JSON.parse(document.getElementById("uv-data").textContent);
 // Respaldo en el navegador mientras la tarea programada de GitHub (fin-ofertas.yml) limpia productos.json.
 // Solo actúa hasta el 3 dic para no ocultar ofertas nuevas que se carguen después.
 var BF_OFERTAS_FIN=Date.UTC(2026,11,1,18),BF_GUARD_HASTA=Date.UTC(2026,11,3,6);
+var BF_OVERRIDES={"spider-man-integrated-suit-2":{precio_d:"4500"}};
 function _finOfertas(d){
   var now=Date.now();if(now<BF_OFERTAS_FIN||now>=BF_GUARD_HASTA||!d)return d;
   Object.keys(d).forEach(function(c){((d[c]||{}).products||[]).forEach(function(p){
     if(!p.oferta)return;
     if(p.precio_orig)p.precio=p.precio_orig;
     delete p.precio_orig;p.oferta=false;
+    var o=BF_OVERRIDES[p.id];if(o)Object.keys(o).forEach(function(k){p[k]=o[k];});
   });});
   return d;
 }
