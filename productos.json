@@ -10458,6 +10458,96 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "ultron-1-6-figure-mx51wkkc",
+        "n": "Ultron 1/6 Figure",
+        "i": "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c8f57400.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5000",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c8f57400.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-scale-6b048c7d6be05.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c8fcdf96.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c9024b1a.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c906f356.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c90bbdf5.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c911302c.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c918b0a9.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c92113a4.jpg",
+          "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c928b660.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Ultron resurge como una amenaza imponente en esta figura premium de colección que captura toda la malevolencia del antagonista de VisionQuest. Con una altura de 41 cm, cuerpo especializado en materiales fundidos, pintura metalizada plateada de acabado industrial y un sistema LED que ilumina su cabeza, torso y brazos con luz roja amenazante, esta pieza domina cualquier colección de Marvel. Con 30 puntos de articulación y manos con dedos articulados, es la representación definitiva del inteligencia artificial más peligrosa del MCU."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 41 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: Cuerpo especializado con componentes fundidos, pintura metalizada plateada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Articulaciones: 30 puntos de movimiento"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Sistema LED: Iluminación USB-C en cabeza, torso y brazos (luz roja)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Manos: Dedos completamente articulados"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Peso aproximado: 1.2-1.5 kg (estimado por materiales fundidos)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cabeza articulada con iluminación LED (luz roja, powered por USB-C)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Par de manos con dedos articulados"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Gorro Ushanka (gorro de piel)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Chip JOCASTA"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base temática especializada con logo VisionQuest"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Telón de fondo Mindspace-elevator"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-01",
+        "reserva": "1000",
+        "entrega": "Mar. 2028",
+        "cantidad": "3"
+      },
+      {
         "id": "bane-1-6-figure-mwqj41xu",
         "n": "Bane 1/6 Figure",
         "i": "https://www.sideshow.com/storage/product-images/916327/hot-toys-dc-comics-bane-8-inch-figure-gallery-6b0082493eb7a.jpg",
