@@ -16,6 +16,11 @@ if "--force" not in sys.argv and (now < FIN or now.year != 2026):
     print(f"Fuera de la ventana ({now.isoformat()}); no se cambia nada.")
     sys.exit(0)
 
+# Precios normales que no están en precio_orig (p. ej. versión Deluxe)
+OVERRIDES = {
+    "spider-man-integrated-suit-2": {"precio_d": "4500"},
+}
+
 path = Path(__file__).resolve().parent.parent / "productos.json"
 data = json.loads(path.read_text(encoding="utf-8"))
 n = 0
@@ -26,6 +31,7 @@ for cat in data.values():
         if p.get("precio_orig"):
             p["precio"] = p["precio_orig"]
         p.pop("precio_orig", None)
+        p.update(OVERRIDES.get(p.get("id"), {}))
         p["oferta"] = False
         n += 1
         print(f"- {p.get('n')}: Q{p.get('precio')}")
