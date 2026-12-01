@@ -10458,6 +10458,140 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "loki-artisan-edition-1-6-figure-mx51y33g",
+        "n": "Loki Artisan Edition 1/6 Figure",
+        "i": "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497ae22d18.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4400",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497ae22d18.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-scale-6b0497a1ea5dd.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497ae927f0.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497aed418b.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497af22dcf.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497af651aa.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497afa801a.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497b020390.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497b08c487.jpg",
+          "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497b0d3a0f.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "La figura Loki Artisan Edition 1/6 de Hot Toys captura la esencia del Dios de las Historias en su regreso en Avengers: Doomsday con una precisión cinematográfica incomparable. Presenta un esculpido de cabeza ultra realista con cabello implantado en lana ondulada negra y ojos móviles, vestido impecablemente con el elegante uniforme de la TVA en tonos marrones y azules. Esta edición limitada a 3,000 unidades es un must-have para coleccionistas premium que buscan capturar la sofisticación y misterio del personaje con detalles de alta gama."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 31 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PVC, tela, accesorios diversos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Puntos de articulación: 30"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cabello: Lana implantada negra ondulada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Ojos: Móviles"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 3,000 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Peso aproximado: 600-800 gramos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Abrigo doble pecho marrón"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Camisa azul claro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Corbata gris oscuro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pantalones marrón"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cinturón con hebilla TVA"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Calcetines negros"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Zapatos negros"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 dagas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "10 manos intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Tarjeta de identificación TVA"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Tarjeta de identificación TVA tamaño real"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Computadora TVA"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "TemPad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dispositivo de reinicio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Telón de fondo Timedoor translúcido"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base con logo Avengers: Doomsday"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-01",
+        "reserva": "880",
+        "entrega": "Mar. 2028",
+        "cantidad": "1"
+      },
+      {
         "id": "ultron-1-6-figure-mx51wkkc",
         "n": "Ultron 1/6 Figure",
         "i": "https://www.sideshow.com/storage/product-images/916329/hot-toys-marvel-ultron-sixth-scale-figure-gallery-6b048c8f57400.jpg",
