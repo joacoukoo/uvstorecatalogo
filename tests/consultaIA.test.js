@@ -18,9 +18,10 @@ const toolUse = (id, sql) => ({
 const final = texto => ({ stop_reason: 'end_turn', content: [{ type: 'text', text: texto }] });
 
 // fetch simulado: respuestas de Anthropic en orden y de Supabase en orden
-function simular(anthropic, supabase = []) {
+function simular(anthropic, supabase = [], sesionOk = true) {
   const f = vi.fn(async (url) => {
     if (String(url).startsWith('https://api.anthropic.com')) return json(anthropic.shift());
+    if (String(url).endsWith('/auth/v1/user')) return sesionOk ? json({ id: 'u1' }) : json({ msg: 'invalid JWT' }, 401);
     const r = supabase.shift();
     return r instanceof Response ? r : json(r);
   });
@@ -28,7 +29,7 @@ function simular(anthropic, supabase = []) {
   return f;
 }
 const llamadasAnthropic = f => f.mock.calls.filter(c => String(c[0]).startsWith('https://api.anthropic.com'));
-const llamadasSupabase = f => f.mock.calls.filter(c => !String(c[0]).startsWith('https://api.anthropic.com'));
+const llamadasSupabase = f => f.mock.calls.filter(c => String(c[0]).includes('/rest/v1/rpc/'));
 
 describe('/api/consulta-ia', () => {
   afterEach(() => vi.unstubAllGlobals());
@@ -38,6 +39,13 @@ describe('/api/consulta-ia', () => {
     const res = await onRequestPost({ env: ENV, request: pedido({ mensajes: [{ role: 'user', content: 'hola' }] }, null) });
     expect(res.status).toBe(401);
     expect((await res.json()).error).toMatch(/iniciar sesión/);
+  });
+
+  it('token falso responde 401 sin llamar a la IA', async () => {
+    const f = simular([final('no debería')], [], false);
+    const res = await onRequestPost({ env: ENV, request: pedido({ mensajes: [{ role: 'user', content: 'hola' }] }, 'falso') });
+    expect(res.status).toBe(401);
+    expect(llamadasAnthropic(f).length).toBe(0);
   });
 
   it('sin mensajes responde 400', async () => {

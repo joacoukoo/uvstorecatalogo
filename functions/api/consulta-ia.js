@@ -80,6 +80,14 @@ export async function ejecutarConsulta(sql, token, env = {}) {
   return { ok: true, filas: cuerpo };
 }
 
+// Valida la sesión con Supabase ANTES de llamar a la IA (evita gastar créditos con tokens falsos).
+export async function sesionValida(token, env = {}) {
+  const base = env.SUPABASE_URL || SUPABASE_URL;
+  const key = env.SUPABASE_ANON_KEY || SUPABASE_ANON_KEY;
+  const res = await fetch(`${base}/auth/v1/user`, { headers: { apikey: key, Authorization: 'Bearer ' + token } });
+  return res.ok;
+}
+
 function hoyGuatemala() {
   return new Intl.DateTimeFormat('es-GT', { timeZone: 'America/Guatemala', dateStyle: 'full' }).format(new Date());
 }
@@ -97,6 +105,8 @@ export async function onRequestPost({ env, request }) {
   if (!historial.length || historial[historial.length - 1].role !== 'user') {
     return responder({ error: 'Falta la pregunta' }, 400);
   }
+
+  if (!(await sesionValida(token, env))) return responder({ error: 'Tu sesión venció. Volvé a iniciar sesión.' }, 401);
 
   const messages = historial.map(m => ({ role: m.role, content: m.content }));
   const system = [
