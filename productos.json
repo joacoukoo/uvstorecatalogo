@@ -10458,6 +10458,96 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "lord-doom-1-6-figure-mx51z45a",
+        "n": "Lord Doom 1/6 Figure",
+        "i": "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c218ee70.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3600",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c218ee70.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-scale-6b007db00e463.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c2229f27.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c2272674.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c22b9ae9.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c230d0d3.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c2356480.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c23d329f.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c245abc4.jpg",
+          "https://www.sideshow.com/storage/product-images/916207/hot-toys-marvel-lord-doom-sixth-scale-figure-gallery-6b007c24d045e.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "El Señor de Latveria llega en su forma más majestuosa con esta figura articulada de Hot Toys inspirada en Avengers: Doomsday. Traje militar verde oscuro con detalles dorados, capa con capucha y efectos de magia verde translúcida que capturan el poder del Doctor Doom. Una pieza de colección imprescindible para los fans del MCU con 30 puntos de articulación y accesorios intercambiables."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 31 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Articulaciones: 30 puntos de movimiento"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: Tela, plástico y metal"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cabeza casco articulado con ojos rodantes"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "8 pares de manos intercambiables (puños, relajadas, efectos místicos, etc.)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Traje Lord Doom completo con capa de capucha con alambre incorporado"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Aiguilleta dorada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cinturón y hebilla dorados"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Efectos de llamas verdes translúcidas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Manos de efectos de poder místico verde con crackle negro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de figura con poste intercambiable"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Telón de fondo temático vidrio esmerilado verde"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-01",
+        "reserva": "720",
+        "entrega": "Mar. 2027",
+        "cantidad": "2"
+      },
+      {
         "id": "loki-artisan-edition-1-6-figure-mx51y33g",
         "n": "Loki Artisan Edition 1/6 Figure",
         "i": "https://www.sideshow.com/storage/product-images/916331/hot-toys-marvel-loki-artisan-edition-sixth-scale-figure-gallery-6b0497ae22d18.jpg",
