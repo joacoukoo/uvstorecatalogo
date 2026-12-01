@@ -10458,6 +10458,96 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "vision-1-6-figure-mx52igjr",
+        "n": "Vision 1/6 Figure",
+        "i": "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b046304a5f57.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3600",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b046304a5f57.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-scale-6b04656eef28e.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b0463052df58.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b0463057a712.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b046305c4db4.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b0463061e8e5.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b0463067117a.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b046306ea440.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b0463076eb9f.jpg",
+          "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b046307e5835.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "La figura articulada de Vision de Hot Toys captura su transformación épica en VisionQuest con dos cabezas esculpidas intercambiables, ojos LED luminosos y gema frontal iluminada. Con traje detallado en verde, rojo y oro, capa con patrones de circuitos y seis manos intercambiables, esta figura de 31.5 cm ofrece infinitas posibilidades de posado. Base magnética temática incluida."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 31.5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1/6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: Resina, tela, plástico articulado"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Puntos de articulación: 30"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Iluminación LED: ojos y gema frontal"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 cabezas esculpidas (una regular, una con líneas doradas de transformación)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "6 manos intercambiables (puños, relajadas, abiertas)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Traje completo verde, rojo y oro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Capa amarilla con patrones de circuitos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Guanteletes rojo y oro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Espinilleras rojo y oro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Zapatos con imanes integrados"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base magnética con temática Mindspace-elevator"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-01",
+        "reserva": "720",
+        "entrega": "Mar. 2028",
+        "cantidad": "2"
+      },
+      {
         "id": "spider-man-battle-damaged-integrated-suit-1-6-figu-mx5225nq",
         "n": "Spider-Man (Battle Damaged Integrated Suit) 1/6 Figure",
         "i": "https://www.sideshow.com/storage/product-images/916330/hot-toys-marvel-spider-man-battle-damaged-integrated-suit-sixth-scale-figure-gallery-6b04919b07c10.jpg",
