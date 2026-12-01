@@ -66,7 +66,7 @@ Migración nueva en Supabase:
 2. **Función `public.ia_consulta(sql text) returns jsonb`**, `SECURITY DEFINER`, dueña
    `ia_lectura`, `search_path = public`. Dentro:
    - rechaza si no empieza con `select`/`with` o si contiene `;` (una sola sentencia);
-   - `SET LOCAL statement_timeout = '5s'`;
+   - tiempo máximo: el `statement_timeout` del rol `authenticated` de Supabase (8 s);
    - ejecuta `select coalesce(jsonb_agg(t), '[]') from (<sql> limit 500) t` y devuelve el JSON.
    `EXECUTE` solo para `authenticated` (revocado de `anon` y `public`).
 3. **Transacción de solo lectura:** se llama por `GET /rest/v1/rpc/ia_consulta`; PostgREST
@@ -129,6 +129,6 @@ Cada pregunta = 1 a 3 llamadas a la API (centavos de dólar con Sonnet). Sin cos
 
 - Va en el sistema de órdenes, no en el admin.
 - Modelo: Claude Sonnet actual (mejor precisión con SQL que Haiku; costo bajo igual).
-- Tope de 500 filas por consulta y 5 s de tiempo.
+- Tope de 500 filas por consulta y 8 s de tiempo (límite de Supabase).
 - `clientes.token` queda fuera del alcance de la IA.
 - Sin historial persistente.

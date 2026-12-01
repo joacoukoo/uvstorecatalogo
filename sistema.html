@@ -340,6 +340,30 @@ button,a{touch-action:manipulation;cursor:pointer}
   .tbl-importar td.imp-nombre{font-weight:600;color:#fff;font-size:14px;}
   .tbl-importar td.imp-accion{padding-top:6px !important;min-width:0 !important;}
 }
+/* ── Asistente IA ── */
+.ia-wrap{display:flex;flex-direction:column;height:calc(100vh - 64px);max-width:900px;}
+.ia-sub{color:var(--muted2);font-size:13px;margin:-8px 0 14px;}
+.ia-chat{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:4px 2px 12px;}
+.ia-ejemplos{display:flex;flex-wrap:wrap;gap:8px;}
+.ia-msg{display:flex;flex-direction:column;max-width:100%;}
+.ia-user{align-items:flex-end;}
+.ia-bot{align-items:flex-start;}
+.ia-burbuja{padding:10px 14px;border-radius:14px;font-size:14px;line-height:1.5;max-width:100%;overflow-x:auto;}
+.ia-user .ia-burbuja{background:rgba(232,98,42,.18);border:1px solid rgba(232,98,42,.35);color:#fff;}
+.ia-bot .ia-burbuja{background:var(--bg3);border:1px solid var(--border2);color:var(--text);}
+.ia-burbuja table{border-collapse:collapse;margin:6px 0;font-size:13px;}
+.ia-burbuja th,.ia-burbuja td{border:1px solid var(--border2);padding:4px 8px;text-align:left;white-space:nowrap;}
+.ia-burbuja th{background:var(--bg4);}
+.ia-burbuja ul{margin:4px 0 4px 18px;}
+.ia-pensando{color:var(--muted2);font-style:italic;}
+.ia-sql{margin-top:4px;font-size:12px;color:var(--muted2);}
+.ia-sql summary{cursor:pointer;}
+.ia-sql pre{white-space:pre-wrap;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:8px;margin-top:4px;}
+.ia-error{color:#f87171;font-size:13px;}
+.ia-input{display:flex;gap:8px;align-items:flex-end;padding-top:8px;border-top:1px solid var(--border);}
+.ia-input textarea{flex:1;resize:none;}
+.ia-input .btn-primary{width:auto;padding:10px 18px;}
+@media (max-width:768px){.ia-wrap{height:calc(100vh - 140px);}}
 </style>
 </head>
 <body>
@@ -396,6 +420,10 @@ button,a{touch-action:manipulation;cursor:pointer}
       <button class="nav-item" :class="{active: view==='lotes'}" @click="goTo('lotes')">
         <svg viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
         Lotes de Pedido
+      </button>
+      <button class="nav-item" :class="{active: view==='ia'}" @click="goTo('ia')">
+        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+        Preguntale a la IA
       </button>
     </nav>
     <div class="sidebar-footer">
@@ -1810,6 +1838,42 @@ button,a{touch-action:manipulation;cursor:pointer}
       </div>
     </div></template>
 
+    <!-- Vista: Preguntale a la IA (solo lectura) -->
+    <template x-if="view==='ia'"><div x-data="uvAsistente()" class="ia-wrap">
+      <div class="page-header">
+        <h1 class="page-title">🤖 Preguntale a la IA</h1>
+        <button class="btn-sm btn-ghost" @click="nueva()" x-show="mensajes.length">Nueva conversación</button>
+      </div>
+      <p class="ia-sub">Consultá cualquier cosa de clientes, órdenes, pagos y lotes. Solo lee: no cambia nada.</p>
+      <div class="ia-chat" x-ref="chat">
+        <template x-if="!mensajes.length">
+          <div class="ia-ejemplos">
+            <template x-for="e in ejemplos" :key="e">
+              <button class="btn-sm btn-ghost" @click="pregunta=e;$nextTick(()=>$refs.input.focus())" x-text="e"></button>
+            </template>
+          </div>
+        </template>
+        <template x-for="(m,i) in mensajes" :key="i">
+          <div class="ia-msg" :class="m.role==='user'?'ia-user':'ia-bot'">
+            <div class="ia-burbuja" x-html="m.role==='user' ? esc(m.content).replace(/\n/g,'<br>') : render(m.content)"></div>
+            <template x-if="m.consultas && m.consultas.length">
+              <details class="ia-sql"><summary>ver consulta</summary>
+                <template x-for="(q,j) in m.consultas" :key="j"><pre x-text="q"></pre></template>
+              </details>
+            </template>
+          </div>
+        </template>
+        <div class="ia-msg ia-bot" x-show="cargando"><div class="ia-burbuja ia-pensando">Pensando…</div></div>
+        <div class="ia-error" x-show="error" x-text="error"></div>
+      </div>
+      <div class="ia-input">
+        <textarea x-ref="input" class="form-input" rows="2" x-model="pregunta" :disabled="cargando"
+          placeholder="Escribí tu pregunta… (Enter envía, Shift+Enter nueva línea)"
+          @keydown.enter="if(!$event.shiftKey){$event.preventDefault();enviar()}" style="font-size:16px"></textarea>
+        <button class="btn-primary" @click="enviar()" :disabled="cargando || !pregunta.trim()">Enviar</button>
+      </div>
+    </div></template>
+
     <!-- Vista: Ranking de clientes -->
     <template x-if="view==='ranking'"><div x-data="uvRanking()">
       <div class="page-header">
@@ -1932,6 +1996,10 @@ button,a{touch-action:manipulation;cursor:pointer}
       <svg viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
       Lotes
     </button>
+    <button class="mobile-nav-item" :class="{active:view==='ia'}" @click="goTo('ia')">
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+      IA
+    </button>
     <button class="mobile-nav-item" @click="logout()" style="color:var(--muted2)">
       <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
       Salir
@@ -1971,7 +2039,7 @@ function uvLogin() {
 
 const VIEWS_PERSISTIBLES = new Set(['dashboard', 'ordenes', 'clientes', 'metricas', 'ranking', 'whatsapp-masivo', 'lotes']);
 
-const ALL_VIEWS = new Set(['dashboard','ordenes','clientes','metricas','ranking','whatsapp-masivo','detalle-orden','historial-cliente','nueva-orden','sin-pedir','lotes']);
+const ALL_VIEWS = new Set(['dashboard','ordenes','clientes','metricas','ranking','whatsapp-masivo','detalle-orden','historial-cliente','nueva-orden','sin-pedir','lotes','ia']);
 
 function uvApp() {
   return {
@@ -3056,6 +3124,84 @@ function uvWhatsappMasivo() {
 
 // ── MÉTRICAS ──────────────────────────────────────────────────────────
 // ── RANKING DE CLIENTES ───────────────────────────────────────────────
+// ── ASISTENTE IA (solo lectura) ── ver functions/api/consulta-ia.js
+function uvAsistente() {
+  return {
+    mensajes: [], pregunta: '', cargando: false, error: '',
+    ejemplos: ['¿Quién me debe plata?', 'Ventas de este mes', 'Órdenes en proceso que ya llegaron', 'Los 5 clientes que más compraron este año'],
+    esc(t) { return String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); },
+    inline(t) {
+      return t.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+        .replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<i>$2</i>')
+        .replace(/(^|\W)_([^_\n]+)_(?=\W|$)/g, '$1<i>$2</i>');
+    },
+    // Markdown mínimo: primero se escapa TODO el HTML y después se agregan tablas, listas y negritas.
+    render(md) {
+      const lineas = this.esc(md).split('\n');
+      const esFila = l => /^\s*\|.*\|\s*$/.test(l);
+      const celdas = l => l.trim().replace(/^\||\|$/g, '').split('|').map(c => this.inline(c.trim()));
+      let html = '', i = 0;
+      while (i < lineas.length) {
+        const l = lineas[i];
+        if (esFila(l) && i + 1 < lineas.length && /^\s*\|?[\s:\-|]+\|?\s*$/.test(lineas[i + 1])) {
+          html += '<table><thead><tr>' + celdas(l).map(c => '<th>' + c + '</th>').join('') + '</tr></thead><tbody>';
+          i += 2;
+          while (i < lineas.length && esFila(lineas[i])) {
+            html += '<tr>' + celdas(lineas[i]).map(c => '<td>' + c + '</td>').join('') + '</tr>';
+            i++;
+          }
+          html += '</tbody></table>';
+          continue;
+        }
+        if (/^\s*[-•*]\s+/.test(l)) {
+          html += '<ul>';
+          while (i < lineas.length && /^\s*[-•*]\s+/.test(lineas[i])) {
+            html += '<li>' + this.inline(lineas[i].replace(/^\s*[-•*]\s+/, '')) + '</li>';
+            i++;
+          }
+          html += '</ul>';
+          continue;
+        }
+        const h = l.match(/^#{1,4}\s+(.*)$/);
+        html += h ? '<b>' + this.inline(h[1]) + '</b><br>' : (l.trim() ? this.inline(l) + '<br>' : '<br>');
+        i++;
+      }
+      return html.replace(/(<br>)+$/, '');
+    },
+    nueva() { this.mensajes = []; this.error = ''; this.pregunta = ''; },
+    bajar() { this.$nextTick(() => { const c = this.$refs.chat; if (c) c.scrollTop = c.scrollHeight; }); },
+    async enviar() {
+      const q = this.pregunta.trim();
+      if (!q || this.cargando) return;
+      this.error = '';
+      this.pregunta = '';
+      this.mensajes.push({ role: 'user', content: q });
+      this.cargando = true;
+      this.bajar();
+      try {
+        const session = await dbGetSession();
+        if (!session) throw new Error('Tu sesión venció. Volvé a iniciar sesión.');
+        const res = await fetch('/api/consulta-ia', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + session.access_token },
+          body: JSON.stringify({ mensajes: this.mensajes.map(m => ({ role: m.role, content: m.content })) })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || ('Error ' + res.status));
+        this.mensajes.push({ role: 'assistant', content: data.texto, consultas: data.consultas || [] });
+      } catch (e) {
+        // Se devuelve la pregunta al cuadro para reintentar
+        this.mensajes.pop();
+        this.pregunta = q;
+        this.error = e.message || 'No se pudo consultar.';
+      } finally {
+        this.cargando = false;
+        this.bajar();
+      }
+    }
+  };
+}
+
 function uvRanking() {
   const CRITERIOS = [
     { id: 'invertido', nombre: '💰 Total invertido' },
