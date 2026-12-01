@@ -1,0 +1,42 @@
+name: Fin ofertas Black Friday
+
+# 1 dic 2026 a las 12:00 hora Guatemala = 18:00 UTC.
+# Reintentos a las 18:30 y 19:30 UTC por si GitHub atrasa o salta el cron (el script es idempotente).
+# El script no hace nada fuera de 2026, así que el cron anual no vuelve a afectar.
+on:
+  schedule:
+    - cron: "0 18 1 12 *"
+    - cron: "30 18 1 12 *"
+    - cron: "30 19 1 12 *"
+  workflow_dispatch:
+
+concurrency:
+  group: fin-ofertas
+  cancel-in-progress: false
+
+jobs:
+  fin-ofertas:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Quitar ofertas (precio normal)
+        run: python scripts/fin_ofertas.py
+
+      - name: Rebuild index.html
+        run: python inject_data.py
+
+      - name: Commit
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Fin ofertas Black Friday: todo a precio normal"
+          file_pattern: productos.json index.html sitemap.xml

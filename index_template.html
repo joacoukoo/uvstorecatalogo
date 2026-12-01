@@ -1364,6 +1364,20 @@ var CAT_IMG_POS={"Entrega Inmediata":"center 22%","Hot Toys 1:6":"90% center","V
 var CAT_LABELS={"Entrega Inmediata":"En Stock","Hot Toys 1:6":"Hot Toys · Escala 1:6","Estatuas Premium":"Estatuas Premium","Otras Figuras":"Escala 1:12 y más","Vitrinas Para Figuras":"Vitrinas Para Figuras","TCG":"Trading Card Games"};
 var CAT_KEYS=["Entrega Inmediata","Hot Toys 1:6","Estatuas Premium","Otras Figuras","Vitrinas Para Figuras","TCG"];
 var DATA=JSON.parse(document.getElementById("uv-data").textContent);
+// ── FIN OFERTAS BLACK FRIDAY ── 1 dic 2026, 12:00 hora Guatemala (18:00 UTC).
+// Respaldo en el navegador mientras la tarea programada de GitHub (fin-ofertas.yml) limpia productos.json.
+// Solo actúa hasta el 3 dic para no ocultar ofertas nuevas que se carguen después.
+var BF_OFERTAS_FIN=Date.UTC(2026,11,1,18),BF_GUARD_HASTA=Date.UTC(2026,11,3,6);
+function _finOfertas(d){
+  var now=Date.now();if(now<BF_OFERTAS_FIN||now>=BF_GUARD_HASTA||!d)return d;
+  Object.keys(d).forEach(function(c){((d[c]||{}).products||[]).forEach(function(p){
+    if(!p.oferta)return;
+    if(p.precio_orig)p.precio=p.precio_orig;
+    delete p.precio_orig;p.oferta=false;
+  });});
+  return d;
+}
+DATA=_finOfertas(DATA);
 
 // ── FRANCHISE CONFIG ──
 var FRANCHISE_KEYS=["Marvel","DC Comics","Star Wars","Anime","Gaming","Otros","Adultos"];
@@ -1894,10 +1908,10 @@ function goCatalog(sort){
   history.pushState({_uvNav:true},null,location.pathname+"#catalogo");
   _setMnav("mnav-catalog");
 }
-// ── BLACK FRIDAY BANNER ── visible del 19 nov al 1 dic 2026 inclusive (hora Guatemala), o con ?bf=1
+// ── BLACK FRIDAY BANNER ── visible del 19 nov al 1 dic 2026 a las 12:00 (hora Guatemala), o con ?bf=1
 function renderBFBanner(){
   var el=document.getElementById("bf-banner");if(!el)return;
-  var now=Date.now(),ini=Date.UTC(2026,10,19,6),fin=Date.UTC(2026,11,2,6);
+  var now=Date.now(),ini=Date.UTC(2026,10,19,6),fin=BF_OFERTAS_FIN;
   var preview=new URLSearchParams(location.search).get("bf")==="1";
   if(!preview&&(now<ini||now>=fin)){el.classList.remove("on");document.getElementById("home").classList.remove("bf-on");return;}
   var num=function(v){var n=Number(String(v==null?"":v).replace(/[,\s]/g,""));return isFinite(n)?n:0;};
@@ -2652,7 +2666,7 @@ window.addEventListener("popstate",function(){
 (async function(){
   try{
     var _r=await fetch('/productos.json',{cache:'no-cache'});
-    if(_r.ok){var _fresh=await _r.json();if(_fresh&&typeof _fresh==='object')DATA=_fresh;}
+    if(_r.ok){var _fresh=await _r.json();if(_fresh&&typeof _fresh==='object')DATA=_finOfertas(_fresh);}
   }catch(_e){}
   buildHome();
   (function(){
