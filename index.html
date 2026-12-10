@@ -2684,8 +2684,9 @@ window.addEventListener("popstate",function(){
     var _slug=decodeURIComponent(location.pathname.slice(3));
     var _fr=_figuraPorId(_slug);
     if(_fr){
+      var _initVer=new URLSearchParams(location.search).get("v");
       openModal(_fr.p,_fr.cat);
-      if(new URLSearchParams(location.search).get("v")==="deluxe")modalSetVersion("deluxe");
+      if(_initVer==="deluxe")modalSetVersion("deluxe");
     }
   }
   // Restore search from URL ?q= param
