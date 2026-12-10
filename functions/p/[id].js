@@ -41,7 +41,8 @@ export async function onRequestGet(context) {
   const pricePart = product.precio ? ` · Q${product.precio}` : "";
   const metaDesc  = [product.marca, product.escala, product.estado].filter(Boolean).join(" · ") + pricePart;
   const canonical = `${siteUrl}/p/${encodeURIComponent(figId)}`;
-  const redirect  = `${siteUrl}/#figura/${encodeURIComponent(figId)}`;
+  const v = url.searchParams.get("v");
+  const redirect  = `${siteUrl}/${v === "deluxe" ? "?v=deluxe" : ""}#figura/${encodeURIComponent(figId)}`;
 
   // Extraer descripción de los content blocks
   let descripcion = "";

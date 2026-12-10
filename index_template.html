@@ -2678,13 +2678,14 @@ window.addEventListener("popstate",function(){
     var qfig=qp.get("figura");
     if(qfig){history.replaceState(null,"",location.pathname+"#figura/"+encodeURIComponent(qfig));}
   })();
+  var _initVer=new URLSearchParams(location.search).get("v");
   routeHash(location.hash);
-  // Cold load: abrir modal si la URL es /p/:slug directamente
+  if(_initVer==="deluxe")modalSetVersion("deluxe");
+  // Cold load: abrir modal si la URL es /p/:slug directamente (dev/sin CF Function)
   if(location.pathname.startsWith("/p/")){
     var _slug=decodeURIComponent(location.pathname.slice(3));
     var _fr=_figuraPorId(_slug);
     if(_fr){
-      var _initVer=new URLSearchParams(location.search).get("v");
       openModal(_fr.p,_fr.cat);
       if(_initVer==="deluxe")modalSetVersion("deluxe");
     }
