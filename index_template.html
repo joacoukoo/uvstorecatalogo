@@ -2335,6 +2335,7 @@ function modalSetVersion(ver){
     var re=document.getElementById("modal-reserva-val");if(re)re.textContent=p.reserva_d?fmtReserva(p.reserva_d):"";
     if(p.content_d&&p.content_d.length)renderModalContent(p.content_d);
     _setModalDisp(_esAgotado(p)||!!p.agotado_d);
+    if(_currentFigId)history.replaceState(null,"","/p/"+encodeURIComponent(_currentFigId)+"?v=deluxe");
   }else{
     btnD.classList.remove("active");btnR.classList.add("active");
     carouselBuild((p.fotos&&p.fotos.length>0)?p.fotos:[p.i]);
@@ -2342,6 +2343,7 @@ function modalSetVersion(ver){
     var re=document.getElementById("modal-reserva-val");if(re)re.textContent=p.reserva?fmtReserva(p.reserva):"";
     renderModalContent(p.content||[]);
     _setModalDisp(_esAgotado(p)||!!p.agotado_r);
+    if(_currentFigId)history.replaceState(null,"","/p/"+encodeURIComponent(_currentFigId));
   }
 }
 function _productAvailability(disp){
@@ -2681,7 +2683,10 @@ window.addEventListener("popstate",function(){
   if(location.pathname.startsWith("/p/")){
     var _slug=decodeURIComponent(location.pathname.slice(3));
     var _fr=_figuraPorId(_slug);
-    if(_fr)openModal(_fr.p,_fr.cat);
+    if(_fr){
+      openModal(_fr.p,_fr.cat);
+      if(new URLSearchParams(location.search).get("v")==="deluxe")modalSetVersion("deluxe");
+    }
   }
   // Restore search from URL ?q= param
   (function(){
