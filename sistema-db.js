@@ -60,6 +60,15 @@ async function dbDeleteCliente(id) {
   if (error) throw error;
 }
 
+async function dbMergeClientes(primaryId, duplicateIds) {
+  for (const dupId of duplicateIds) {
+    const { error: e1 } = await db.from('ordenes').update({ cliente_id: primaryId }).eq('cliente_id', dupId);
+    if (e1) throw e1;
+    const { error: e2 } = await db.from('clientes').delete().eq('id', dupId);
+    if (e2) throw e2;
+  }
+}
+
 async function dbGetOrCreateClienteToken(clienteId) {
   const token = crypto.randomUUID();
   // Update only if token is currently null (atomic check-and-set)

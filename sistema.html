@@ -1146,10 +1146,56 @@ button,a{touch-action:manipulation;cursor:pointer}
             💰 Cobros<template x-if="cobros.length>0"> (<span x-text="cobros.length"></span>)</template>
           </button>
           <button class="btn-sm btn-ghost" @click="$dispatch('go-to','whatsapp-masivo')">📱 Teléfonos</button>
+          <button class="btn-sm btn-ghost" @click="verDuplicados()">🔍 Duplicados</button>
           <button class="btn-sm btn-purple" @click="abrirFormCliente()">+ Nuevo cliente</button>
         </div>
       </div>
       <div class="page-body">
+
+        <!-- Vista: Duplicados -->
+        <div x-show="mostraDuplicados">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <button class="btn-sm btn-ghost" @click="mostraDuplicados=false">← Volver</button>
+            <span style="font-size:13px;color:var(--muted2)" x-show="!loadingDups" x-text="duplicados.length ? duplicados.length+' grupos de duplicados' : 'Sin duplicados'"></span>
+          </div>
+          <div x-show="loadingDups" style="color:var(--muted2);text-align:center;padding:32px">Buscando duplicados...</div>
+          <div x-show="!loadingDups && duplicados.length===0" class="empty">
+            <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+            <p>No hay clientes duplicados</p>
+          </div>
+          <template x-for="g in duplicados" :key="g.clientes[0].id">
+            <div class="card" style="margin-bottom:16px">
+              <div class="card-header">
+                <span class="card-title" x-text="g.clientes[0].nombre"></span>
+                <span style="font-size:12px;color:var(--muted2)" x-text="g.clientes.length+' registros'"></span>
+              </div>
+              <div style="overflow-x:auto">
+                <table class="table" style="margin-bottom:12px">
+                  <thead><tr><th>Nombre</th><th>WhatsApp</th><th>Notas</th><th>Mantener</th></tr></thead>
+                  <tbody>
+                    <template x-for="c in g.clientes" :key="c.id">
+                      <tr :style="c.id===g.primaryId ? 'background:rgba(123,47,190,0.15)' : ''">
+                        <td style="font-weight:500;color:#fff" x-text="c.nombre"></td>
+                        <td style="color:var(--muted2)" x-text="c.whatsapp||'—'"></td>
+                        <td style="color:var(--muted2);font-size:12px;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" x-text="c.notas||'—'"></td>
+                        <td>
+                          <button class="btn-sm" :class="c.id===g.primaryId ? 'btn-purple' : 'btn-ghost'" @click="g.primaryId=c.id">
+                            <span x-text="c.id===g.primaryId ? '✓ Mantener' : 'Mantener'"></span>
+                          </button>
+                        </td>
+                      </tr>
+                    </template>
+                  </tbody>
+                </table>
+              </div>
+              <div style="text-align:right;padding:0 4px 4px">
+                <button class="btn-sm btn-purple" @click="mergearGrupo(g)" :disabled="mergeando">
+                  <span x-text="mergeando ? 'Unificando...' : 'Unificar'"></span>
+                </button>
+              </div>
+            </div>
+          </template>
+        </div>
 
         <!-- Vista: Cobros pendientes -->
         <div x-show="mostraCobros">
@@ -1181,7 +1227,7 @@ button,a{touch-action:manipulation;cursor:pointer}
         </div>
 
         <!-- Vista: Lista clientes -->
-        <div x-show="!mostraCobros">
+        <div x-show="!mostraCobros && !mostraDuplicados">
           <div style="margin-bottom:20px">
             <div class="search-bar">
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -2818,12 +2864,31 @@ function uvHistorialCliente() {
 }
 
 // ── CLIENTES ──────────────────────────────────────────────────────────
+function _detectarDuplicados(clientes) {
+  const normN = n => (n||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+  const normW = w => (w||'').replace(/\D/g,'');
+  const usados = new Set(), grupos = [];
+  for (let i = 0; i < clientes.length; i++) {
+    if (usados.has(clientes[i].id)) continue;
+    const ci = clientes[i], ni = normN(ci.nombre), wi = normW(ci.whatsapp);
+    const grupo = [ci];
+    for (let j = i + 1; j < clientes.length; j++) {
+      if (usados.has(clientes[j].id)) continue;
+      const cj = clientes[j], nj = normN(cj.nombre), wj = normW(cj.whatsapp);
+      if ((ni && ni === nj) || (wi.length >= 7 && wi === wj)) { grupo.push(cj); usados.add(cj.id); }
+    }
+    if (grupo.length > 1) { grupos.push(grupo); usados.add(ci.id); }
+  }
+  return grupos;
+}
+
 function uvClientes() {
   return {
     clientes: [], loading: true, busqueda: '', errorMsg: '',
     modal: false, guardando: false,
     form: { id: null, nombre: '', whatsapp: '', notas: '' },
     mostraCobros: false, cobros: [], loadingCobros: false,
+    mostraDuplicados: false, duplicados: [], loadingDups: false, mergeando: false,
     async init() { await this.cargar(); },
     async cargar() {
       this.loading = true; this.errorMsg = '';
@@ -2837,7 +2902,31 @@ function uvClientes() {
       const q = normalize(this.busqueda);
       return !q ? this.clientes : this.clientes.filter(c => normalize(c.nombre).includes(q));
     },
+    async verDuplicados() {
+      this.mostraCobros = false;
+      this.mostraDuplicados = true;
+      this.loadingDups = true;
+      try {
+        if (!this.clientes.length) await this.cargar();
+        const grupos = _detectarDuplicados(this.clientes);
+        this.duplicados = grupos.map(g => ({ clientes: g, primaryId: g[0].id }));
+      } finally { this.loadingDups = false; }
+    },
+    async mergearGrupo(g) {
+      const dups = g.clientes.filter(c => c.id !== g.primaryId).map(c => c.id);
+      if (!dups.length) return;
+      const primario = g.clientes.find(c => c.id === g.primaryId);
+      if (!confirm(`¿Unificar ${g.clientes.length} registros bajo "${primario?.nombre}"?\nSus órdenes y pagos se conservan. No se puede deshacer.`)) return;
+      this.mergeando = true;
+      try {
+        await dbMergeClientes(g.primaryId, dups);
+        this.duplicados = this.duplicados.filter(d => d !== g);
+        await this.cargar();
+      } catch(e) { alert('Error al unificar: ' + e.message); }
+      finally { this.mergeando = false; }
+    },
     async toggleCobros() {
+      this.mostraDuplicados = false;
       this.mostraCobros = !this.mostraCobros;
       if (this.mostraCobros) {
         this.loadingCobros = true;
