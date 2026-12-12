@@ -73603,6 +73603,131 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "the-joker-1-12-figure-mxkj7q7k",
+        "n": "The Joker 1/12 Figure",
+        "i": "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/1_7602e6c5-fb93-4857-af8e-10b4d7465478.jpg?v=1796954463",
+        "franquicia": "DC Comics",
+        "marca": "INART",
+        "escala": "1:12",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1600",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/1_7602e6c5-fb93-4857-af8e-10b4d7465478.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/3-532_710.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/4_539481f5-0afa-48dd-b7a8-ca61dc0721e6.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/5_5b97afa2-0d60-490c-a0e9-1f5f64c56f4a.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/6_c4ea99ab-1e61-42bd-907f-d16369be770c.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/7_997bd6e3-d66e-4a85-828e-c71bff2f7d28.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/8_cbf6370a-8f9b-410f-812e-3bdd3b71e5bf.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/9_79175b10-20bc-4bfb-865d-8561b90e6fdd.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/10_eb36e0a4-d13b-4ba3-bbf1-a51da70279b2.jpg?v=1796954463",
+          "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/11_019399cd-24c2-4a09-9eda-fb29694cf85b.jpg?v=1796954463",
+          "https://global.inart.studio/cdn/shop/files/3_03db667f-277a-4e72-ab61-adb0505b2bb6.jpg?v=1796968773&width=500",
+          "https://global.inart.studio/cdn/shop/files/2_855c2fcc-34c4-4423-8184-d6b205ec9f16.jpg?v=1796968773&width=500",
+          "https://global.inart.studio/cdn/shop/files/15_6c6abf40-f99b-4487-9399-4bfc5122a529.jpg?v=1796954463&width=500"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Domina tu colección con esta figura premium 1/12 del Joker de The Dark Knight Trilogy, capturando la esencia del villano más icónico del cine moderno. INART entrega una obra maestra de escultura con detalles realistas incomparables, desde su distintivo maquillaje hasta cada textura de su legendario traje púrpura. Con múltiples cabezas intercambiables, 14 manos articuladas y una arsenal de accesorios, esta es la representación definitiva para coleccionistas exigentes."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 15.9 cm (figura)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Con base: 17.4 cm de altura"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1/6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PVC, ABS, POK, Die-cast, tela real"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de exhibición incluida"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Articulaciones de precisión"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pintura y detalles realistas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Figura articulada principal"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 cabezas esculpidas intercambiables (Calm Head Sculpt y Laughing Head Sculpt)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "14 manos intercambiables (puños, manos relajadas, palmas abiertas, manos de agarre, manos sin guantes, manos para sostener cuchillo, manos para sostener cartas)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 brazos superiores intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Traje/abrigo completo"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cuchillo"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pistola"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Subfusil"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Panel de granadas con 5 granadas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Carta de juego"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Par de zapatos intercambiables con cuchillos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Tubo de plomo"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de exhibición"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Soporte de figura"
+          }
+        ],
+        "destacado": true,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-12",
+        "reserva": "320",
+        "entrega": "Q3 2027",
+        "cantidad": "12"
+      },
+      {
         "id": "joker-rooted-hair-deluxe-1-6-scale-figures-mxjeci66",
         "n": "Joker (Rooted Hair DELUXE) 1/6 Scale Figures",
         "i": "https://cdn.shopify.com/s/files/1/0216/7762/products/275981356_2043834729127530_8220695426903062702_n.jpg?v=1647653917",
