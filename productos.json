@@ -30623,7 +30623,7 @@
         "precio_d": "",
         "reserva": "Q640",
         "entrega": "Octubre 2026",
-        "cantidad": "6",
+        "cantidad": "2",
         "content": [
           {
             "t": "notion-text",
@@ -30777,7 +30777,7 @@
         "precio_d": "",
         "reserva": "Q720",
         "entrega": "Noviembre 2026",
-        "cantidad": "6",
+        "cantidad": "3",
         "content": [
           {
             "t": "notion-text",
@@ -35034,7 +35034,7 @@
         "precio_d": "",
         "reserva": "740",
         "entrega": "Febrero 2027",
-        "cantidad": "",
+        "cantidad": "1",
         "content": [
           {
             "t": "notion-heading-2",
@@ -47115,7 +47115,7 @@
         "agotado_d": false,
         "added_at": "2026-11-04",
         "reserva": "1212",
-        "cantidad": "2"
+        "cantidad": "1"
       },
       {
         "id": "chernabog-demi-art-scale-statue-mw2ddr88",
