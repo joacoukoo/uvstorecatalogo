@@ -10382,6 +10382,108 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "captain-america-battling-version-1-6-figure-mxqfjwni",
+        "n": "Captain America (Battling Version) 1/6 Figure",
+        "i": "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184cee1050.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4000",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184cee1050.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-scale-6b2184d2647b2.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184cf654f8.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184d00408d.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184d0c0092.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184d04e9b5.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184cfaa605.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184d13ab1c.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184d180408.jpg",
+          "https://www.sideshow.com/storage/product-images/916378/hot-toys-marvel-captain-america-battling-version-sixth-scale-figure-gallery-6b2184d1c8cd7.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Figura articulada de lujo que captura a Steve Rogers en su momento más heroico de Avengers: Endgame, con dos cabezas intercambiables y expresiones faciales diferentes. Incluye el icónico escudo, el Mjolnir de Thor con efectos de rayo, y una base magnética temática iluminada. Detalles cinematográficos precisos con traje desgastado, 30 puntos de articulación y 12 manos intercambiables para infinitas posibilidades de exhibición."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 31 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: Plástico, tela, cuero sintético"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Puntos de articulación: 30"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 cabezas intercambiables (Steve Rogers y Captain America con casco)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 caras intercambiables para el casco"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "12 manos intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Traje Captain America con detalles de desgaste"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pantalones azul marino"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cinturón y portaescudo de cuero sintético"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Botas negras"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escudo Captain America con efecto de desgaste (compatible con soporte magnético)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Mjolnir electroplateado"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "3 efectos de rayo translúcidos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Maletín de Piedras del Infinito con LED"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base temática de batalla con LED"
+          }
+        ],
+        "destacado": true,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-16",
+        "reserva": "800",
+        "entrega": "Mar. 2028",
+        "cantidad": "6"
+      },
+      {
         "id": "vision-1-6-figure-mx52igjr",
         "n": "Vision 1/6 Figure",
         "i": "https://www.sideshow.com/storage/product-images/916320/hot-toys-marvel-vision-sixth-scale-figure-gallery-6b046304a5f57.jpg",
