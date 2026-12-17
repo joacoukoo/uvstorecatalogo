@@ -38862,24 +38862,13 @@
         "marca": "Hot Toys",
         "escala": "1:6 - 30CM",
         "estado": "Nuevo",
-        "disp": "Pre Orden",
+        "disp": "Entrega Inmediata",
         "precio": "3600",
-        "precio_d": "",
-        "reserva": "Q720",
-        "entrega": "Agosto 2026",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de colección de la Sexta Escala que presenta una imagen auténtica y detallada de Wesley Snipes como Blade en Deadpool & Wolverine. Una figura premium con escultura altamente detallada y múltiples accesorios intercambiables."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "Descripción\nFigura de colección de la Sexta Escala que presenta una imagen auténtica y detallada de Wesley Snipes como Blade en Deadpool & Wolverine. Una figura premium con escultura altamente detallada y múltiples accesorios intercambiables.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -38894,7 +38883,7 @@
             "x": "Puntos de articulación: Más de 30"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Traje"
           },
           {
@@ -38922,7 +38911,7 @@
             "x": "Par de zapatos negros"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Manos Intercambiables"
           },
           {
@@ -38950,7 +38939,7 @@
             "x": "Mano derecha con espada"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Accesorios"
           },
           {
@@ -38990,7 +38979,7 @@
             "x": "Base de diorama con temática rocosa y accesorio para gafas"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -39023,8 +39012,6 @@
           }
         ],
         "id": "blade",
-        "precio_orig": "",
-        "yt": "",
         "franquicia": "Marvel",
         "destacado": false,
         "oferta": false,
@@ -39038,7 +39025,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913953/hot-toys-marvel-blade-sixth-scale-figure-gallery-67a23dbeeb04a.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913953/hot-toys-marvel-blade-sixth-scale-figure-gallery-67a23dbf43d32.jpg"
         ],
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Red Hulk",
