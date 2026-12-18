@@ -74227,13 +74227,13 @@
         ],
         "destacado": true,
         "oferta": false,
-        "agotado": true,
+        "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-11-27",
         "reserva": "340",
         "entrega": "1Q 2027",
-        "cantidad": "0"
+        "cantidad": "3"
       },
       {
         "id": "bruce-lee-kung-fu-outfit-1-6-figure-mwz4vwvb",
