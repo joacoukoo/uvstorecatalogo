@@ -38581,7 +38581,7 @@
         "precio_d": "",
         "reserva": "Q740",
         "entrega": "Noviembre 2026",
-        "cantidad": "0",
+        "cantidad": "1",
         "content": [
           {
             "t": "notion-heading-2",
@@ -38725,7 +38725,7 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914278/hot-toys-marvel-daredevil-sixth-scale-figure-gallery-67eabd9e4b6c3.jpg"
         ],
         "content_ok": true,
-        "agotado": true
+        "agotado": false
       },
       {
         "n": "TIE Fighter Pilot",
