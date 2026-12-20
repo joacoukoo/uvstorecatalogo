@@ -44562,7 +44562,6 @@
             "detalle": "Espada Kokiri, Escudo Deku y Ocarina of Time con bases"
           }
         ],
-        "preorden_mes": true,
         "agotado_d": false
       },
       {
@@ -74001,7 +74000,8 @@
         "added_at": "2026-12-12",
         "reserva": "320",
         "entrega": "Q3 2027",
-        "cantidad": "8"
+        "cantidad": "8",
+        "preorden_mes": true
       },
       {
         "id": "joker-rooted-hair-deluxe-1-6-scale-figures-mxjeci66",
