@@ -53229,9 +53229,8 @@
         ],
         "destacado": false,
         "oferta": false,
-        "agotado": false,
+        "agotado": true,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2026-10-29",
         "origen": "https://www.fanaticanimestore.com/pre-order-fxw-fer-studio-1-5-1-1-ss-gogeta-bust/",
         "entrega": "TBD",
@@ -53245,7 +53244,8 @@
             "detalle": "Escala 1:5, cabello azul Super Saiyan Blue, aura azul y cian"
           }
         ],
-        "detalle_base": "Escala 1:5, cabello amarillo Super Saiyan, aura naranja y azul"
+        "detalle_base": "Escala 1:5, cabello amarillo Super Saiyan, aura naranja y azul",
+        "agotado_d": false
       },
       {
         "id": "dark-moon-ring-statue-mvtvr3st",
