@@ -53905,11 +53905,12 @@
         ],
         "destacado": false,
         "oferta": false,
-        "agotado": false,
+        "agotado": true,
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-10-27",
-        "origen": "https://www.fanaticanimestore.com/pre-order-laputa-studio-porco-rosso-marco-gina/"
+        "origen": "https://www.fanaticanimestore.com/pre-order-laputa-studio-porco-rosso-marco-gina/",
+        "cantidad": "0"
       },
       {
         "id": "naruto-sasuke-statue-mvqxv0g6",
