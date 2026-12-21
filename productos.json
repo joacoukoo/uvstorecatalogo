@@ -80844,7 +80844,7 @@
         "franquicia": "DC Comics",
         "marca": "Miniwork",
         "escala": "1/12",
-        "disp": "Pre-Orden",
+        "disp": "Entrega Inmediata",
         "estado": "Nuevo",
         "precio": "1400",
         "fotos": [
@@ -80932,7 +80932,8 @@
         "agotado_d": false,
         "added_at": "2026-05-23",
         "reserva": "280",
-        "cantidad": "2"
+        "cantidad": "3",
+        "agotado": false
       },
       {
         "id": "adonis-creed-mphnlfkt",
