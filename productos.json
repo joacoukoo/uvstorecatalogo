@@ -68405,13 +68405,11 @@
         "escala": "1:6",
         "franquicia": "Anime",
         "estado": "Nuevo",
-        "disp": "Pre Orden",
+        "disp": "",
         "precio": "10400",
-        "precio_d": "",
-        "precio_orig": "",
         "reserva": "2080",
         "entrega": "Q2 2027",
-        "cantidad": "1",
+        "cantidad": "0",
         "fotos": [
           "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/2026-04-04_23.webp?v=1775337085",
           "https://cdn.shopify.com/s/files/1/0653/4280/0095/files/2026-04-04_230353_187__68906.jpg?v=1775337085",
@@ -68419,24 +68417,8 @@
         ],
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Yuji es uno de los personajes más icónicos del universo de Jujutsu Kaisen, y esta figura de escala 1:6 captura la esencia del joven hechicero en su máxima expresión. Con una altura de 60 cm, esta pieza premium representa al protagonista en toda su presencia, reflejando su determinación y poder sobrenatural en cada detalle cuidadosamente esculpido."
-          },
-          {
-            "t": "notion-text",
-            "x": "La manufactura de esta figura demuestra el compromiso con la excelencia artística, presentando una escultura detallada que trasciende la simple representación para convertirse en una obra de arte coleccionable. Cada elemento, desde la expresión facial hasta los pliegues del vestuario, ha sido meticulosamente trabajado para garantizar una fidelidad excepcional al personaje."
-          },
-          {
-            "t": "notion-text",
-            "x": "Limitada a solo 200 piezas en todo el mundo, esta figura representa una oportunidad exclusiva para coleccionistas de premium collectibles. Con lanzamiento programado para Q2 2027, forma parte de una propuesta de colección que establece nuevos estándares en la industria de figuras de alta gama."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Detalles"
+            "x": "Descripción\nYuji es uno de los personajes más icónicos del universo de Jujutsu Kaisen, y esta figura de escala 1:6 captura la esencia del joven hechicero en su máxima expresión. Con una altura de 60 cm, esta pieza premium representa al protagonista en toda su presencia, reflejando su determinación y poder sobrenatural en cada detalle cuidadosamente esculpido.\nLa manufactura de esta figura demuestra el compromiso con la excelencia artística, presentando una escultura detallada que trasciende la simple representación para convertirse en una obra de arte coleccionable. Cada elemento, desde la expresión facial hasta los pliegues del vestuario, ha sido meticulosamente trabajado para garantizar una fidelidad excepcional al personaje.\nLimitada a solo 200 piezas en todo el mundo, esta figura representa una oportunidad exclusiva para coleccionistas de premium collectibles. Con lanzamiento programado para Q2 2027, forma parte de una propuesta de colección que establece nuevos estándares en la industria de figuras de alta gama.\nDetalles"
           },
           {
             "t": "notion-bulleted-list",
@@ -68451,7 +68433,7 @@
             "x": "Lanzamiento previsto: Q2 2027"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Especificaciones"
           },
           {
@@ -68471,7 +68453,7 @@
             "x": "Escala: 1:6"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -68483,10 +68465,12 @@
             "x": "Base de exhibición"
           }
         ],
-        "yt": "",
         "destacado": false,
         "oferta": false,
-        "added_at": "2026-04-05T11:37:02.425083"
+        "added_at": "2026-04-05T11:37:02.425083",
+        "agotado": true,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "id": "reborn-iron-man",
