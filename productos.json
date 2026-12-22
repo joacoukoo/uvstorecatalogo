@@ -35217,7 +35217,7 @@
         "precio_d": "",
         "reserva": "740",
         "entrega": "Febrero 2027",
-        "cantidad": "1",
+        "cantidad": "0",
         "content": [
           {
             "t": "notion-heading-2",
@@ -35321,7 +35321,7 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914700/hot-toys-marvel-invisible-woman-sixth-scale-figure-gallery-687a7b06aa693.jpg"
         ],
         "content_ok": true,
-        "agotado": false
+        "agotado": true
       },
       {
         "n": "Mr. Fantastic",
