@@ -43173,6 +43173,58 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "rocky-balboa-butkus-rocky-1976-1-4-statue-my0plxa7",
+        "n": "Rocky Balboa & Butkus (Rocky 1976) 1:4 Statue",
+        "i": "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-1.jpg?v=1774568215",
+        "franquicia": "Otros",
+        "marca": "Blitzway",
+        "escala": "1:4",
+        "disp": "Entrega Inmediata",
+        "estado": "Nuevo",
+        "precio": "8400",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-1.jpg?v=1774568215",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-2.jpg?v=1774568236",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-3.jpg?v=1774568261",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-4.jpg?v=1774568276",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-5.jpg?v=1774568299",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-6.jpg?v=1774568411",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-7.jpg?v=1774568429",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-8.jpg?v=1774568442",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-9.jpg?v=1774568459",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-10.jpg?v=1774568470"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua premium de Rocky Balboa y su compañero Butkus, inspirada en la película Rocky de 1976. Blitzway recrea al personaje con cabello implantado, chaqueta de cuero genuino y detalles faciales esculpidos, incluyendo las cicatrices características."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:4"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura con base: 54.3 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 30 × 30.5 × 54.3 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye figura de Rocky, Butkus, base temática y mano derecha sosteniendo una pelota de goma."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-23",
+        "cantidad": "2"
+      },
+      {
         "id": "batman-and-robin-1966-1-4-scale-diorama-mwzhqcp8",
         "n": "Batman and Robin 1966 1:4 Scale Diorama",
         "i": "https://www.sideshow.com/storage/product-images/913860/purearts-dc-comics-batman-and-robin-diorama-gallery-678a8c51f14d0.jpg",
