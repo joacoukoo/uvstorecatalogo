@@ -95101,11 +95101,11 @@
         ],
         "destacado": false,
         "oferta": false,
-        "agotado": true,
+        "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-11-14",
-        "cantidad": "0"
+        "cantidad": "24"
       },
       {
         "id": "foluck-trading-card-storage-box-commander-display-mwdxjnfx",
