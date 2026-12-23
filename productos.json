@@ -4810,29 +4810,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/iron-man-suit-armor-deluxe-version",
         "marca": "Hot Toys",
         "escala": "1:6 - 33CM",
-        "estado": "Exhibido",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "4200",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
-        "cantidad": "1",
+        "cantidad": "0",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "El debut de Iron Man en los años 60 no solo presentó al mundo una serie de armaduras de alta tecnología, sino que también consolidó su lugar como pilar de los Avengers. Su primer traje gris y voluminoso evolucionó con el tiempo hacia la icónica estética roja y dorada que perdura hasta hoy. Regresando a los orígenes de los superhéroes, Hot Toys presenta The Origins Collection, inspirada directamente en las páginas de los cómics clásicos de Marvel."
-          },
-          {
-            "t": "notion-text",
-            "x": "Para inaugurar la línea, Sideshow y Hot Toys introducen el Iron Man Suit Armor (Deluxe Version): una figura diecast en escala 1/6 con armaduras de cristal reinterpretadas y una base diorama temática del Taller de Tony Stark, diseñada para elevar la experiencia de colección. Exquisitamente elaborada a partir del Iron Man de Marvel Comics, la figura presenta un casco de nuevo diseño con iluminación LED, una estructura mecánica finamente detallada y pintura metálica en rojo y dorado."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "Descripción\nEl debut de Iron Man en los años 60 no solo presentó al mundo una serie de armaduras de alta tecnología, sino que también consolidó su lugar como pilar de los Avengers. Su primer traje gris y voluminoso evolucionó con el tiempo hacia la icónica estética roja y dorada que perdura hasta hoy. Regresando a los orígenes de los superhéroes, Hot Toys presenta The Origins Collection, inspirada directamente en las páginas de los cómics clásicos de Marvel.\nPara inaugurar la línea, Sideshow y Hot Toys introducen el Iron Man Suit Armor (Deluxe Version): una figura diecast en escala 1/6 con armaduras de cristal reinterpretadas y una base diorama temática del Taller de Tony Stark, diseñada para elevar la experiencia de colección. Exquisitamente elaborada a partir del Iron Man de Marvel Comics, la figura presenta un casco de nuevo diseño con iluminación LED, una estructura mecánica finamente detallada y pintura metálica en rojo y dorado.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -4859,7 +4844,7 @@
             "x": "Material: diecast para mayor solidez"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -4923,7 +4908,7 @@
             "x": "Piezas de ensamblaje de armadura"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -4967,7 +4952,6 @@
             "x": "Diseño de articulaciones mejorado en las piernas para mayor movilidad"
           }
         ],
-        "yt": "",
         "franquicia": "Marvel",
         "destacado": false,
         "oferta": false,
@@ -4982,7 +4966,10 @@
           "https://www.sideshow.com/cdn-cgi/image/height=100,quality=90,f=auto/https://www.sideshow.com/storage/product-images/908142/iron-man_marvel_gallery_606f2b9ca3287_sm.jpg"
         ],
         "id": "iron-man-origins-deluxe-version",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": true,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Jiren - Dragon Ball Super",
