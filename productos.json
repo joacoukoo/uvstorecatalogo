@@ -73970,6 +73970,94 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "gipsy-danger-heavy-mecha-32cm-figure-my0pk3tx",
+        "n": "Gipsy Danger Heavy Mecha 32cm Figure",
+        "i": "https://cdn.shopify.com/s/files/1/0216/7762/files/GIPSYDANGERMAIN.jpg?v=1744777837",
+        "franquicia": "Otros",
+        "marca": "Infinity Studio",
+        "escala": "32 cm",
+        "disp": "Entrega Inmediata",
+        "estado": "Nuevo",
+        "precio": "4300",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/GIPSYDANGERMAIN.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/PACIFIC_50c7c783-e2a7-4a66-8c4a-51cf7d8b5096.png?v=1781804901",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_00.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_01.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_02.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_03.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_04.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_05.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_06.jpg?v=1744777837",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/gipsy_danger_07.jpg?v=1744777837"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "La icónica Jaeger de Pacific Rim cobra vida en esta figura articulada de 32cm con más de 120 puntos de movimiento y efectos LED dinámicos. Destaca por su motor rotatorio en el Vórtex Turbine con iluminación de cambio de color, columna vertebral completamente articulada y accesorios película-precisos incluyendo la nave de carga de 26cm. Una pieza esencial para coleccionistas que buscan capturar la grandiosidad de los mechas de batalla en escala premium."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 32cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: ABS, POM, PVC, Aleación"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Puntos de articulación: Más de 120"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Función LED: 8 áreas iluminadas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Motor rotatorio: Vórtex Turbine con 2 modos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Figura Gipsy Danger"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Plasmacasters (2 juegos con partes de efecto)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Chain Sword (partes normales y extendidas)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Nave de carga (26cm)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Partes de efecto Thruster (2)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Partes de efecto Elbow Rocket (2)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de exhibición magnética"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Placa de exhibición"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-23",
+        "cantidad": "1"
+      },
+      {
         "id": "the-joker-1-12-figure-mxkj7q7k",
         "n": "The Joker 1/12 Figure",
         "i": "https://cdn.shopify.com/s/files/1/0676/2378/0490/files/1_7602e6c5-fb93-4857-af8e-10b4d7465478.jpg?v=1796954463",
