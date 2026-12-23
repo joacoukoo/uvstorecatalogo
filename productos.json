@@ -95043,12 +95043,12 @@
         ],
         "destacado": false,
         "oferta": false,
-        "agotado": true,
+        "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-11-14",
         "reserva": "0",
-        "cantidad": "0"
+        "cantidad": "8"
       },
       {
         "id": "pokemon-tcg-mega-evolution-delta-reign-booster-bun-mwgq8osb",
