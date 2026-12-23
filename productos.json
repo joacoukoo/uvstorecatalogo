@@ -43173,6 +43173,61 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "leon-s-kennedy-ex-resident-evil-requiem-1-4-statue-my0pnoqq",
+        "n": "Leon S. Kennedy EX (Resident Evil Requiem) 1:4 Statue",
+        "i": "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173437_216__79318.webp?v=1796911583",
+        "franquicia": "Gaming",
+        "marca": "3109 Studio",
+        "escala": "1:4",
+        "disp": "Entrega Inmediata",
+        "estado": "Nuevo",
+        "precio": "6300",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173437_216__79318.webp?v=1796911583",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173442_767__79898.webp?v=1796911583",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173439_114__39315.jpg?v=1796911584",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173444_668__39855.jpg?v=1796911584",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173450_234__14232.jpg?v=1796911584",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173433_744__79145.jpg?v=1796911583",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173436_001__85010.jpg?v=1796911584",
+          "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173447_083__72914.jpg?v=1796911584",
+          "https://us02-imgcdn.ymcart.com/27756/2026/03/22/0/8/0805134d3a5aedae.png?x-oss-process=image/quality,Q_90/auto-orient,1/resize,m_lfit,w_650,h_975/format,webp"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de colección de Leon S. Kennedy inspirada en Resident Evil Requiem, de 3109 Studio. Esta edición EX lo representa con sus dos armas icónicas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:4"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 50 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Ancho y profundidad: 28 cm × 28 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición EX con pistola Requiem y hacha."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-23",
+        "cantidad": "1"
+      },
+      {
         "id": "rocky-balboa-butkus-rocky-1976-1-4-statue-my0plxa7",
         "n": "Rocky Balboa & Butkus (Rocky 1976) 1:4 Statue",
         "i": "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/blitzway-rocky-1976-1-4-scale-statue-main-1.jpg?v=1774568215",
