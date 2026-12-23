@@ -40671,7 +40671,7 @@
         "precio_d": "",
         "reserva": "Q800",
         "entrega": "Mayo 2026",
-        "cantidad": "1",
+        "cantidad": "0",
         "content": [
           {
             "t": "notion-heading-2",
@@ -40762,7 +40762,7 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913989/hot-toys-alien-scorched-xenomorph-sixth-scale-figure-gallery-674744080949a.jpg"
         ],
         "content_ok": true,
-        "agotado": false
+        "agotado": true
       },
       {
         "n": "Jinx (Arcane)",
