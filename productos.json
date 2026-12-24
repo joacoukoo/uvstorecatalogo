@@ -43173,6 +43173,54 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "celebi-30th-go-series-16-pokemon-1-10-statue-my1r18zb",
+        "n": "Celebi – 30th Go! Series 16 (Pokémon) 1:10 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_JhMmxykBxdLbuGJadcLX1798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Miumiu Studio",
+        "escala": "1:10",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_JhMmxykBxdLbuGJadcLX1798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/g6Lp21lsMMOs7dSIk7Av21798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NCVOZ6nhyhFyUdrlCtnIw1798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_1TYjJ2bXi5cyYZOFwX781798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wrtDpjGpH9OYXCztsHCoy1798017967347.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Celebi de Pokémon, pieza de la serie 30th Go! de miumiu Studio. Figura en PU con Poké Ball sobre base de exhibición. Edición limitada a 99 unidades."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:10"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 5.5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q3"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "220",
+        "entrega": "2027 Q3"
+      },
+      {
         "id": "osaragi-sakamoto-days-1-6-statue-my1qzda2",
         "n": "Osaragi (Sakamoto Days) 1:6 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/fTqwywd3u0W2KT12PN3-51798018658611.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
