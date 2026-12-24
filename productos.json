@@ -43228,7 +43228,7 @@
         "escala": "1:10",
         "disp": "Pre-Orden",
         "estado": "Nuevo",
-        "precio": "1100",
+        "precio": "1200",
         "fotos": [
           "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_JhMmxykBxdLbuGJadcLX1798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
           "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/g6Lp21lsMMOs7dSIk7Av21798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
@@ -43264,7 +43264,7 @@
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-12-24",
-        "reserva": "220",
+        "reserva": "240",
         "entrega": "2027 Q3"
       },
       {
