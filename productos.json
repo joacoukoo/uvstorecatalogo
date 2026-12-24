@@ -43173,6 +43173,61 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "chibi-super-saiyan-kid-goku-dragon-ball-z-1-5-stat-my22gyou",
+        "n": "Chibi Super Saiyan Kid Goku (Dragon Ball Z) 1:5 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V8fR7WLXPB1ThSNYANxsZ1798095176850.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Seagull Studio",
+        "escala": "1:5",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V8fR7WLXPB1ThSNYANxsZ1798095176850.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PTlYhM4TYPhd2XqSHSMol1798095176850.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/B44RCP83c0PlrP38WLEUU1798095176850.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/82TeIN_unDuIHViS6Rv1f1798095176850.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wPNFEGvTdQYLlIaOyLwBp1798095176851.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/27t8vUzF-7Ho4tsB_uS3c1798095176851.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/rhgoqwJeFKhkmsfQI6JOz1798095176851.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PSjmc58N6bYf9U_XHnMCz1798095222311.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua chibi de Kid Goku Super Saiyan de Dragon Ball Z, por Seagull Studio. Edición limitada a 150 unidades."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:5"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 32 cm alto x 15 cm ancho x 15 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura del personaje: 29 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q2"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "600",
+        "entrega": "2027 Q2"
+      },
+      {
         "id": "christmas-limited-kid-goku-bulma-wcf-statue-my22gaxi",
         "n": "Christmas Limited Kid Goku & Bulma WCF Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qx65VTsHBtPARvz_DF3_B1798082305486.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
