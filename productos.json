@@ -43173,6 +43173,57 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "kyojuro-rengoku-childhood-series-demon-slayer-stat-my22io02",
+        "n": "Kyojuro Rengoku Childhood Series (Demon Slayer) Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4p_gBK8AAQ_qghEg1_rPd1798021422868.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "GuGu Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4p_gBK8AAQ_qghEg1_rPd1798021422868.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Kyojuro Rengoku de la serie Childhood, de GUGU Studio. Edición regular White Robe (túnica blanca); variante Crimson Robe (túnica carmesí). Se elige una versión al reservar."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 18 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU importados"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q2"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Versión Crimson Robe: túnica carmesí y pantalón oscuro. Mismas dimensiones, materiales y lanzamiento que la edición regular."
+          }
+        ],
+        "precio_d": "1900",
+        "reserva": "380",
+        "reserva_d": "380",
+        "entrega": "2027 Q2",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/n8t-mQZWInLqknnqWVtOE1798021428956.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "broly-capsule-dragon-ball-statue-my22hgon",
         "n": "Broly Capsule (Dragon Ball) Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tcJ4-focW_mA9mzLqdFfb1798075639642.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
