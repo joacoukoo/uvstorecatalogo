@@ -43173,6 +43173,60 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "osaragi-sakamoto-days-1-6-statue-my1qzda2",
+        "n": "Osaragi (Sakamoto Days) 1:6 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/fTqwywd3u0W2KT12PN3-51798018658611.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Be Moved Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3700",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/fTqwywd3u0W2KT12PN3-51798018658611.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/FvhbsfSlmOJuCzhtTsd8w1798018658611.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/A-IIH5wE5uUjL3fOxTKKw1798018658610.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mPHLi7rIdF8njcwRzlLtz1798018658610.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/gQVZhJoOuaUEC--5z4N-U1798018658611.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9i2uIfgTvzQ5SvIoB0Zzv1798018658611.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/83jWH4LC5V8f8fINK_hYD1798018663737.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Osaragi de Sakamoto Days, elaborada por Be Moved Studio en resina y PU importados. Edición limitada a 198 unidades con placa numerada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 30 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye placa numerada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q1"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "740",
+        "entrega": "2027 Q1"
+      },
+      {
         "id": "leon-s-kennedy-ex-resident-evil-requiem-1-4-statue-my0pnoqq",
         "n": "Leon S. Kennedy EX (Resident Evil Requiem) 1:4 Statue",
         "i": "https://cdn.shopify.com/s/files/1/0879/4728/0664/files/2026-04-10_173437_216__79318.webp?v=1796911583",
