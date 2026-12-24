@@ -43173,6 +43173,51 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "isla-plastic-memories-statue-my22l4vp",
+        "n": "Isla (Plastic Memories) Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C7SirDSjpUXAXepj4QTEm1798096148505.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Cute Creators Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C7SirDSjpUXAXepj4QTEm1798096148505.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5zPEvSLZqUbb2-V_JgT3h1798096148506.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/W_Eq-xEK_wIimK3iDb4eF1798096148506.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6U5tNTeKbYb6spG82TAId1798096148506.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QvzyMJ4bhVhRhBwjXPiaZ1798096148506.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/d-b5nn06BvFhRH2znJa5Q1798096223243.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Isla de Plastic Memories, por Cute Creators Studio, con base de exhibición inspirada en la serie. Edición limitada a 118 unidades."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 27 cm alto x 18 cm ancho x 14 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q3"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "780",
+        "entrega": "2027 Q3"
+      },
+      {
         "id": "kyojuro-rengoku-childhood-series-demon-slayer-stat-my22io02",
         "n": "Kyojuro Rengoku Childhood Series (Demon Slayer) Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4p_gBK8AAQ_qghEg1_rPd1798021422868.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
