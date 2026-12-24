@@ -43173,6 +43173,53 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "gojo-satoru-q-version-jujutsu-kaisen-statue-my1r32xs",
+        "n": "Gojo Satoru Q Version (Jujutsu Kaisen) Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uTc4dAeb8ViffWyyA87ht1798010426639.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Octopos Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1800",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uTc4dAeb8ViffWyyA87ht1798010426639.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/dGhc-IcPCSceQEXgE_NSi1798010426638.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uXVPKSk8Y4EH0nFTFcdgA1798010426638.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KlEEcEyexWoIXrsvL7Na-1798010440566.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua compacta de Gojo Satoru en estilo chibi felino, por Octopos Studio, inspirada en Jujutsu Kaisen. Elaborada en resina y PU importados, con base de exhibición."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 10 cm alto x 8 cm ancho x 11 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Versión Q"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q1"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "360",
+        "entrega": "2027 Q1"
+      },
+      {
         "id": "celebi-30th-go-series-16-pokemon-1-10-statue-my1r18zb",
         "n": "Celebi – 30th Go! Series 16 (Pokémon) 1:10 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_JhMmxykBxdLbuGJadcLX1798017961657.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
