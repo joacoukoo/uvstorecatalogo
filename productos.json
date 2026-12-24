@@ -43173,6 +43173,59 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "bai-yuekui-ling-cage-1-6-statue-my22mhma",
+        "n": "Bai Yuekui (Ling Cage) 1:6 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kufqh_B4_Rn5TpcpIUX_Q1798095960543.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Unique Art",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kufqh_B4_Rn5TpcpIUX_Q1798095960543.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tSy4lEWxjPU02vhgt715Z1798095960544.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/c0eV3XGiev8Zk3Vn3tE901798095960544.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CUH02sjvtuTN8V803kHMQ1798095960544.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1pYIjX1MewYX2jHRP1hk41798095960544.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/R5b72bdkMUWnA2E000mos1798095960545.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kEJCSLHSpswNbGDsXdPTx1798095960545.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/pXXT2VymIxoxlDkTBvcuE1798095960545.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/SF_I_RT33aCra5EplMclz1798095960545.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KuOS52mibTd5kzRPPAc7R1798095978990.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua licenciada de Bai Yuekui de Ling Cage, por UNiQUE ART Studio, con vestuario y base de exhibición."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 27.5 cm alto x 20 cm ancho x 23 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Materiales: PVC, ABS, polystone, tela y aleación"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q4"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "620",
+        "entrega": "2027 Q4"
+      },
+      {
         "id": "isla-plastic-memories-statue-my22l4vp",
         "n": "Isla (Plastic Memories) Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C7SirDSjpUXAXepj4QTEm1798096148505.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
