@@ -43173,6 +43173,48 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "broly-capsule-dragon-ball-statue-my22hgon",
+        "n": "Broly Capsule (Dragon Ball) Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tcJ4-focW_mA9mzLqdFfb1798075639642.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "C Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1700",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tcJ4-focW_mA9mzLqdFfb1798075639642.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ySisibpbc3OnJx7nwqGZH1798075639642.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EW5FqhX35EczqB6nVYrXf1798075648497.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de colección Broly Capsule de Dragon Ball, por C Studio. Elaborada en resina y PU importados."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 12.6 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q2"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "340",
+        "entrega": "2027 Q2"
+      },
+      {
         "id": "chibi-super-saiyan-kid-goku-dragon-ball-z-1-5-stat-my22gyou",
         "n": "Chibi Super Saiyan Kid Goku (Dragon Ball Z) 1:5 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V8fR7WLXPB1ThSNYANxsZ1798095176850.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
