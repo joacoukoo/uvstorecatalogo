@@ -43173,6 +43173,51 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "christmas-limited-kid-goku-bulma-wcf-statue-my22gaxi",
+        "n": "Christmas Limited Kid Goku & Bulma WCF Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qx65VTsHBtPARvz_DF3_B1798082305486.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Hearth Stone Studio",
+        "escala": "WCF",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1600",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qx65VTsHBtPARvz_DF3_B1798082305486.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/16bBPdUX0OH_ozK8RcZq41798082352334.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua navideña de Kid Goku y Bulma, de Dragon Ball, por Hearth Stone Studio. Diseño de formato WCF con sistema de montaje magnético."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 9.5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Formato: WCF"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: 2027 Q2"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-24",
+        "reserva": "320",
+        "entrega": "2027 Q2"
+      },
+      {
         "id": "gojo-satoru-q-version-jujutsu-kaisen-statue-my1r32xs",
         "n": "Gojo Satoru Q Version (Jujutsu Kaisen) Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uTc4dAeb8ViffWyyA87ht1798010426639.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
