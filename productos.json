@@ -43173,6 +43173,69 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "killua-alluka-a-quiet-moment-at-home-1-6-statue-my34jhq2",
+        "n": "Killua & Alluka A Quiet Moment at Home 1:6 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e0qlsM0wxV9PDC3WcxlBP1798182019240.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Manhua Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5600",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e0qlsM0wxV9PDC3WcxlBP1798182019240.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Killua y Alluka Zoldyck de Hunter x Hunter. Versión A, sofá azul."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 22 × 34 × 13 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 120 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye placa metálica numerada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: segundo trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Versión B: sofá rosa. Misma escala, medidas, material y lanzamiento que la versión A."
+          }
+        ],
+        "precio_d": "5600",
+        "reserva": "1120",
+        "reserva_d": "1120",
+        "entrega": "2Q 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/UA21nrB0logmCwDqD-GcM1798182111585.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "cosplay-crocodile-statue-my34j4kv",
         "n": "Cosplay Crocodile Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/61KmWaCazWwEK81Z6RI1G1798163558460.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
