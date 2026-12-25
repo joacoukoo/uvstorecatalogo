@@ -43173,6 +43173,67 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "battle-damaged-gojo-satoru-statue-one-studio-my34ly89",
+        "n": "Battle-Damaged Gojo Satoru Statue – One Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Yoyaw5tl5B31xE0rPOonJ1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "One Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4600",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Yoyaw5tl5B31xE0rPOonJ1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6WrfwnwezBr8lhnTueJKb1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ixFXwqnQYJ7sdKfFAIdDu1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Jg_rMzBijMQGJ4ZzNH2Ak1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/zNzNLjC1vbNwXvm7GfZOE1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EQx6HtQWsqROql7NAfjU31798103768494.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/asZsXwjBZro4xt3AD7WyN1798103768494.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/aa2YR1-P3yVSw-xqfU84d1798103768494.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Phij7e9w1mVPbnIU9W-ox1798103768494.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kDft921Z1E46qmY0Bu0cj1798103768494.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Gojo Satoru (Jujutsu Kaisen) en versión Battle-Damaged."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 35 × 22 × 18 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Ojos con iluminación LED, figura y base"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 168 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Diseño de cabello y pose de mano sujetos a ajuste de producción"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: segundo trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "920",
+        "entrega": "2Q 2027"
+      },
+      {
         "id": "tsubasa-oozora-captain-tsubasa-statue-jh-studio-my34kyf1",
         "n": "Tsubasa Oozora Captain Tsubasa Statue – JH Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YxIiUd5LE9MR4uQaZjGF-1797988820279.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
