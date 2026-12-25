@@ -43173,6 +43173,54 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "flying-nimbus-kid-goku-statue-piccolo-studio-my34oogd",
+        "n": "Flying Nimbus Kid Goku Statue – Piccolo Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LYswFGbtlWXv5-sM13v5Y1798018395872.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Piccolo Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LYswFGbtlWXv5-sM13v5Y1798018395872.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7CHjLWRwdfi-G1wnpTLZC1798018395873.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vpUlWXpmv5qjtCZnRChkm1798018395872.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/J3BTZ-H_0VjJsAvZJhMSw1798018395873.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mcmTM8kLnFloK5kyRWVLZ1798018403371.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de escritorio de Goku niño sobre la nube voladora (Dragon Ball), con muslo de pollo y bola de arroz."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Figura con fijación magnética a la nube y base mediante clavijas ocultas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas y escala aún no anunciadas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: segundo trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "460",
+        "entrega": "2Q 2027"
+      },
+      {
         "id": "usopp-man-eating-flower-accessory-statue-jacksdo-s-my34o5s1",
         "n": "Usopp Man-Eating Flower Accessory Statue – JacksDo Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/MCDkw_T4bbv_bGM4hXhMl1797924729256.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
