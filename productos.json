@@ -75016,6 +75016,91 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "trinity-the-matrix-reloaded-1-6-scale-figure-my3ex5t9",
+        "n": "Trinity (The Matrix Reloaded) 1:6 Scale Figure",
+        "i": "https://cdn.shopify.com/s/files/1/0216/7762/files/MAIN-TRINITY_dc0f7277-a97c-4a3d-b931-bb3d77126ef8.png?v=1798054701",
+        "franquicia": "Otros",
+        "marca": "INART",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4400",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/MAIN-TRINITY_dc0f7277-a97c-4a3d-b931-bb3d77126ef8.png?v=1798054701",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/980759079_1846175236652025_7057199116168113548_n.jpg?v=1798054708",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/981505114_1893648071848345_6683508867543897768_n.jpg?v=1798054708",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/1_6762612f-cd70-4dc1-b88e-6b6d12186e24.jpg?v=1798216382",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/18_1648d077-dc4b-4c32-ae38-6df2b1cdfa39.jpg?v=1798216382",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/19_40f8fb02-5636-4920-ae18-73fd23db4223.jpg?v=1798216382",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/11_5197b276-5d7c-4257-bbe6-a063710a6fcc.jpg?v=1798216382",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/12_4c8e8d3e-01f6-4d20-b0b8-12a245b6529c.jpg?v=1798216382",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/13_e975830e-93cc-4837-a299-7c6f54d16a2c.jpg?v=1798216382",
+          "https://cdn.shopify.com/s/files/1/0216/7762/files/17_4846906e-6670-4120-bc54-e99fdd534e0d.jpg?v=1798216382"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "La icónica Trinity de The Matrix Reloaded capturada en esta figura de colección de 1/6 escala con un nivel de detalle excepcional. Con 10 manos intercambiables permite recrear múltiples poses dinámicas, desde combate hasta poses relajadas. Incluye su legendario atuendo de cuero negro, gafas de sol y arsenal completo de armas en miniatura."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 33 cm (con base)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura sin base: 29,6 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1/6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PVC, ABS, metal fundido, tela y cuero genuino"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cabeza esculpida con cabello esculpido"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "10 manos intercambiables en 5 pares"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Gafas de sol"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Atuendo de cuero negro"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 pistolas en miniatura"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "2 subfusiles en miniatura"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base diorama"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Soporte de metal"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "880",
+        "entrega": "2028 Q1"
+      },
+      {
         "id": "gipsy-danger-heavy-mecha-32cm-figure-my0pk3tx",
         "n": "Gipsy Danger Heavy Mecha 32cm Figure",
         "i": "https://cdn.shopify.com/s/files/1/0216/7762/files/GIPSYDANGERMAIN.jpg?v=1744777837",
