@@ -43173,6 +43173,62 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "diana-pragmata-1-4-statue-thunder-z-my34iqkp",
+        "n": "Diana Pragmata 1:4 Statue – Thunder Z",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/-s3ZPRW7R9cAM-uIMMP9P1798162177653.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Gaming",
+        "marca": "THUNDER Z Studio",
+        "escala": "1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/-s3ZPRW7R9cAM-uIMMP9P1798162177653.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_B7LsZZz-FJkNaoKffrzb1798162177652.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3dTl3-0ufmJXXynsRTrD71798162177652.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Zv2w0RJ2J1rkgIuSV_x8C1798162177652.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7R3DRbI9fg9lzIZgp88s-1798162177652.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C79qn8uEXRLwXqMaoP9A31798162177652.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PURlcfyS4Mbft8eksZ-8g1798162177653.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XUMjVhc9C9HChNP7VZRDM1798162177653.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iXJAR-B5FgZT7RMJo19yI1798162226296.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Diana, del videojuego Pragmata, por THUNDER Z Studio."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:4"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 32 × 19 × 19 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU importado"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 50 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: primer trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "900",
+        "entrega": "1Q 2027"
+      },
+      {
         "id": "satoru-gojo-1-3-bust-statue-my34i7w6",
         "n": "Satoru Gojo 1:3 Bust Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/s6WGzLUFNTBl8FkCAQh751798181686613.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
