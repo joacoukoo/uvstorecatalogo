@@ -43173,6 +43173,61 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "usopp-man-eating-flower-accessory-statue-jacksdo-s-my34o5s1",
+        "n": "Usopp Man-Eating Flower Accessory Statue – JacksDo Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/MCDkw_T4bbv_bGM4hXhMl1797924729256.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "JacksDo Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/MCDkw_T4bbv_bGM4hXhMl1797924729256.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Accesorio de flor carnívora de Usopp (One Piece), versión A verde."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 14 × 16 × 13 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina GK"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Compatible con Usopp Figuarts; incluye únicamente la flor, no la figura de Usopp"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: primer trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Versión B, flor roja. Mismas dimensiones y material. Incluye únicamente la flor; no incluye Usopp Figuarts."
+          }
+        ],
+        "precio_d": "1300",
+        "reserva": "260",
+        "reserva_d": "260",
+        "entrega": "1Q 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/oBoyF3CQltTspcfkXp-Oe1797924735243.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "battle-damaged-gojo-satoru-statue-one-studio-my34ly89",
         "n": "Battle-Damaged Gojo Satoru Statue – One Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Yoyaw5tl5B31xE0rPOonJ1798103768493.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
