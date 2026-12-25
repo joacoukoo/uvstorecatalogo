@@ -43173,6 +43173,66 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "satoru-gojo-1-3-bust-statue-my34i7w6",
+        "n": "Satoru Gojo 1:3 Bust Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/s6WGzLUFNTBl8FkCAQh751798181686613.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "ADAM X EVE Studio",
+        "escala": "1:3",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/s6WGzLUFNTBl8FkCAQh751798181686613.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/519Kq9545i4_BDD8JCdWE1798181686613.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/dbV5NqdodtZ6eg40zFgWN1798181686614.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KlY4_8iO2JLhbfSMGB6MZ1798181686614.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LxczZrQS2sOmiNHtAwL5p1798181686614.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_J0_vTQZ1K5jylStJlcEr1798181686615.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/u4YbdzYd4hEb2wS_WmF_x1798181686615.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RegtPFIv6YU0ACoJonyc91798181686615.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NTslBp3AhwXdiTm0mghn21798181810983.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Busto de Satoru Gojo de Jujutsu Kaisen."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:3"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 35 × 25 × 25 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU (cuerpo) y polystone (base)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 188 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Diseño final de la base en desarrollo"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: segundo trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "860",
+        "entrega": "2Q 2027"
+      },
+      {
         "id": "hatsune-miku-symphony-yellow-rose-1-6-statue-my34hq9o",
         "n": "Hatsune Miku Symphony Yellow Rose 1:6 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9btc1LxeQ39iVF19aTwTm1798185250294.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
