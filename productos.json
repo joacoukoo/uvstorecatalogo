@@ -43173,6 +43173,57 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "tsubasa-oozora-captain-tsubasa-statue-jh-studio-my34kyf1",
+        "n": "Tsubasa Oozora Captain Tsubasa Statue – JH Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YxIiUd5LE9MR4uQaZjGF-1797988820279.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "JH Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YxIiUd5LE9MR4uQaZjGF-1797988820279.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5gDmeJpliInhxXpKchLp11797988820279.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tgVNZtc2KQi94rb9WwxN_1797988820279.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C_DMS4hDNou6gOtAcKS7b1797988874607.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Tsubasa Oozora (Supercampeones)."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 8.5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye figura, base de césped y balón"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 68 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: primer trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "460",
+        "entrega": "1Q 2027"
+      },
+      {
         "id": "killua-alluka-a-quiet-moment-at-home-1-6-statue-my34jhq2",
         "n": "Killua & Alluka A Quiet Moment at Home 1:6 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e0qlsM0wxV9PDC3WcxlBP1798182019240.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
