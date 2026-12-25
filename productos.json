@@ -43173,6 +43173,58 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "hatsune-miku-symphony-yellow-rose-1-6-statue-my34hq9o",
+        "n": "Hatsune Miku Symphony Yellow Rose 1:6 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9btc1LxeQ39iVF19aTwTm1798185250294.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Forging Sword Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9btc1LxeQ39iVF19aTwTm1798185250294.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/gsc4ZEd4I7s8nLX08l8Tg1798185250294.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/x5u8Y3zA_pVX5XHwOwdMg1798185250295.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/F9RvTbPRtjzt4jhptuH8_1798185250295.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/eB5qI4cbiVxg-yqTvjf4W1798185285821.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua Hatsune Miku Symphony Yellow Rose, de Forging Sword Studio."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 27 × 17.2 × 17.2 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina, PU y base de acrílico transparente con diseño"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 128 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: segundo trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "680",
+        "entrega": "2Q 2027"
+      },
+      {
         "id": "bai-yuekui-ling-cage-1-6-statue-my22mhma",
         "n": "Bai Yuekui (Ling Cage) 1:6 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kufqh_B4_Rn5TpcpIUX_Q1798095960543.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
