@@ -43173,6 +43173,59 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "cosplay-crocodile-statue-my34j4kv",
+        "n": "Cosplay Crocodile Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/61KmWaCazWwEK81Z6RI1G1798163558460.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Otros",
+        "marca": "Lingmao Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/61KmWaCazWwEK81Z6RI1G1798163558460.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YioSVnmsNPbBkAjJ-TLxJ1798163558461.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RyMixCANfn9ARItFpFdLY1798163558461.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JJN8HcwNF3xvNPb-b4Ie11798163558461.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Ik37oRfGl7d87Pwu53QIk1798163558461.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/as_3NXZ4tR_9znACCkFwL1798163637928.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua Cosplay Crocodile, creación original de Lingmao Studio."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 15 × 14 × 13 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU de alta calidad y polystone"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 88 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye figura y base de exhibición"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: segundo trimestre 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-25",
+        "reserva": "500",
+        "entrega": "2Q 2027"
+      },
+      {
         "id": "diana-pragmata-1-4-statue-thunder-z-my34iqkp",
         "n": "Diana Pragmata 1:4 Statue – Thunder Z",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/-s3ZPRW7R9cAM-uIMMP9P1798162177653.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
