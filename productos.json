@@ -75646,6 +75646,72 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "jack-skellington-the-nightmare-before-christmas-on-my4qdcsj",
+        "n": "Jack Skellington – The Nightmare Before Christmas One:12 Collective",
+        "i": "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/6/a/20074.Jpg",
+        "franquicia": "Otros",
+        "marca": "Mezco",
+        "escala": "1:12",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1400",
+        "fotos": [
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/6/a/20074.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/6/c/20076.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/6/e/20078.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/0/20080.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/2/20082.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/4/20084.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/6/20086.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/8/20088.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/a/20090.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/7/c/20092.Jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Jack Skellington, el Rey Calabaza de Halloween Town, en una figura articulada de Mezco inspirada en The Nightmare Before Christmas de Tim Burton. Incluye múltiples expresiones y accesorios para recrear sus experimentos, además de su fiel fantasma Zero."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:12"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "6 cabezas y 12 manos intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Traje a rayas, corbatín con forma de murciélago y zapatos de vestir"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Microscopio, matraces, vaso de precipitados y tubos de ensayo"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Bolsa, lupa, Zero con su bastón de caramelo y plato"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de exhibición y soporte de pose ajustable"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado del fabricante: julio a septiembre de 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "280",
+        "entrega": "Q3 2027 (lanzamiento estimado)",
+        "cantidad": "2"
+      },
+      {
         "id": "trinity-the-matrix-reloaded-1-6-scale-figure-my3ex5t9",
         "n": "Trinity (The Matrix Reloaded) 1:6 Scale Figure",
         "i": "https://cdn.shopify.com/s/files/1/0216/7762/files/MAIN-TRINITY_dc0f7277-a97c-4a3d-b931-bb3d77126ef8.png?v=1798054701",
