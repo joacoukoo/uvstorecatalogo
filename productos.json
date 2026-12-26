@@ -43173,6 +43173,58 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "ssj4-gogeta-1-6-statue-wodefa-studio-my4k0hne",
+        "n": "SSJ4 Gogeta 1:6 Statue – Wodefa Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/sWpNj7H578ci756SrI-O11798294931463.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Wodefa Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3200",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/sWpNj7H578ci756SrI-O11798294931463.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/DKOlHnAMBfNrgtgS-C5bf1798294931463.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Ly6KiLw-HMLstgxvHU44p1798294931463.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TJaDbJQptFw5T3QlHaWCv1798294931463.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZsJF6tmOS0vuWyi9yXHih1798294935701.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Gogeta Super Saiyan 4 de Dragon Ball."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 38 × 23 × 20 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 99 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "640",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "flying-nimbus-kid-goku-statue-piccolo-studio-my34oogd",
         "n": "Flying Nimbus Kid Goku Statue – Piccolo Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LYswFGbtlWXv5-sM13v5Y1798018395872.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
