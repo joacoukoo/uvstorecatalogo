@@ -43173,6 +43173,69 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "gojo-satoru-1-6-1-4-statue-wm-studio-my4k35al",
+        "n": "Gojo Satoru 1:6 / 1:4 Statue – WM Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XbEVOBPBCSvQUCm2b00s31798105014197.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "WM Studio",
+        "escala": "1:6 / 1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XbEVOBPBCSvQUCm2b00s31798105014197.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Satoru Gojo de Jujutsu Kaisen. Edición regular escala 1:6."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 22.6 cm alto × 16.2 cm ancho × 15.9 cm profundidad."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Resina importada y PU. Incluye base y tres cabezas (rostro descubierto, venda negra, venda blanca), dos bases de cabeza y tarjeta numerada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Variante escala 1:4."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 33.9 cm alto × 24.3 cm ancho × 23.8 cm profundidad."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Resina importada y PU. Incluye base, tres cabezas, dos bases de cabeza y tarjeta numerada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "precio_d": "4500",
+        "reserva": "620",
+        "reserva_d": "900",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EKXB_ERjNv4jxge-vHKmx1798105021756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "zero-club-frieza-bust-zc-studio-my4k1umd",
         "n": "Zero Club Frieza Bust – ZC Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qepuHKrtCG4xHiXCe6Mr71798292471128.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
