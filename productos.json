@@ -43173,6 +43173,60 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "attack-titan-eren-yeager-nine-titans-series-2-stat-my4k7nab",
+        "n": "Attack Titan Eren Yeager Nine Titans Series #2 Statue – VK Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QEzzCvED1l8ekWmMEB2uV1798017880721.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "VK Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QEzzCvED1l8ekWmMEB2uV1798017880721.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ukv6gneju-ztsvtQMtPg61798017880721.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/UyRgFjcdpInsuxyVOMscd1798017880721.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/nIiNNN4wLMJ2VOxXcUFMd1798017880721.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/x4MkR7GtlTQI9jiRhubRD1798017880722.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V5HobzRY73X4VKM6Iib4S1798017880722.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/AF4rm_GAL-K1TVUR-iahQ1798017886745.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Eren Yeager en su forma de Titán de Ataque, segunda entrega de la serie Nine Titans."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 35 × 22 × 21 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye figura, base diorama, iluminación LED en la cabeza y tarjeta numerada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 98 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "780",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "mizutsune-long-sword-display-statue-dragon-realm-s-my4k6ajk",
         "n": "Mizutsune Long Sword Display Statue – Dragon Realm Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_eZiHepBBCcjMpiyAL8TP1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
