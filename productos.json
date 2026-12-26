@@ -43173,6 +43173,54 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "daolon-wong-jackie-chan-adventures-statue-holy-lor-my4k8cos",
+        "n": "DaoLon Wong Jackie Chan Adventures Statue – Holy Lord Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/U9VMYdocBgx1v-7N7q7o51797867144811.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Otros",
+        "marca": "Holy Lord Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/U9VMYdocBgx1v-7N7q7o51797867144811.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/hu7YBudb3g4dOoGRUOc5e1797867150636.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Ttk7ZU6jdCmx-PVINBpPQ1797867154277.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Aj0Fy8hkRpTh1-sT-Z6rz1797867160369.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NGMhVeFi13fNGjf0FGByn1797867198024.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de DaoLon Wong de Jackie Chan Adventures."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 23 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 40 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "500",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "attack-titan-eren-yeager-nine-titans-series-2-stat-my4k7nab",
         "n": "Attack Titan Eren Yeager Nine Titans Series #2 Statue – VK Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QEzzCvED1l8ekWmMEB2uV1798017880721.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
