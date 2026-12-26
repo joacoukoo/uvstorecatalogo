@@ -43173,6 +43173,67 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "nana-osaki-nana-1-6-statue-black-studio-my4k9mti",
+        "n": "Nana Osaki NANA 1:6 Statue – BLACK Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/x_qyFOx6ZoCSfNvC-aoy-1797836704666.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Black Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/x_qyFOx6ZoCSfNvC-aoy-1797836704666.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/jle74qm12VLtShj1hbeaE1797836704666.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C4DEXPccTavoo-7YLSKpB1797836704666.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ol1lW5lHSWwnYkDAOCjgw1797836704666.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4J4NpbxvEy7LlaSGBcRdL1797836704667.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Oi-RY3UDuXB46TrFhy4Ej1797836704667.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CqHwE7MDbXRMDCVISeL2H1797836704667.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Ot3MDRhdPNe1U_iTec_kg1797836704667.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/aBNsXecwicSn0WRUHCGU31797836704667.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VfwQMcnwBOnK5v5ENlWQF1797836712773.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Nana Osaki de NANA."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 30 × 28 × 28 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye dos cabezas y base para cabeza"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 288 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q3 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "820",
+        "entrega": "Q3 2027"
+      },
+      {
         "id": "magnamalo-monster-hunter-rise-statue-dragon-realm--my4k8zd9",
         "n": "Magnamalo Monster Hunter Rise Statue – Dragon Realm Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uiST_ahn2iTLnqUqN9jPg1797834484199.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
