@@ -43173,6 +43173,56 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "magnamalo-monster-hunter-rise-statue-dragon-realm--my4k8zd9",
+        "n": "Magnamalo Monster Hunter Rise Statue – Dragon Realm Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uiST_ahn2iTLnqUqN9jPg1797834484199.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Gaming",
+        "marca": "Dragon Realm Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2800",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uiST_ahn2iTLnqUqN9jPg1797834484199.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/W6jSUTrOHhAJ2hzRigkO21797834484199.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5GbgT94dBozxGItP4KT0h1797834484199.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/K6N5VGKLf0MiNgQOn6nCY1797834484199.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/0SMLHAmooA5hMOCFZZb-W1797834484200.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/U3k8X6qjStXFCEhLO3ViU1797834484200.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/fguwsRYDcukTUVoLpwA781797834548888.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Magnamalo de Monster Hunter Rise."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 25.5 × 19.5 × 17.5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y polystone"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 222 unidades, con placa numerada individualmente"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "560",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "daolon-wong-jackie-chan-adventures-statue-holy-lor-my4k8cos",
         "n": "DaoLon Wong Jackie Chan Adventures Statue – Holy Lord Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/U9VMYdocBgx1v-7N7q7o51797867144811.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
