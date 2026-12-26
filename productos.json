@@ -43173,6 +43173,53 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "zero-club-frieza-bust-zc-studio-my4k1umd",
+        "n": "Zero Club Frieza Bust – ZC Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qepuHKrtCG4xHiXCe6Mr71798292471128.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "ZC Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qepuHKrtCG4xHiXCe6Mr71798292471128.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/dD1ru9nqjRgayDXTfJ-le1798292471128.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/u2WDkYxYvmjlMohZLOyig1798292471128.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/h3bZexRiXmOutaDobD1-d1798292473935.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Busto de Frieza de la serie Zero Club de Dragon Ball."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura indicada: 15 cm (figura: 8 cm; fondo acrílico: 20 cm)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 88 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "500",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "son-goku-dragon-ball-z-1-6-statue-xd-studio-my4k19bx",
         "n": "Son Goku Dragon Ball Z 1:6 Statue – XD Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PfScvDtZc5Ui_6qF-ZqdU1798294112525.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
