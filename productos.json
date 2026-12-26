@@ -43173,6 +43173,58 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "yoruichi-shihoin-bleach-1-6-statue-cross-studio-my4k4gel",
+        "n": "Yoruichi Shihoin Bleach 1:6 Statue – Cross Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/A6VFFjqfH4rxrHjVKRmNd1798294495538.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Cross Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/A6VFFjqfH4rxrHjVKRmNd1798294495538.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Kxmb3ZSSRPgajX3mIkMDb1798294558767.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/xllvdvYEO7iLBBQVOhWQS1798294558768.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/X3_-KsBm4rLsWRgwvS-LF1798294558768.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C0o3PiC7xuiQX1CyT_QnV1798294511739.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Yoruichi Shihoin de Bleach."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 32 × 22 × 15 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 168 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: primer semestre de 2027 (sujeto a confirmación del estudio)."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "700",
+        "entrega": "Q1–Q2 2027"
+      },
+      {
         "id": "gojo-satoru-1-6-1-4-statue-wm-studio-my4k35al",
         "n": "Gojo Satoru 1:6 / 1:4 Statue – WM Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XbEVOBPBCSvQUCm2b00s31798105014197.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
