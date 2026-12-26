@@ -75646,6 +75646,76 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "sally-the-nightmare-before-christmas-one-12-collec-my4qe46a",
+        "n": "Sally – The Nightmare Before Christmas One:12 Collective",
+        "i": "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/a/6/20134.Jpg",
+        "franquicia": "Otros",
+        "marca": "Mezco",
+        "escala": "1:12 - 17CM",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1400",
+        "fotos": [
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/a/6/20134.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/a/8/20136.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/a/a/20138.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/a/c/20140.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/a/e/20142.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/b/0/20144.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/b/2/20146.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/b/4/20148.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/b/6/20150.Jpg",
+          "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/b/8/20152.Jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Sally llega a la colección One:12 Collective de Mezco con su inconfundible vestido de retazos y numerosos accesorios inspirados en The Nightmare Before Christmas de Tim Burton. Sus expresiones y ojos intercambiables permiten recrear escenas de Halloween Town."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:12, altura aproximada 17 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Más de 30 puntos de articulación"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "5 rostros, 3 opciones de ojos y 11 manos intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Vestido de retazos y zapatos negros"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Frasco y planta de belladona, botella, cesta y flor"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Calabaza, gato negro y lápida"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de exhibición y soporte de pose ajustable"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado del fabricante: julio a septiembre de 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "280",
+        "entrega": "Q3 2027 (lanzamiento estimado)",
+        "cantidad": "3"
+      },
+      {
         "id": "jack-skellington-the-nightmare-before-christmas-on-my4qdcsj",
         "n": "Jack Skellington – The Nightmare Before Christmas One:12 Collective",
         "i": "https://www.mezcotoyz.com/mas_assets/cache/image/4/e/6/a/20074.Jpg",
