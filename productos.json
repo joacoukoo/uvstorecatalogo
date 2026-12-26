@@ -43173,6 +43173,60 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "asuka-rei-angel-wings-1-6-statue-zhimeng-studio-my4k5p4c",
+        "n": "Asuka & Rei Angel Wings 1:6 Statue – Zhimeng Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Y_uBJteRUZc3MylilUScK1798296577634.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Zhimeng Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "6600",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Y_uBJteRUZc3MylilUScK1798296577634.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/MdF9XvMeUJiPmQstMARhH1798296608842.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/euPYarkGAw-dtmpCEhlQ81798296608843.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5IusbNiZYGGel5wotQXcD1798296608843.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/MpoGcKn_a2fRI5pDYG4Tk1798296671725.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/BwkU68yqTrFQOu6B2ji2b1798296671725.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/zqLLUXfR8IooYXwv6Y_XV1798296429751.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Asuka Langley Soryu y Rei Ayanami en la versión Angel Wings de Neon Genesis Evangelion."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 37 × 38 × 22 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 188 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "1320",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "filene-shadowverse-1-7-statue-gak-studio-my4k4zot",
         "n": "Filene Shadowverse 1:7 Statue – GAK Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9hsApaC_HJGHVZdlF7KPo1798295541588.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
