@@ -43173,6 +43173,56 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "mizutsune-long-sword-display-statue-dragon-realm-s-my4k6ajk",
+        "n": "Mizutsune Long Sword Display Statue – Dragon Realm Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_eZiHepBBCcjMpiyAL8TP1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Gaming",
+        "marca": "Dragon Realm Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_eZiHepBBCcjMpiyAL8TP1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6p2F5l2yF-f-z8gcP9o0q1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EPRPhFDuDdv_cQ3pjkr6M1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/f7BUHxSYBWUtfIjVEcaaK1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/q_JBVoJbYSbuD9Hb0LKHf1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JLJkSrsPU2LATmhbHs8vt1798295919891.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZiGVW0YorKwpmz9vTaYsG1798295924554.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua decorativa de la espada Mizutsune de Monster Hunter, representada en una base de exhibición."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 37 × 19 × 10.5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 198 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-26",
+        "reserva": "400",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "asuka-rei-angel-wings-1-6-statue-zhimeng-studio-my4k5p4c",
         "n": "Asuka & Rei Angel Wings 1:6 Statue – Zhimeng Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Y_uBJteRUZc3MylilUScK1798296577634.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
