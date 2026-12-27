@@ -43173,6 +43173,53 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "ichigo-kurosaki-bleach-1-6-statue-one-studio-my5zlg3k",
+        "n": "Ichigo Kurosaki - Bleach 1:6 Statue (One Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TeR8tJT5d1vf7qDyqp_6Z1797776589605.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "One Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TeR8tJT5d1vf7qDyqp_6Z1797776589605.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Ichigo Kurosaki en resina y PU. Edición Standard 1:6."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas según pose: 31 × 27 × 20 cm o 35 × 21 × 26 cm (alto × ancho × profundidad)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q3 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Edición Deluxe 1:6: medidas según pose, 51 × 40 × 25 cm o 51 × 37 × 25 cm (alto × ancho × profundidad). Resina y PU. Q3 2027."
+          }
+        ],
+        "precio_d": "6900",
+        "reserva": "880",
+        "reserva_d": "1380",
+        "entrega": "Q3 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/IUZKffciHUYktWJbKdbnX1797776601022.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "matrix-of-leadership-transformers-1-1-statue-cosmi-my5zl6f8",
         "n": "Matrix of Leadership - Transformers 1:1 Statue (Cosmic Brother Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/OKAyYkL2Q7wGcuL1DDxRz1797928522689.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
