@@ -43173,6 +43173,53 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "pickle-baki-1-6-1-4-statue-windseeker-studio-my5zmetl",
+        "n": "Pickle - Baki 1:6 / 1:4 Statue (Windseeker Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wrxt03NQLPSWDMLBKfPXT1797689009997.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Windseeker Studio",
+        "escala": "1:6 / 1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4800",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wrxt03NQLPSWDMLBKfPXT1797689009997.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Pickle de Baki, fabricada en resina y PU."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición regular 1:6: 40 cm alto × 25 cm ancho × 16 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Variante escala 1:4: 60 cm alto × 33 cm ancho × 21 cm profundidad. Material de resina y PU; Q2 2027."
+          }
+        ],
+        "precio_d": "6700",
+        "reserva": "960",
+        "reserva_d": "1340",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vr2N6t_sDf08Sf0Q-UiHK1797689014857.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "zhuque-zhuyao-mechanical-lifeform-head-sculpture-m-my5zlzfm",
         "n": "Zhuque Zhuyao - Mechanical Lifeform Head Sculpture (MadMuse Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/T0kxTgShQoBw7-3btDK4P1798221808621.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
