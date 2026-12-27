@@ -43173,6 +43173,54 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "super-saiyan-goku-dragon-ball-1-6-statue-lp-x-ins--my5zitsq",
+        "n": "Super Saiyan Goku - Dragon Ball 1:6 Statue (LP x INS Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/X14uXhlDlWsrTV0atQWUI1797687734757.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "LP Studio x INS Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/X14uXhlDlWsrTV0atQWUI1797687734757.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/AuAIDTqzn283k3C6HK5Jr1797687734761.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/xWghVVdbRGqezHdnIMqKo1797687734765.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/bsOA6YR96QcsuV7TsC7jn1797687734766.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KRWarffvRYXerLpoOgDXY1797687742822.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Super Saiyan Goku en escala 1:6. Edición limitada de 88 piezas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 36.2 cm alto × 23.2 cm ancho × 21.6 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base con iluminación LED"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "reserva": "880",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "nana-osaki-nana-1-6-statue-black-studio-my4k9mti",
         "n": "Nana Osaki NANA 1:6 Statue – BLACK Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/x_qyFOx6ZoCSfNvC-aoy-1797836704666.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
