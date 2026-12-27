@@ -43173,6 +43173,59 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "shimizu-hinako-silent-hill-f-1-4-statue-silver-win-my5zjtjd",
+        "n": "Shimizu Hinako - Silent Hill f 1:4 Statue (Silver Wings Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NCWm7XW1eivGQR76zABXR1797836616542.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Gaming",
+        "marca": "Silver Wings Studio",
+        "escala": "1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "6000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NCWm7XW1eivGQR76zABXR1797836616542.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5W-io9NHpIGdDZWQsTQKH1797836616542.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tbVDmxNSSXm8qegK3g-pD1797836616542.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1zaAZmkof3-8nYFyQhg-Z1797836616542.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/q647kipxhstrr2MpkpdwP1797836616543.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z0bMIkN8WdrybcsdUNlFG1797836616543.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/em-tTLFVEoehsR-qCad_O1797836616543.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JTifkDGpLP5_5IoAU59kk1797836616543.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/xD1KxAWVhzuP7Dgo70xAq1797836616543.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/jiS_eGrzRoE3UpI-_q1rH1797836616544.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua coleccionable de Shimizu Hinako, de Silent Hill f, en escala 1:4. Edición limitada a 128 piezas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 45 cm alto × 27 cm ancho × 23 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye figura, espada intercambiable y muñeca"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q3 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "reserva": "1200",
+        "entrega": "Q3 2027"
+      },
+      {
         "id": "super-saiyan-goku-dragon-ball-1-6-statue-lp-x-ins--my5zitsq",
         "n": "Super Saiyan Goku - Dragon Ball 1:6 Statue (LP x INS Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/X14uXhlDlWsrTV0atQWUI1797687734757.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
