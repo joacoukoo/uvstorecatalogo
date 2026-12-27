@@ -43173,6 +43173,55 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "matrix-of-leadership-transformers-1-1-statue-cosmi-my5zl6f8",
+        "n": "Matrix of Leadership - Transformers 1:1 Statue (Cosmic Brother Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/OKAyYkL2Q7wGcuL1DDxRz1797928522689.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Transformers",
+        "marca": "Cosmic Brother Studio",
+        "escala": "1:1",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "11000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/OKAyYkL2Q7wGcuL1DDxRz1797928522689.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9n5FbO1b3R2naljwhtjB61797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/eejsyHQZjXKYDoqYUL8g-1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/bxjrR4O8B_4uNCghP1NDM1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wq53ygUTMRTYV20r0pJeX1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5qZA86ZveLthGOkfL12Fd1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/IJ74Mevs3xQaERgfwXw4x1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/rE7bqbSjbWWUTftFEFk0D1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/GGMC8AKCqT92KD_nw6tTn1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Oi5yX3z_cGrzyAwpVl5iP1797928522690.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Réplica coleccionable decorativa de la Matrix of Leadership de Transformers a escala 1:1. Edición limitada de 58 piezas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 29 cm alto × 68 cm ancho × 24 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q4 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "reserva": "2200",
+        "entrega": "Q4 2027"
+      },
+      {
         "id": "heavenly-tyrant-toji-fushiguro-ss-series-1-statue--my5zktum",
         "n": "Heavenly Tyrant Toji Fushiguro - SS Series #1 Statue (Veyra Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5Yd5lvPZ34L14XX8JyTIw1797930817281.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
