@@ -43173,6 +43173,54 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "heavenly-tyrant-toji-fushiguro-ss-series-1-statue--my5zktum",
+        "n": "Heavenly Tyrant Toji Fushiguro - SS Series #1 Statue (Veyra Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5Yd5lvPZ34L14XX8JyTIw1797930817281.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Veyra Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "10500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5Yd5lvPZ34L14XX8JyTIw1797930817281.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZQWpcbKCmG9crVR8s6c6l1797930817281.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Cf3H7W7IfKKxh5z3HkR5d1797930817281.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VRSTHaUIN13NhkfsAEE3g1797930817281.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Yl-FyDuFtb20FEGvdVaPN1797930822885.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Toji Fushiguro de Jujutsu Kaisen, SS Series #1 Heavenly Tyrant. Edición limitada de 99 piezas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 50 cm alto × 45 cm ancho × 40 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "El fabricante indica que el rostro tendrá modificaciones adicionales"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q1 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "reserva": "2100",
+        "entrega": "Q1 2027"
+      },
+      {
         "id": "shimizu-hinako-silent-hill-f-1-4-statue-silver-win-my5zjtjd",
         "n": "Shimizu Hinako - Silent Hill f 1:4 Statue (Silver Wings Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NCWm7XW1eivGQR76zABXR1797836616542.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
