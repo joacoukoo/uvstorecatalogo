@@ -43173,6 +43173,57 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "atem-yu-gi-oh-statue-aibo-studio-my5zlqii",
+        "n": "Atem - Yu-Gi-Oh! Statue (AIBO Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/OPdaJUlwWccOgy5izy35G1797988219940.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "AIBO Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "7900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/OPdaJUlwWccOgy5izy35G1797988219940.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Atem montado a caballo, en resina y PU, limitada a 88 piezas. Edición Regular."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 33 cm alto × 25 cm ancho × 48 cm profundidad"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye torso montado, caballo, base con temática del desierto y capa"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q1 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-27",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Edición Regular + DLC: incluye la edición Regular más torso de invocación con Duel Disk, base de busto y capa adicional."
+          }
+        ],
+        "precio_d": "8900",
+        "reserva": "1580",
+        "reserva_d": "1780",
+        "entrega": "Q1 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KC5QtPi8s0HqX45KACT0V1797988225667.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "ichigo-kurosaki-bleach-1-6-statue-one-studio-my5zlg3k",
         "n": "Ichigo Kurosaki - Bleach 1:6 Statue (One Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TeR8tJT5d1vf7qDyqp_6Z1797776589605.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
