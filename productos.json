@@ -43173,6 +43173,57 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "suit-satoru-gojo-1-4-statue-prologue-studio-my7g83xb",
+        "n": "Suit Satoru Gojo 1:4 Statue – Prologue Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YZK2nXFtnWQvkRL_5PaTW1798379790131.jpg",
+        "franquicia": "Anime",
+        "marca": "Prologue Studio",
+        "escala": "1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YZK2nXFtnWQvkRL_5PaTW1798379790131.jpg",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/pQcOo2UUZNmne5uU1bee61798379790131.webp",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EJ2kaOzQwCaHdL0yZrSNC1798379790131.webp",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/k55grCCVcHKeLbHfxX3h21798379790132.webp",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/82HdAWqbEGU5gX2xeTowo1798379790132.webp",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/eBJwQyI9l5KlRFAy7YwK51798379790132.webp",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZosE_49MIXo4nLWZ1VS901798379790132.webp",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NPe3yMCIqyolTL6U-iDvt1798379795695.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Satoru Gojo vestido de traje de Jujutsu Kaisen."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:4"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 53 × 26 × 20 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-28",
+        "reserva": "1000",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "return-to-avalon-saber-statue-best-studio-my7g7pr0",
         "n": "Return to Avalon Saber Statue – Best Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4w9nrQaQv2vOyTzzSJg-Y1798421139523.jpg",
