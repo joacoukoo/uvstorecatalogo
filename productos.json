@@ -43173,6 +43173,61 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "skyward-sword-fi-1-6-1-4-statue-wake-studio-my7g9ed5",
+        "n": "Skyward Sword Fi 1:6 / 1:4 Statue – Wake Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PvziY0fGwnBbjzLf3o96G1798471458899.webp",
+        "franquicia": "Gaming",
+        "marca": "Wake Studio",
+        "escala": "1:6 / 1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "6100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PvziY0fGwnBbjzLf3o96G1798471458899.webp"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Fi de The Legend of Zelda: Skyward Sword."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala regular: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 35 × 27.5 × 12.2 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-28",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Variante escala 1:4: 52 × 41.25 × 18.3 cm. Fabricada en resina importada y PU."
+          }
+        ],
+        "precio_d": "9000",
+        "reserva": "1220",
+        "reserva_d": "1800",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/cP5lBd7sguYpwcyeKtArT1798471507680.webp"
+        ]
+      },
+      {
         "id": "ulquiorra-cifer-1-6-1-4-statue-ugg-studio-my7g916k",
         "n": "Ulquiorra Cifer 1:6 / 1:4 Statue – UGG Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Twq1ra89xjzcUXthwReBi1798454482458.jpg",
