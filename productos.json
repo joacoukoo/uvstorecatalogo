@@ -43173,6 +43173,65 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "blackbeard-marshall-d-teach-dark-dark-tremor-tremo-my7g8ktp",
+        "n": "Blackbeard Marshall D. Teach Dark-Dark & Tremor-Tremor Statue – Zzz Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_9DJXZjZLyoDi5Dcg8WV01798420901842.jpg",
+        "franquicia": "Anime",
+        "marca": "Zzz Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_9DJXZjZLyoDi5Dcg8WV01798420901842.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Marshall D. Teach (Barbanegra) de One Piece. Versión A con ojos normales."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 12 × 13.6 × 11.6 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye estatua, base y tarjeta numerada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada a 78 unidades entre ambas versiones"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q1 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-28",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Versión B: Berserk Eyes (ojos en modo furia). Misma estatua, base y tarjeta numerada."
+          }
+        ],
+        "precio_d": "2500",
+        "reserva": "500",
+        "reserva_d": "500",
+        "entrega": "Q1 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QkI4BIS4xFuKmGIokVtF11798420922108.jpg"
+        ]
+      },
+      {
         "id": "suit-satoru-gojo-1-4-statue-prologue-studio-my7g83xb",
         "n": "Suit Satoru Gojo 1:4 Statue – Prologue Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YZK2nXFtnWQvkRL_5PaTW1798379790131.jpg",
