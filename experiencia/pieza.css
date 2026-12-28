@@ -1,0 +1,35 @@
+/* Ficha de una figura dentro del recorrido (la abre pieza.js). */
+.pieza{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;color:#fff;overflow:hidden}
+.pieza[open]{display:grid;place-items:center}
+.pieza::backdrop{background:#04061099;backdrop-filter:blur(7px)}
+.pieza-panel{position:relative;width:min(92vw,1080px);height:min(82svh,660px);display:grid;grid-template-columns:1.05fr 1fr;border-radius:20px;border:1px solid #bcd2ff80;overflow:hidden;background:linear-gradient(120deg,#1a2039f2,#1d1638f2 60%,#14324df2);box-shadow:0 0 80px #ab7fff50,0 40px 120px #060411a6}
+.pieza-fotos{position:relative;min-height:0;display:flex;flex-direction:column;background:#090c19}
+.pieza-foto{flex:1;min-height:0;width:100%;object-fit:contain;display:block}
+.pieza-minis{display:flex;gap:8px;padding:12px;justify-content:center}
+.pieza-minis button{width:54px;height:54px;padding:0;border:1px solid #ffffff38;border-radius:9px;overflow:hidden;background:none;opacity:.6}
+.pieza-minis button[aria-current=true]{opacity:1;border-color:#d7bbff;box-shadow:0 0 12px #c2a0ff80}
+.pieza-minis button:hover{opacity:1}
+.pieza-minis img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+.pieza-info{padding:clamp(20px,3vw,42px);padding-top:64px;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;align-items:flex-start}
+.pieza-info h2{font-size:clamp(30px,3.7vw,52px);letter-spacing:-.055em;line-height:.95;margin:12px 0 14px}
+.pieza-info p{font-size:15px;line-height:1.5;color:#d2cee3;margin:0 0 18px}
+.pieza-datos{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin:0 0 24px;width:100%}
+.pieza-datos dt{font-size:12px;color:#b8b1d2}
+.pieza-datos dd{margin:2px 0 0;font-size:17px;font-weight:750;letter-spacing:-.02em}
+.pieza-acciones{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.pieza-acciones .cta2{display:inline-flex;align-items:center;min-height:42px}
+.pieza-pasos{margin-top:auto;width:100%;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #ffffff24;padding-top:14px}
+.pieza-pasos button{border:0;background:none;padding:10px 0;font-size:13px;font-weight:650;color:#d9c8f6;text-align:left}
+.pieza-pasos button:last-child{text-align:right}
+.pieza-pasos button:hover{color:#fff}
+.pieza-cerrar{position:absolute;top:14px;right:14px;z-index:2;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid #ffffff5c;background:#14182bcc;font-size:12px;font-weight:750}
+.pieza-cerrar:hover{background:#eef0ff;color:#101324}
+@media(max-width:750px){
+.pieza-panel{height:88svh;grid-template-columns:1fr;grid-template-rows:42% 1fr}
+.pieza-minis{padding:8px;gap:7px}.pieza-minis button{width:44px;height:44px}
+.pieza-info{padding:18px 18px 12px}
+.pieza-info h2{font-size:32px;margin:8px 0 10px}.pieza-info p{font-size:14px;margin-bottom:14px}
+.pieza-datos{gap:10px 16px;margin-bottom:16px}.pieza-datos dd{font-size:15px}
+.pieza-acciones{margin-bottom:14px}
+}
+.tag i{font-style:normal}
