@@ -43173,6 +43173,61 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "ulquiorra-cifer-1-6-1-4-statue-ugg-studio-my7g916k",
+        "n": "Ulquiorra Cifer 1:6 / 1:4 Statue – UGG Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Twq1ra89xjzcUXthwReBi1798454482458.jpg",
+        "franquicia": "Anime",
+        "marca": "UGG Studio",
+        "escala": "1:6 / 1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Twq1ra89xjzcUXthwReBi1798454482458.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Ulquiorra Cifer de Bleach, con base de roca fragmentada de Hueco Mundo y efectos de presión espiritual verde translúcido."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala regular: 1:6 (35 cm)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU, resina y piezas translúcidas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 155 unidades (1:6)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-28",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Variante escala 1:4, altura 45 cm, limitada a 88 unidades. Incluye cuerpo, base de roca y efectos translúcidos."
+          }
+        ],
+        "precio_d": "7200",
+        "reserva": "880",
+        "reserva_d": "1440",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/WNMYnmd6Jo2XaPJLKfl5k1798454522593.jpg"
+        ]
+      },
+      {
         "id": "blackbeard-marshall-d-teach-dark-dark-tremor-tremo-my7g8ktp",
         "n": "Blackbeard Marshall D. Teach Dark-Dark & Tremor-Tremor Statue – Zzz Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_9DJXZjZLyoDi5Dcg8WV01798420901842.jpg",
