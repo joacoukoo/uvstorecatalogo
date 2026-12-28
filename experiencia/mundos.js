@@ -51,12 +51,43 @@ window.mundos = (() => {
     }
     if (!reduced) portales(camX, camZ, t);
     // El color del mundo sube al acercarse y se apaga en el viaje.
-    if (cerca !== tinteDe) { tinteDe = cerca; stage.classList.toggle('en-mundo', cerca > 1 && !!PARADAS[cerca]); tinte.style.setProperty('--luz', LUZ[cerca]); }
+    if (cerca !== tinteDe) { tinteDe = cerca; stage.classList.toggle('en-mundo', cerca > 1 && !!PARADAS[cerca]); stage.classList.toggle('en-fin', cerca === FIN); tinte.style.setProperty('--luz', LUZ[cerca]); }
     tinte.style.opacity = PARADAS[cerca] ? ((cerca === 3 ? .74 : .52) * Math.max(0, 1 - lejos / .46)).toFixed(3) : 0;
     const v = Math.max(0, 1 - Math.max(0, lejos - .06) / .22); fondo.style.opacity = frente.style.opacity = cerca === activo ? v.toFixed(2) : 0;
     if (cerca !== parada && lejos < .035) { parada = cerca; desatar(cerca); }
     else if (lejos > .4) parada = -1;
   }
+
+  /* ── Nunca queda a medias: al soltar, sigue solo hasta la figura que toca ── */
+  (() => {
+    const largo = () => journey.offsetHeight - stage.offsetHeight, paso = () => (scrollY - journey.offsetTop) / largo() * FIN;
+    let origen = clamp(Math.round(paso()), 0, FIN), reloj = 0, vuelo = 0, dedo = false;
+    const frenar = () => { cancelAnimationFrame(vuelo); vuelo = 0; };
+    function ir(n) {
+      frenar(); origen = n = clamp(n, 0, FIN);
+      const de = scrollY, a = Math.round(journey.offsetTop + largo() * n / FIN), t0 = performance.now(), dura = clamp(Math.abs(a - de) * .95, 380, 1000);
+      if (reduced) return scrollTo({ top: a, behavior: 'instant' });
+      (function mover(t) {
+        const k = clamp((t - t0) / dura, 0, 1), s = 1 - Math.pow(1 - k, 3);
+        scrollTo({ top: de + (a - de) * s, behavior: 'instant' }); vuelo = k < 1 ? requestAnimationFrame(mover) : 0;
+      })(t0);
+    }
+    function acomodar() {
+      if (dedo || vuelo || document.querySelector('dialog[open]')) return;
+      const s = paso(), n = Math.round(s); if (s >= FIN - .004) { origen = FIN; return; }
+      if (Math.abs(s - n) < .012) { origen = clamp(n, 0, FIN); return; }
+      // Un deslizamiento corto alcanza para pasar a la siguiente; si ya cruzó alguna, va a la que quedó más cerca.
+      const baja = s > origen, piso = Math.floor(s), resto = baja ? s - piso : piso + 1 - s, inicio = baja ? piso : piso + 1;
+      ir(inicio === origen || resto > .35 ? inicio + (baja ? 1 : -1) : inicio);
+    }
+    const armar = () => { clearTimeout(reloj); reloj = setTimeout(acomodar, 130); };
+    addEventListener('scroll', () => { if (!vuelo) armar(); }, { passive: true });
+    addEventListener('touchstart', () => { dedo = true; frenar(); clearTimeout(reloj); }, { passive: true });
+    for (const e of ['touchend', 'touchcancel']) addEventListener(e, v => { dedo = v.touches.length > 0; armar(); }, { passive: true });
+    addEventListener('wheel', () => { if (vuelo) { frenar(); armar(); } }, { passive: true });
+    addEventListener('keydown', () => { if (vuelo) { frenar(); armar(); } });
+    $('#hint').addEventListener('click', () => ir(Math.round(clamp(paso(), 0, FIN)) + 1));
+  })();
 
   /* ── Sonido de fondo: sintetizado, apagado hasta que lo piden ── */
   (() => {
