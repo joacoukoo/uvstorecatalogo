@@ -17,10 +17,18 @@
       texto: 'Estatua de SPIDER Studio en resina y PU, disponible en dos escalas.',
       datos: [['Escala 1:6 · 28 cm', 'Q5,100'], ['Reserva 1:6', 'Q1,020'], ['Escala 1:4 · 40 cm', 'Q7,500'], ['Reserva 1:4', 'Q1,500'], ['Entrega estimada', 'Q2 2027'], ['Material', 'Resina y PU']],
       fotos: ['spider', 'spider-2'] },
-    { id: 'matrix-of-leadership-transformers-1-1-statue-cosmi-my5zl6f8', nombre: 'Matrix of Leadership', linea: 'Transformers · Pre-orden',
-      texto: 'Réplica decorativa de Cosmic Brother Studio a tamaño real, en edición limitada de 58 piezas.',
-      datos: [['Precio', 'Q11,000'], ['Reserva', 'Q2,200'], ['Escala', '1:1'], ['Medidas', '29 × 68 × 24 cm'], ['Entrega estimada', 'Q4 2027'], ['Material', 'Resina y PU']],
-      fotos: ['matrix', 'matrix-2', 'matrix-3', 'matrix-4'] },
+    { id: 'spider-man-3-my0j1xb6', nombre: 'Spider-Man 3', linea: 'Marvel · Pre-orden',
+      texto: 'Figura articulada de Hot Toys con cabeza enmascarada y de Peter Parker, diez pares de manos y seis efectos de telaraña.',
+      datos: [['Precio', 'Q3,600'], ['Reserva', 'Q720'], ['Escala', '1:6'], ['Altura', '30 cm'], ['Entrega estimada', 'Mar. 2028'], ['Articulaciones', '30 puntos']],
+      fotos: ['spider3-1', 'spider3-2', 'spider3-3', 'spider3-4'] },
+    { id: 'darth-vader-action-figure-by-hono-studio-muhnnpq0', nombre: 'Darth Vader', linea: 'Star Wars · Entrega inmediata',
+      texto: 'Figura de HONO Studio con sable de luz LED rojo, alimentado por USB, y capa de tela.',
+      datos: [['Precio', 'Q2,800'], ['Disponibilidad', 'Entrega inmediata'], ['Escala', '1:6'], ['Altura', '30 cm'], ['Material', 'Plástico, tela y metal']],
+      fotos: ['vader-1', 'vader-2', 'vader-3', 'vader-4'] },
+    { id: 'link-ocarina-of-time-1-4-statue-mw1o7u3e', nombre: 'Link', linea: 'The Legend of Zelda · Pre-orden',
+      texto: 'Estatua de Crimson Fox Studio inspirada en Ocarina of Time, con base de rocas, musgo y flores.',
+      datos: [['Precio', 'Q4,500'], ['Reserva', 'Q900'], ['Escala', '1:4'], ['Altura', '45-50 cm aprox.'], ['Entrega estimada', 'Q1 2027'], ['Material', 'Resina']],
+      fotos: ['link-1', 'link-2', 'link-3', 'link-4'] },
   ];
   // Le pasa los datos frescos a la ficha y a los precios escritos en la página.
   function ponerAlDia(vivos) {

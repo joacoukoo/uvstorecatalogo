@@ -1,0 +1,50 @@
+/* Mundos del recorrido: figura entera, su poder y el espacio teñido de su color (los mueve mundos.js). */
+.experience{height:1020vh}
+.tinte{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;background:rgb(var(--luz,150,110,255));mix-blend-mode:color}
+.poder{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}.poder.frente{z-index:4}
+[data-mundo]{position:absolute;top:50%;left:50%;will-change:transform,opacity;visibility:hidden}
+.palabra{font-weight:900;font-size:min(27vw,62vh);letter-spacing:-.08em;line-height:.8;white-space:nowrap;color:#f4f1ff;pointer-events:none}
+.palabra.corta{font-size:min(37vw,74vh)}
+.figura{padding:0;border:0;background:none;height:80vh;-webkit-tap-highlight-color:transparent}
+.figura img{height:100%;width:auto;display:block;-webkit-user-select:none;user-select:none}
+.figura.golpe img{animation:golpe .5s ease-out}
+@keyframes golpe{22%{transform:scale(1.045) translateY(-1.2%)}40%{transform:translateX(-5px)}58%{transform:translateX(4px)}}
+.mfoto{width:210px;height:280px}
+.mficha{display:flex;flex-direction:column;align-items:flex-start;width:min(31vw,390px);padding:28px 30px;background:linear-gradient(145deg,#2b2850d9,#12152ce0 50%,#1b2a4dd9)}
+.mficha h2{font-size:clamp(34px,3.8vw,58px);letter-spacing:-.065em;line-height:.92;margin:9px 0 12px}
+.mficha p{font-size:16px;line-height:1.45;color:#dcd8ec;margin:0 0 18px}
+.mlinea{font-size:12px;font-weight:700;color:#d9c8f6}
+.mficha .pill{justify-self:auto}.mficha small{margin-top:13px;font-size:13px;color:#c3bddb}
+.worlds{align-content:center;width:min(84vw,1080px);height:min(66vh,560px);padding:26px 30px}
+.worlds h2{font-size:clamp(34px,5vw,72px);margin:0 0 10px}
+.portales{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;width:min(78vw,1010px);height:min(36vh,300px)}
+.portales a{position:relative;overflow:hidden;border-radius:14px;border:1px solid rgba(var(--luz),.6);background:radial-gradient(ellipse 95% 62% at 50% 62%,rgba(var(--luz),.62),transparent 75%),linear-gradient(#12162e,#0a0d1e);transition:border-color .25s,box-shadow .25s}
+.portales img{position:absolute;left:50%;bottom:0;height:90%;max-width:none;transform:translateX(-50%);transform-origin:50% 100%;transition:transform .4s cubic-bezier(.2,.85,.25,1)}
+.portales a::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#070914eb)}
+.portales b{position:absolute;z-index:1;left:12px;right:8px;bottom:11px;text-align:left;font-size:17px;letter-spacing:-.04em;line-height:1.05}
+.portales a:hover{border-color:rgb(var(--luz));box-shadow:0 0 40px rgba(var(--luz),.5)}.portales a:hover img{transform:translateX(-50%) scale(1.09)}
+.sonido{position:absolute;z-index:26;right:4vw;top:15vh;min-height:40px;padding:0 15px;border-radius:99px;border:1px solid #ffffff4d;background:#14182b8c;font-size:12px;font-weight:700}
+.sonido:hover,.sonido[aria-pressed=true]{background:#eef0ff;color:#101324}
+@media(max-width:750px){
+  .experience{height:860svh}
+  .palabra{font-size:29vw}.palabra.corta{font-size:52vw}
+  .figura{height:52svh}
+  .mfoto{width:104px;height:142px}
+  .mficha{width:86vw;padding:16px 18px}.mficha h2{font-size:30px;margin:5px 0 7px}.mficha p{font-size:14px;margin-bottom:11px}.mficha .metrics{margin-bottom:12px}.mficha small{display:none}
+  .worlds{width:90vw;height:66svh;max-height:560px;padding:16px 14px}.worlds h2{font-size:36px}
+  .portales{grid-template-columns:repeat(3,1fr);width:84vw;height:44svh;gap:8px}.portales b{font-size:14px;left:9px;bottom:8px}
+  .rail{bottom:3.2svh;flex-direction:row;gap:7px}.rail button{font-size:0;gap:0;padding:12px 0}.rail button.current:before{width:26px}
+  .hint{bottom:2.6svh}.hint b{margin-top:4px}
+  .en-mundo .hint{font-size:0}
+  .sonido{top:12svh;min-height:36px;font-size:11px}
+}
+@media(min-width:751px){.feature{min-height:430px}}
+/* Notebooks de pantalla baja: el menú pasa a una fila abajo para no pisar las fichas. */
+@media(min-width:751px) and (max-height:780px){
+  .rail{bottom:3vh;flex-direction:row;gap:9px}.rail button{font-size:0;gap:0;padding:12px 0}.rail button:before{width:26px}
+  .rail button.current{font-size:11px;gap:8px}.hint{bottom:3vh}.en-mundo .status{visibility:hidden}
+  .mficha{padding:20px 24px}.showcase h2{font-size:clamp(36px,4.4vw,58px)}
+}
+.showcase{grid-template-rows:minmax(0,1fr)}.showcase img{min-height:0}
+.final .grande{font-size:clamp(17px,1.7vw,23px);min-height:64px;padding:16px clamp(30px,3.4vw,52px);margin:6px 0 16px;box-shadow:0 0 50px #c9b0ff80}
+.final .cta2{justify-self:center;padding:11px 26px}
