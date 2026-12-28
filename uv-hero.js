@@ -124,18 +124,18 @@ window.uvHero = (() => {
         }
       };
     } },
-    sable: { dura: 1900, luz: '255,40,50', crear({ x, y, h, W, H }) {
+    sable: { dura: 1900, luz: '255,40,50', crear({ x, y, h, W, H, tono = ['255,20,36', '#ff1f35', '255,90,70'] }) {
       const L = Math.max(W * .62, h), cortes = [[.04, -.62, 1], [.2, .58, -1], [.38, -.12, 1]];
       const brasas = Array.from({ length: 50 }, () => [azar(0, W), azar(0, H), azar(.3, 1), azar(1, 3.4)]);
       return (f, a, t) => {
         const vida = 1 - tramo(t, .7, 1);
-        halo(f, x, y - h * .1, h * 1.15 * suave(t * 5), '255,20,36', .48 * vida);
+        halo(f, x, y - h * .1, h * 1.15 * suave(t * 5), tono[0], .48 * vida);
         for (const [d, g, s] of cortes) {
           const k = suave(tramo(t, d, d + .13)), ida = 1 - tramo(t, d + .12, d + .42); if (!k || !ida) continue;
           const pts = []; for (let i = 0; i <= 26; i++) { const q = (i / 26 * k * 2 - 1) * s, u = q * L; pts.push([x + Math.cos(g) * u, y - h * .12 + Math.sin(g) * u + (q * q - .5) * h * .2]); }
-          a.globalAlpha = ida; trazo(a, pts, 6 * ida + 1, '#ffffff', '#ff1f35'); a.globalAlpha = 1;
+          a.globalAlpha = ida; trazo(a, pts, 6 * ida + 1, '#ffffff', tono[1]); a.globalAlpha = 1;
         }
-        for (const [bx, by, v, r] of brasas) { f.fillStyle = `rgba(255,90,70,${vida * v})`; f.fillRect(bx, by - t * H * .35 * v, r, r); }
+        for (const [bx, by, v, r] of brasas) { f.fillStyle = `rgba(${tono[2]},${vida * v})`; f.fillRect(bx, by - t * H * .35 * v, r, r); }
       };
     } },
     repulsor: { dura: 2000, luz: '120,220,255', crear({ x, y, w, h, W, H }) {
@@ -164,6 +164,9 @@ window.uvHero = (() => {
       };
     } },
   };
+
+  // El tajo de Cloud: el mismo corte, con la energía verde de Final Fantasy VII.
+  PODERES.mako = { ...PODERES.sable, luz: '52,214,156', crear: o => PODERES.sable.crear({ ...o, tono: ['30,210,150', '#23e6a0', '120,255,200'] }) };
 
   // Un par de lienzos (detrás y delante). Solo gasta batería mientras hay un poder en pantalla.
   function escena(fondo, frente) {
@@ -224,7 +227,7 @@ window.uvHero = (() => {
   // En el resto de la tienda: tocar una tarjeta de estos personajes también desata su poder.
   const PERSONAJES = [
     [/spider-?man|spider-?gwen|miles morales|spider-?verse/i, 'telarana'], [/batman|dark knight/i, 'murcielagos'],
-    [/goku|saiyan|vegeta|broly|gohan|thor\b|palpatine|pikachu|raiden/i, 'rayos'], [/vader|kylo|darth|sith/i, 'sable'], [/iron man|hulkbuster|war machine/i, 'repulsor'],
+    [/goku|saiyan|vegeta|broly|gohan|thor\b|palpatine|pikachu|raiden/i, 'rayos'], [/vader|kylo|darth|sith/i, 'sable'], [/iron man|hulkbuster|war machine/i, 'repulsor'], [/cloud strife|sephiroth/i, 'mako'],
   ];
   const capa = document.createElement('canvas'); capa.className = 'hv-capa'; capa.setAttribute('aria-hidden', 'true'); document.body.append(capa);
   const lanzarCapa = escena(capa, capa);
@@ -235,6 +238,7 @@ window.uvHero = (() => {
   }, true);
 
   return {
+    escena,
     // La llama buildHome cuando ya está el catálogo. Devuelve false si hay que usar el carrusel anterior.
     montar() {
       const actual = vivas[activa]?.id;

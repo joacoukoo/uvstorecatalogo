@@ -1206,10 +1206,10 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
     </div>
     <hr class="home-divider">
     <div class="sec-hdr">
-      <div class="sec-title">Franquicias</div>
+      <div class="sec-title">Elegí tu universo</div>
       <div class="sec-meta" id="franchise-home-meta"></div>
     </div>
-    <div id="franchise-home-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:40px;"></div>
+    <div class="puertas" id="franchise-home-grid"></div>
     <div id="oferta-section" style="display:none">
       <hr class="home-divider">
       <div class="sec-hdr">
@@ -1238,57 +1238,42 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
 </div>
 
 <div class="page" id="cat-page">
-  <div class="cat-page-hero">
-    <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
-    <div class="hero-eye" id="cp-label"></div>
-    <div class="hero-title" id="cp-title" style="font-size:clamp(36px,5vw,64px)"></div>
-  </div>
-  <div class="section">
-    <div class="sec-hdr"><div class="sec-meta" id="cp-count"></div></div>
-    <div id="cp-filters" class="filter-row" style="margin-bottom:16px">
-      <button class="sort-btn sort-active" id="cp-sort-def" onclick="_cpSetSort('recent')">Recientes</button>
-      <button class="sort-btn" id="cp-sort-pa" onclick="_cpSetSort('price-a')">Precio ↑</button>
-      <button class="sort-btn" id="cp-sort-pd" onclick="_cpSetSort('price-d')">Precio ↓</button>
-      <span style="flex:1"></span>
-      <button class="filter-btn on" id="cp-fil-all" onclick="_cpSetFilter('all')">Todos</button>
-      <button class="filter-btn" id="cp-fil-stock" onclick="_cpSetFilter('stock')">Disponible</button>
-      <button class="filter-btn" id="cp-fil-pre" onclick="_cpSetFilter('pre')">Pre Orden</button>
+  <header class="sala" id="cp-sala">
+    <canvas class="sala-fondo" aria-hidden="true"></canvas>
+    <img class="sala-tapa" id="cp-tapa" alt="" hidden>
+    <img class="sala-fig" id="cp-fig" alt="" hidden>
+    <canvas class="sala-frente" aria-hidden="true"></canvas>
+    <div class="sala-in">
+      <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
+      <div id="cp-label"></div>
+      <h1 id="cp-title"></h1>
+      <div class="sec-meta" id="cp-count"></div>
+      <nav class="unis" id="cp-universos" aria-label="Universos" hidden></nav>
     </div>
-    <div class="facet-rows" id="cp-facets"></div>
+  </header>
+  <div class="section">
+    <div id="cp-facets"></div>
     <div class="prod-grid" id="cp-grid"></div>
   </div>
 </div>
 
 <div class="page" id="franchise-page">
-  <div style="padding:82px 32px 28px;max-width:1400px;margin:0 auto">
+  <div class="catalogo-cab">
     <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
-    <div class="hero-eye">Colección por Universo</div>
-    <div class="hero-title" style="font-size:clamp(36px,5vw,64px)">Franquicias</div>
+    <h1>Elegí tu universo</h1>
   </div>
-  <div id="franchise-page-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;padding:0 32px 64px;max-width:1400px;margin:0 auto;"></div>
+  <div class="section"><div class="puertas" id="franchise-page-grid"></div></div>
 </div>
 
 <div class="page" id="catalog-page">
-  <div style="padding:82px 32px 28px;max-width:1400px;margin:0 auto">
+  <div class="catalogo-cab">
     <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
-    <div class="hero-eye">Todos los productos</div>
-    <div class="hero-title" style="font-size:clamp(36px,5vw,64px)">Catálogo completo</div>
-    <div style="display:flex;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap">
-      <span style="font-size:12px;color:var(--muted);font-family:var(--texto)">Ordenar:</span>
-      <button id="cat-sort-recent"  onclick="goCatalog('recent')"   class="sort-btn sort-active">Más recientes</button>
-      <button id="cat-sort-price-d" onclick="goCatalog('price-d')"  class="sort-btn">Mayor precio</button>
-      <button id="cat-sort-price-a" onclick="goCatalog('price-a')"  class="sort-btn">Menor precio</button>
-    </div>
-    <div style="display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap">
-      <span style="font-size:12px;color:var(--muted);font-family:var(--texto)">Mostrar:</span>
-      <button class="filter-btn on" id="cat-fil-all" onclick="_catSetFilter('all')">Todos</button>
-      <button class="filter-btn" id="cat-fil-stock" onclick="_catSetFilter('stock')">En stock</button>
-      <button class="filter-btn" id="cat-fil-pre" onclick="_catSetFilter('pre')">Pre-orden</button>
-    </div>
-    <div class="facet-rows" id="cat-facets" style="margin-top:14px;margin-bottom:0"></div>
-    <div style="font-size:12px;color:var(--muted);margin-top:10px;font-family:var(--texto)" id="catalog-count"></div>
+    <h1>Catálogo completo</h1>
+    <div class="sec-meta" id="catalog-count" hidden></div>
+    <div class="puertas puertas--baja" id="cat-puertas"></div>
   </div>
-  <div class="section" style="padding-top:0">
+  <div class="section">
+    <div id="cat-facets"></div>
     <div class="prod-grid" id="catalog-grid"></div>
   </div>
 </div>
@@ -1303,18 +1288,9 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
     </div>
     <div style="font-family:var(--titulo);font-size:28px;letter-spacing:1.5px;color:#fff;margin-top:20px" id="search-inline-title"></div>
     <div style="font-size:12px;color:var(--muted);margin-top:4px;font-family:var(--texto)" id="search-inline-count"></div>
-    <div id="sr-filters" class="filter-row" style="margin-top:16px;display:none">
-      <button class="sort-btn sort-active" id="sr-sort-def" onclick="_srSetSort('default')">Relevancia</button>
-      <button class="sort-btn" id="sr-sort-pa" onclick="_srSetSort('price-a')">Precio ↑</button>
-      <button class="sort-btn" id="sr-sort-pd" onclick="_srSetSort('price-d')">Precio ↓</button>
-      <span style="flex:1"></span>
-      <button class="filter-btn on" id="sr-fil-all" onclick="_srSetFilter('all')">Todos</button>
-      <button class="filter-btn" id="sr-fil-stock" onclick="_srSetFilter('stock')">Disponible</button>
-      <button class="filter-btn" id="sr-fil-pre" onclick="_srSetFilter('pre')">Pre Orden</button>
-    </div>
-    <div class="facet-rows" id="sr-facets" style="margin-top:12px;margin-bottom:0"></div>
   </div>
   <div class="section">
+    <div id="sr-facets"></div>
     <div class="prod-grid" id="search-inline-res"></div>
   </div>
 </div>
@@ -1479,10 +1455,11 @@ var _LOTE_CARDS=24;
 function _renderCards(grid,rows){
   if(grid._obs){grid._obs.disconnect();grid._obs=null;}
   grid.innerHTML="";
+  grid._rows=rows;var anchas=uvCatalogo.elegirAnchas(grid,rows);
   var i=0;
   function mas(n){
     var frag=document.createDocumentFragment();var fin=Math.min(i+n,rows.length);
-    for(;i<fin;i++)frag.appendChild(makeCard(rows[i].p,rows[i].cat));
+    for(;i<fin;i++){var card=makeCard(rows[i].p,rows[i].cat);if(anchas.has(i))uvCatalogo.ensanchar(card,rows[i].p);frag.appendChild(card);}
     grid.insertBefore(frag,sent);
   }
   var sent=document.createElement("div");sent.style.cssText="grid-column:1/-1;height:1px";
@@ -1559,6 +1536,7 @@ function makeCard(p,cat){
   info.appendChild(nm);if(ofLine)info.appendChild(ofLine);info.appendChild(meta);
   div.appendChild(info);
   div.addEventListener("click",(function(pd,pc){return function(){_uvOpenedFromNav=true;openModal(pd,pc);};})(p,cat));
+  div._p=p;div._cat=cat;
   return div;
 }
 
@@ -1814,67 +1792,6 @@ function getFranchiseProducts(fname){
   }
   return results;
 }
-function makeFranchiseCard(fname,gridId){
-  var prods=getFranchiseProducts(fname);
-  if(prods.length===0)return null;
-  var accent=FRANCHISE_ACCENTS[fname]||"#7B2FBE";
-  var iconVal=FRANCHISE_ICONS[fname];
-
-  function hexToRgba(hex,alpha){
-    var r=parseInt(hex.slice(1,3),16);
-    var g=parseInt(hex.slice(3,5),16);
-    var b=parseInt(hex.slice(5,7),16);
-    return"rgba("+r+","+g+","+b+","+alpha+")";
-  }
-  var accentRgba75=hexToRgba(accent,0.75);
-  var accentRgba35=hexToRgba(accent,0.35);
-
-  var wrap=document.createElement("div");
-  wrap.style.cssText="position:relative;border-radius:12px;overflow:hidden;aspect-ratio:3/4;border:1px solid "+accentRgba35+";box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer;transition:transform .2s,box-shadow .2s;";
-
-  var img=document.createElement("img");
-  img.alt=fname;img.loading="lazy";
-  img.style.cssText="width:100%;height:100%;object-fit:cover;filter:brightness(.5);display:block;";
-  if(iconVal){img.src=iconVal;}else{img.style.background=accent;}
-  wrap.appendChild(img);
-
-  var overlay=document.createElement("div");
-  overlay.style.cssText="position:absolute;inset:0;background:linear-gradient(to top,"+accentRgba75+" 0%,transparent 60%);";
-  wrap.appendChild(overlay);
-
-  var textDiv=document.createElement("div");
-  textDiv.style.cssText="position:absolute;bottom:0;left:0;right:0;padding:10px 8px;text-align:center;";
-
-  var lbl=document.createElement("div");
-  lbl.style.cssText="font-family:var(--titulo);font-size:15px;color:#fff;letter-spacing:1.5px;text-shadow:0 1px 4px rgba(0,0,0,.8);";
-  lbl.textContent=fname;
-
-  var cnt=document.createElement("div");
-  cnt.style.cssText="font-size:10px;color:rgba(255,255,255,.65);margin-top:2px;font-family:var(--texto);";
-  cnt.textContent=prods.length+" fig.";
-
-  textDiv.appendChild(lbl);textDiv.appendChild(cnt);
-  wrap.appendChild(textDiv);
-
-  wrap.addEventListener("mouseenter",function(){
-    wrap.style.transform="scale(1.03)";
-    wrap.style.boxShadow="0 8px 28px rgba(0,0,0,.6)";
-  });
-  wrap.addEventListener("mouseleave",function(){
-    wrap.style.transform="";
-    wrap.style.boxShadow="0 4px 16px rgba(0,0,0,.4)";
-  });
-  wrap.addEventListener("click",(function(f){return function(){if(f==="Adultos"){showAgeGate(f);}else{goFranchise(f);}};})(fname));
-  return wrap;
-}
-function buildFranchiseGrid(gridId){
-  var grid=document.getElementById(gridId);if(!grid)return;
-  grid.innerHTML="";
-  FRANCHISE_KEYS.forEach(function(fname){
-    var card=makeFranchiseCard(fname,gridId);
-    if(card)grid.appendChild(card);
-  });
-}
 function shareProduct(){
   var name=document.getElementById("modal-name").textContent;
   var prodUrl=_currentFigId
@@ -1936,6 +1853,7 @@ function goCatalog(sort){
   document.getElementById("catalog-count").textContent=all.length+" figuras";
   _renderCards(document.getElementById("catalog-grid"),_agotadasAlFinal(all));
   if(yaEnCatalogo)return;
+  uvCatalogo.puertas(document.getElementById("cat-puertas"));
   showPage("catalog-page");
   document.getElementById("nav-home").classList.remove("active");
   document.getElementById("nav-catalog").classList.add("active");
@@ -1982,7 +1900,7 @@ function goOfertas(){
   });
   document.getElementById("cp-label").textContent="Especial";
   document.getElementById("cp-label").style.color="#f87171";
-  document.getElementById("cp-title").textContent="OFERTAS";
+  document.getElementById("cp-title").textContent="Ofertas";uvCatalogo.sala("lista");
   _cpProds=ofertaProds;_cpSort="default";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");
   history.pushState({_uvNav:true},null,location.pathname+"#ofertas");
@@ -1997,7 +1915,7 @@ function goPreOrdenes(){
   prods.sort(function(a,b){var da=a.p.added_at||"";var db=b.p.added_at||"";return da<db?1:da>db?-1:0;});
   document.getElementById("cp-label").textContent="Catálogo";
   document.getElementById("cp-label").style.color="#e8922a";
-  document.getElementById("cp-title").textContent="PRE-ÓRDENES";
+  document.getElementById("cp-title").textContent="Pre-órdenes";uvCatalogo.sala("lista");
   _cpProds=prods;_cpSort="recent";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");closeSearch();
   history.pushState({_uvNav:true},null,location.pathname+"#preordenes");
@@ -2015,7 +1933,7 @@ function goFranchise(fname){
   var prods=getFranchiseProducts(fname);
   document.getElementById("cp-label").textContent="Franquicia";
   document.getElementById("cp-label").style.color=accent;
-  document.getElementById("cp-title").textContent=fname;
+  document.getElementById("cp-title").textContent=fname;uvCatalogo.sala("universo",fname);
   _cpProds=prods;_cpSort="default";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");
   history.pushState({_uvNav:true},null,location.pathname+"#franquicia/"+encodeURIComponent(fname));
@@ -2139,7 +2057,7 @@ function goCategory(idx){
   var accent=CAT_ACCENTS[cat]||"#7B2FBE";
   document.getElementById("cp-label").textContent=CAT_LABELS[cat]||"";
   document.getElementById("cp-label").style.color=accent;
-  document.getElementById("cp-title").textContent=cat;
+  document.getElementById("cp-title").textContent=cat;uvCatalogo.sala("categoria",cat);
   _cpProds=_productosDeCategoria(cat);
   _cpSort="default";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");closeSearch();
@@ -2150,9 +2068,9 @@ function goCategory(idx){
 // ── FACETAS (franquicia / escala / marca) ──
 // Botones para acotar una lista. ns = "cp" (categoria/franquicia), "sr" (busqueda), "cat" (catalogo).
 // Una opcion por fila; las filas se combinan. Escala y marca se agrupan solo al mostrar.
-var _FACET_GROUPS=[{k:"franquicia",label:"Franquicia"},{k:"escala",label:"Escala"},{k:"marca",label:"Marca"}];
-var _FACET_MARCA_TOP=8;
-var _facetSel={cp:{},sr:{},cat:{}};var _facetMas={cp:false,sr:false,cat:false};
+var _FACET_GROUPS=[{k:"franquicia",label:"Universo"},{k:"precio",label:"Precio"},{k:"escala",label:"Escala"},{k:"marca",label:"Marca"}];
+var _PRECIOS=[[0,1500,"Hasta Q1,500"],[1500,3000,"Q1,500 a Q3,000"],[3000,5000,"Q3,000 a Q5,000"],[5000,10000,"Q5,000 a Q10,000"],[10000,Infinity,"Más de Q10,000"]];
+var _facetSel={cp:{},sr:{},cat:{}};
 var _facetRerender={cp:function(){_cpRenderGrid();},sr:function(){_srRenderGrid();},cat:function(){goCatalog(_catSort);}};
 // "1:6 - 30CM", "1/6", "1/6Scale" -> "1:6"; sin escala reconocible -> ""
 function _escalaNorm(s){var m=String(s||"").match(/1\s*[:\/]\s*(\d+)/);return m?"1:"+m[1]:"";}
@@ -2179,6 +2097,7 @@ function _marcaLabel(key){
 function _facetVal(p,k){
   if(k==="franquicia"){var f=String(p.franquicia||"").trim();return(!f||f==="Adultos")?"Otros":f;}
   if(k==="escala")return _escalaNorm(p.escala);
+  if(k==="precio"){var q=Number(String(p.precio||"").replace(/[,\s]/g,""))||0,t=q&&_PRECIOS.find(function(x){return q>x[0]&&q<=x[1];});return t?t[2]:"";}
   var m=String(p.marca||"").trim();return m?_marcaKey(m):"";
 }
 function _facetMatch(p,sel,skip){
@@ -2190,41 +2109,10 @@ function _facetApply(ns,list){
   _facetRender(ns,list);
   return list.filter(function(r){return _facetMatch(r.p,sel);});
 }
-function _facetRender(ns,list){
-  var box=document.getElementById(ns+"-facets");if(!box)return;
-  var sel=_facetSel[ns];var html="";var hasSel=false;
-  _FACET_GROUPS.forEach(function(g){
-    // Cada fila cuenta con los filtros de las otras filas aplicados
-    var cnt={};
-    list.forEach(function(r){if(!_facetMatch(r.p,sel,g.k))return;var v=_facetVal(r.p,g.k);if(v)cnt[v]=(cnt[v]||0)+1;});
-    if(sel[g.k]&&!cnt[sel[g.k]])cnt[sel[g.k]]=0;
-    var vals=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]||a.localeCompare(b);});
-    var io=g.k==="franquicia"?vals.indexOf("Otros"):-1;
-    if(io>=0){vals.splice(io,1);vals.push("Otros");}
-    if(vals.length<2&&!sel[g.k])return;
-    if(sel[g.k])hasSel=true;
-    var shown=vals,extra=0;
-    if(g.k==="marca"&&vals.length>_FACET_MARCA_TOP+1&&!_facetMas[ns]){
-      shown=vals.slice(0,_FACET_MARCA_TOP);
-      if(sel.marca&&shown.indexOf(sel.marca)<0)shown.push(sel.marca);
-      extra=vals.length-shown.length;
-    }
-    html+="<div class='facet-row'><span class='facet-lbl'>"+g.label+"</span><div class='facet-scroll'>";
-    shown.forEach(function(v){
-      var lbl=g.k==="marca"?_marcaLabel(v):v;
-      html+="<button class='facet-chip"+(sel[g.k]===v?" on":"")+"' data-v=\""+esc(v)+"\" onclick=\"_facetToggle('"+ns+"','"+g.k+"',this.dataset.v)\">"+esc(lbl)+"<span>"+cnt[v]+"</span></button>";
-    });
-    if(extra)html+="<button class='facet-more' onclick=\"_facetMore('"+ns+"')\">+"+extra+" marcas</button>";
-    else if(g.k==="marca"&&_facetMas[ns])html+="<button class='facet-more' onclick=\"_facetMore('"+ns+"')\">Menos</button>";
-    html+="</div></div>";
-  });
-  if(hasSel)html+="<button class='facet-clear' onclick=\"_facetClear('"+ns+"')\">Limpiar filtros</button>";
-  box.innerHTML=html;
-}
+function _facetRender(ns,list){uvCatalogo.barra(ns,list);}
 function _facetToggle(ns,k,v){var s=_facetSel[ns];s[k]=(s[k]===v)?"":v;_facetRerender[ns]();}
-function _facetMore(ns){_facetMas[ns]=!_facetMas[ns];_facetRerender[ns]();}
 function _facetClear(ns){_facetSel[ns]={};_facetRerender[ns]();}
-function _facetReset(ns){_facetSel[ns]={};_facetMas[ns]=false;}
+function _facetReset(ns){_facetSel[ns]={};}
 
 // ── CATEGORY/FRANCHISE FILTERS ──
 var _cpProds=[];var _cpSort="default";var _cpFilter="all";
@@ -2525,7 +2413,8 @@ function openModal(p,cat){
   }
   var figId=p.id||(p.n||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").substring(0,60);
   _currentFigId=figId;
-  history.pushState({_uvNav:true,_openedFromNav:_uvOpenedFromNav},null,"/p/"+encodeURIComponent(figId));
+  // _uvPaso: se está pasando de una figura a otra con la ficha abierta (uv-catalogo.js)
+  history[window._uvPaso?"replaceState":"pushState"]({_uvNav:true,_openedFromNav:_uvOpenedFromNav},null,"/p/"+encodeURIComponent(figId));
   injectProductSchema(p,figId);
   var shareUrl=location.origin+"/p/"+encodeURIComponent(figId);
   var waText=encodeURIComponent("Hola, vengo del catálogo UV Store GT y quiero consultar por: "+p.n+"\nLink: "+shareUrl);
@@ -2698,6 +2587,9 @@ window.addEventListener("popstate",function(){
   if(inp2&&inp2.value){clearSearchInline();}
   routeHash(location.hash);
 });
+</script>
+<script src="/uv-catalogo.js"></script>
+<script>
 // Fetch productos.json fresh before rendering so web-admin changes reflect immediately
 (async function(){
   try{
