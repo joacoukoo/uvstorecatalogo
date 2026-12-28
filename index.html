@@ -1037,7 +1037,7 @@ button:focus-visible,a:focus-visible{
   #franchise-home-grid>*{scroll-snap-align:start}
 }
 </style>
-<link rel="stylesheet" href="/uv-theme.css">
+<link rel="stylesheet" href="/uv-theme.css?v=74d244da">
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -1094,16 +1094,16 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
     <div class="nav-logo-text">UV <span>STORE</span> GT</div>
   </div>
   <div class="nav-links">
-    <a id="nav-home" class="active" onclick="goHome()">Inicio</a>
-    <a onclick="goCategory(0)">Entrega Inmediata</a>
-    <a onclick="goPreOrdenes()">Pre-Órdenes</a>
-    <a onclick="goCategory(2)">Estatuas</a>
-    <a onclick="goCategory(3)">Escalas 1:12</a>
-    <a onclick="goCategory(4)">Vitrinas</a>
-    <a onclick="goCategory(5)">TCG</a>
-    <a onclick="goFranchises()">Franquicias</a>
-    <a id="nav-catalog" onclick="goCatalog('recent')">Catálogo</a>
-    <a id="nav-ofertas" onclick="goOfertas()" style="color:#f87171">🔥 Ofertas</a>
+    <a id="nav-home" class="active" data-ir="" onclick="goHome()">Inicio</a>
+    <a onclick="goCategory(0)" data-ir="#cat/Entrega%20Inmediata">Entrega Inmediata</a>
+    <a onclick="goPreOrdenes()" data-ir="#preordenes">Pre-Órdenes</a>
+    <a onclick="goCategory(2)" data-ir="#cat/Estatuas%20Premium">Estatuas</a>
+    <a onclick="goCategory(3)" data-ir="#cat/Otras%20Figuras">Escalas 1:12</a>
+    <a onclick="goCategory(4)" data-ir="#cat/Vitrinas%20Para%20Figuras">Vitrinas</a>
+    <a onclick="goCategory(5)" data-ir="#cat/TCG">TCG</a>
+    <a onclick="goFranchises()" data-ir="#franquicias">Franquicias</a>
+    <a id="nav-catalog" data-ir="#catalogo" onclick="goCatalog('recent')">Catálogo</a>
+    <a id="nav-ofertas" data-ir="#ofertas" onclick="goOfertas()" style="color:#f87171">🔥 Ofertas</a>
   </div>
   <div class="nav-right">
     <button class="btn-search" onclick="openSearchPage()" aria-label="Abrir búsqueda">
@@ -1244,7 +1244,7 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
     <img class="sala-fig" id="cp-fig" alt="" hidden>
     <canvas class="sala-frente" aria-hidden="true"></canvas>
     <div class="sala-in">
-      <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
+      <button class="back-btn" onclick="uvVolver()">&#8592; Volver</button>
       <div id="cp-label"></div>
       <h1 id="cp-title"></h1>
       <div class="sec-meta" id="cp-count"></div>
@@ -1259,7 +1259,7 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
 
 <div class="page" id="franchise-page">
   <div class="catalogo-cab">
-    <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
+    <button class="back-btn" onclick="uvVolver()">&#8592; Volver</button>
     <h1>Elegí tu universo</h1>
   </div>
   <div class="section"><div class="puertas" id="franchise-page-grid"></div></div>
@@ -1267,7 +1267,7 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
 
 <div class="page" id="catalog-page">
   <div class="catalogo-cab">
-    <button class="back-btn" onclick="goHome()">&#8592; Volver</button>
+    <button class="back-btn" onclick="uvVolver()">&#8592; Volver</button>
     <h1>Catálogo completo</h1>
     <div class="sec-meta" id="catalog-count" hidden></div>
     <div class="puertas puertas--baja" id="cat-puertas"></div>
@@ -1363,10 +1363,10 @@ src="https://www.facebook.com/tr?id=2973809056169356&ev=PageView&noscript=1"/></
   <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
-<script src="/uv-hero.js"></script>
+<script src="/uv-hero.js?v=f95708b7"></script>
 <script>
 var LOGO="data:image/jpeg;base64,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";
-var CAT_COVERS={"Entrega Inmediata": "assets/covers/entrega-inmediata-2.jpg", "Hot Toys 1:6": "assets/covers/hot-toys.png", "Estatuas Premium": "assets/covers/estatuas-premium.jpg", "Otras Figuras": "assets/covers/escalas-1-12-y-otros.jpg", "Vitrinas Para Figuras": "assets/covers/vitrinas.png", "TCG": "assets/covers/tcg.jpg"};
+var CAT_COVERS={"Entrega Inmediata": "/assets/covers/entrega-inmediata-2.jpg", "Hot Toys 1:6": "/assets/covers/hot-toys.png", "Estatuas Premium": "/assets/covers/estatuas-premium.jpg", "Otras Figuras": "/assets/covers/escalas-1-12-y-otros.jpg", "Vitrinas Para Figuras": "/assets/covers/vitrinas.png", "TCG": "/assets/covers/tcg.jpg"};
 var CAT_ACCENTS={"Entrega Inmediata":"#e63946","Hot Toys 1:6":"#f4a261","Estatuas Premium":"#2ec4b6","Otras Figuras":"#457b9d","Vitrinas Para Figuras":"#7b2fff","TCG":"#f5c542"};
 var CAT_IMG_POS={"Entrega Inmediata":"center 22%","Hot Toys 1:6":"90% center","Vitrinas Para Figuras":"left center"};
 var CAT_LABELS={"Entrega Inmediata":"En Stock","Hot Toys 1:6":"Hot Toys · Escala 1:6","Estatuas Premium":"Estatuas Premium","Otras Figuras":"Escala 1:12 y más","Vitrinas Para Figuras":"Vitrinas Para Figuras","TCG":"Trading Card Games"};
@@ -1414,6 +1414,7 @@ function carouselBuild(photos, prodName){
     var slide=document.createElement("div");slide.className="carousel-slide";
     var img=document.createElement("img");img.src=src;img.alt=(prodName||"Producto")+" — foto "+(i+1);
     img.loading=i===0?"eager":"lazy";img.referrerPolicy="no-referrer";
+    img.onerror=function(){slide.innerHTML="<div class='sin-foto'>Esta foto no está disponible en este momento</div>";};
     slide.appendChild(img);track.appendChild(slide);
 
     var dot=document.createElement("div");dot.className="carousel-dot"+(i===0?" active":"");
@@ -1465,7 +1466,10 @@ function _renderCards(grid,rows){
   var sent=document.createElement("div");sent.style.cssText="grid-column:1/-1;height:1px";
   grid.appendChild(sent);
   if(!window.IntersectionObserver){mas(rows.length);sent.remove();return;}
+  // Para volver a una figura que está más abajo de lo ya dibujado.
+  grid._hasta=function(n){if(n>=i&&i<rows.length)mas(n-i+_LOTE_CARDS);};
   mas(_LOTE_CARDS);
+  if(!rows.length)uvCatalogo.vacio(grid);
   if(i>=rows.length){sent.remove();return;}
   var obs=new IntersectionObserver(function(entries){
     if(!entries[0].isIntersecting)return;
@@ -1476,18 +1480,36 @@ function _renderCards(grid,rows){
   },{rootMargin:"1500px 0px"});
   obs.observe(sent);grid._obs=obs;
 }
+// Foto en tamaño de tarjeta: los originales (hasta 4000 px) llenan la memoria del celular al bajar por el catálogo.
+// La ficha y la foto ampliada siguen usando el original.
+function _miniFoto(u,ancho){
+  u=String(u||"");
+  if(!/^https?:/.test(u))return u&&u[0]!=="/"?"/"+u:u;
+  if(/^https:\/\/cdn\.shopify\.com\//.test(u)){
+    var x=new URL(u);x.searchParams.delete("height");x.searchParams.set("width",ancho);return x.href;
+  }
+  if(/^https:\/\/[^\/]*bigcommerce\.com\//.test(u))return u.replace(/\/stencil\/[^\/]+\//,"/stencil/"+ancho+"x"+ancho+"/");
+  if(/^https:\/\/[^\/]*\.aliyuncs\.com\//.test(u))return u.split("?")[0]+"?x-oss-process=image/resize,w_"+ancho;
+  var op="/cdn-cgi/image/width="+ancho+",quality=85,f=auto/";
+  if(/^https:\/\/www\.sideshow\.com\/cdn-cgi\/image\//.test(u))return u.replace(/\/cdn-cgi\/image\/[^\/]+\//,op);
+  if(/^https:\/\/www\.sideshow\.com\/storage\//.test(u))return "https://www.sideshow.com"+op+u;
+  return u;
+}
 function makeCard(p,cat){
-  var div=document.createElement("div");div.className="prod-card";div.id="prod-"+p.id;
+  var div=document.createElement("div");div.className="prod-card";div.id="prod-"+p.id;div.tabIndex=0;div.role="button";
   // Image wrapper
   var wrap=document.createElement("div");wrap.className="prod-img-wrap";
   var img=document.createElement("img");
   img.className="prod-img shim";
   // lazy antes que src: si no, Safari baja la foto aunque la tarjeta esté lejos de la pantalla
   img.loading="lazy";img.decoding="async";
-  img.src=(p.fotos&&p.fotos.length>0)?p.fotos[0]:p.i;
+  var foto=(p.fotos&&p.fotos.length>0)?p.fotos[0]:p.i;
+  img.src=_miniFoto(foto,800);
   img.alt=p.n;
   img.onload=function(){this.classList.remove("shim");};
-  img.onerror=function(){this.src=p.i;this.classList.remove("shim");};
+  // Si la foto se cayó del sitio de origen se prueba con la original y la siguiente (pocas, para no saturar al sitio de origen); sin ninguna queda el fondo limpio.
+  var otras=[foto].concat((p.fotos||[]).slice(1,2),p.i||[]).filter(function(s){return s&&s!==img.src;});
+  img.onerror=function(){var s=otras.shift();if(s)this.src=s;else{this.onerror=null;this.classList.remove("shim");this.style.visibility="hidden";}};
   wrap.appendChild(img);
   if(cat==="Adultos"&&!_edadOk()){
     div.classList.add("prod-adult");
@@ -1762,7 +1784,25 @@ function observeFadeUp(){
   document.querySelectorAll(".fade-up:not(.visible)").forEach(function(el){obs.observe(el);});
 }
 
-function showPage(id){document.querySelectorAll(".page").forEach(function(p){p.classList.remove("active");});document.getElementById(id).classList.add("active");window.scrollTo(0,0);if(id==="home"&&typeof _trimOrphans==="function")_trimOrphans();}
+// Cambia de sección en el historial. Si ya venimos de él (atrás, adelante o un enlace directo) no suma
+// otra entrada: si no, "atrás" vuelve siempre a la misma página. n = pasos dados adentro de la tienda.
+var _uvRuteando=false;
+function _uvIr(hash){
+  var st=history.state||{},misma=location.pathname+location.search+location.hash==="/"+hash;
+  if(_uvRuteando||misma)history.replaceState(Object.assign({n:0},st,{_uvNav:true}),null,"/"+hash);
+  else history.pushState({_uvNav:true,n:(st.n||0)+1},null,"/"+hash);
+  _navActiva(hash);
+}
+function _navActiva(hash){
+  document.querySelectorAll("[data-ir]").forEach(function(a){
+    var ir=a.getAttribute("data-ir");
+    var si=ir===hash||(ir==="#franquicias"&&hash.indexOf("#franquicia/")===0),caja=a.parentNode;
+    a.classList.toggle("active",si);
+    if(si&&caja.scrollWidth>caja.clientWidth)caja.scrollLeft=a.offsetLeft-caja.offsetLeft-caja.clientWidth/2+a.offsetWidth/2;
+  });
+}
+function uvVolver(){if(history.state&&history.state.n)history.back();else goHome();}
+function showPage(id){if(id==="home")_navActiva("");document.querySelectorAll(".page").forEach(function(p){p.classList.remove("active");});document.getElementById(id).classList.add("active");window.scrollTo({top:0,behavior:"instant"});if(id==="home"&&typeof _trimOrphans==="function")_trimOrphans();}
 function _setMnav(activeId){
   ["mnav-home","mnav-inmediata","mnav-pre","mnav-catalog","mnav-franq"].forEach(function(id){
     var el=document.getElementById(id);if(el)el.classList.toggle("active",id===activeId);
@@ -1820,7 +1860,7 @@ function goCatalog(sort){
   sort=sort||"recent";
   var yaEnCatalogo=document.getElementById("catalog-page").classList.contains("active");
   _catSort=sort;
-  if(!yaEnCatalogo)_facetReset("cat");
+  if(!yaEnCatalogo){_facetReset("cat");_catFilter="all";}
   var all=[];
   CAT_KEYS.forEach(function(c){
     (DATA[c]||{products:[]}).products.forEach(function(p){
@@ -1857,7 +1897,7 @@ function goCatalog(sort){
   showPage("catalog-page");
   document.getElementById("nav-home").classList.remove("active");
   document.getElementById("nav-catalog").classList.add("active");
-  history.pushState({_uvNav:true},null,location.pathname+"#catalogo");
+  _uvIr("#catalogo");
   _setMnav("mnav-catalog");
 }
 // ── BLACK FRIDAY BANNER ── visible del 19 nov al 1 dic 2026 a las 12:00 (hora Guatemala), o con ?bf=1
@@ -1903,7 +1943,7 @@ function goOfertas(){
   document.getElementById("cp-title").textContent="Ofertas";uvCatalogo.sala("lista");
   _cpProds=ofertaProds;_cpSort="default";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");
-  history.pushState({_uvNav:true},null,location.pathname+"#ofertas");
+  _uvIr("#ofertas");
 }
 function goPreOrdenes(){
   var prods=[];
@@ -1918,14 +1958,14 @@ function goPreOrdenes(){
   document.getElementById("cp-title").textContent="Pre-órdenes";uvCatalogo.sala("lista");
   _cpProds=prods;_cpSort="recent";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");closeSearch();
-  history.pushState({_uvNav:true},null,location.pathname+"#preordenes");
+  _uvIr("#preordenes");
   _setMnav("mnav-pre");
 }
 function goFranchises(){
   buildFranchiseGrid("franchise-page-grid");
   showPage("franchise-page");
   document.getElementById("nav-home").classList.remove("active");
-  history.pushState({_uvNav:true},null,location.pathname+"#franquicias");
+  _uvIr("#franquicias");
   _setMnav("mnav-franq");
 }
 function goFranchise(fname){
@@ -1936,14 +1976,14 @@ function goFranchise(fname){
   document.getElementById("cp-title").textContent=fname;uvCatalogo.sala("universo",fname);
   _cpProds=prods;_cpSort="default";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");
-  history.pushState({_uvNav:true},null,location.pathname+"#franquicia/"+encodeURIComponent(fname));
+  _uvIr("#franquicia/"+encodeURIComponent(fname));
 }
 // ── SEARCH PAGE ──
 var _prevPageId=null;
 function openSearchPage(){
   var cur=document.querySelector(".page.active");
   _prevPageId=(cur&&cur.id!=="search-page")?cur.id:_prevPageId;
-  showPage("search-page");
+  showPage("search-page");_navActiva("?q");
   document.getElementById("nav-home").classList.remove("active");
   document.getElementById("search-inline-inp").focus();
 }
@@ -1959,6 +1999,7 @@ function clearSearchInline(){
   if(_prevPageId){showPage(_prevPageId);_prevPageId=null;}
 }
 function searchGoBack(){
+  if(new URLSearchParams(location.search).get("q")&&history.state&&history.state.n){history.back();return;}
   var prev=_prevPageId;
   clearSearchInline();
   if(!prev){goHome();}
@@ -1977,8 +2018,8 @@ function doSearchInline(q){
   // ── URL reflection ──
   var currentQ=new URLSearchParams(location.search).get("q")||"";
   if(q.length>=2){
-    if(currentQ===""){history.pushState(null,"","?q="+encodeURIComponent(q));}
-    else{history.replaceState(null,"","?q="+encodeURIComponent(q));}
+    if(currentQ===""){history.pushState({_uvNav:true,n:((history.state||{}).n||0)+1},"","?q="+encodeURIComponent(q));}
+    else{history.replaceState(history.state,"","?q="+encodeURIComponent(q));}
   } else if(currentQ!==""){
     history.replaceState(null,"","/");
   }
@@ -2061,7 +2102,7 @@ function goCategory(idx){
   _cpProds=_productosDeCategoria(cat);
   _cpSort="default";_cpFilter="all";_cpResetControls();_cpRenderGrid();
   showPage("cat-page");document.getElementById("nav-home").classList.remove("active");closeSearch();
-  history.pushState({_uvNav:true},null,location.pathname+"#cat/"+encodeURIComponent(cat));
+  _uvIr("#cat/"+encodeURIComponent(cat));
   _setMnav(idx===0?"mnav-inmediata":"");
 }
 
@@ -2141,7 +2182,6 @@ function _cpRenderGrid(){
   }
   filtered=_agotadasAlFinal(filtered);
   var grid=document.getElementById("cp-grid");_renderCards(grid,filtered);
-  if(!filtered.length){grid.innerHTML="<p style='color:#666;font-size:14px;padding:24px;grid-column:1/-1'>Sin resultados con este filtro</p>";}
   var cpWord=document.getElementById("cp-title").textContent==="TCG"?" producto":" figura";
   document.getElementById("cp-count").textContent=filtered.length+cpWord+(filtered.length!==1?"s":"");
 }
@@ -2176,7 +2216,6 @@ function _srRenderGrid(){
   }
   filtered=_agotadasAlFinal(filtered);
   var el=document.getElementById("search-inline-res");_renderCards(el,filtered);
-  if(!filtered.length){el.innerHTML="<p style='color:#666;font-size:14px;padding:24px;grid-column:1/-1'>Sin resultados con este filtro</p>";}
   document.getElementById("search-inline-count").textContent=filtered.length+" figura"+(filtered.length!==1?"s":"")+" encontrada"+(filtered.length!==1?"s":"");
 }
 function _srSetSort(s){
@@ -2255,7 +2294,7 @@ function modalSetVersion(ver){
     var re=document.getElementById("modal-reserva-val");if(re)re.textContent=p.reserva_d?fmtReserva(p.reserva_d):"";
     if(p.content_d&&p.content_d.length)renderModalContent(p.content_d);
     _setModalDisp(_esAgotado(p)||!!p.agotado_d);
-    if(_currentFigId)history.replaceState(null,"","/p/"+encodeURIComponent(_currentFigId)+"?v=deluxe");
+    if(_currentFigId)history.replaceState(history.state,"","/p/"+encodeURIComponent(_currentFigId)+"?v=deluxe");
   }else{
     btnD.classList.remove("active");btnR.classList.add("active");
     carouselBuild((p.fotos&&p.fotos.length>0)?p.fotos:[p.i]);
@@ -2263,7 +2302,7 @@ function modalSetVersion(ver){
     var re=document.getElementById("modal-reserva-val");if(re)re.textContent=p.reserva?fmtReserva(p.reserva):"";
     renderModalContent(p.content||[]);
     _setModalDisp(_esAgotado(p)||!!p.agotado_r);
-    if(_currentFigId)history.replaceState(null,"","/p/"+encodeURIComponent(_currentFigId));
+    if(_currentFigId)history.replaceState(history.state,"","/p/"+encodeURIComponent(_currentFigId));
   }
 }
 function _productAvailability(disp){
@@ -2444,6 +2483,7 @@ function _hideModal(){
 }
 var _uvSkipPop=false;
 function closeModal(){
+  if(!document.getElementById("modal").classList.contains("open"))return;
   var openedFromNav=history.state&&history.state._openedFromNav;
   _hideModal();
   if(openedFromNav){
@@ -2472,7 +2512,13 @@ function doSearch(q){
   if(!results.length){el.innerHTML="<p style='color:#666;font-size:14px;padding:24px;grid-column:1/-1'>Sin resultados</p>";return;}
   _renderCards(el,_agotadasAlFinal(results));
 }
-document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeModal();closeSearch();closeLightbox();}});
+document.addEventListener("keydown",function(e){
+  var abierto=function(id){return document.getElementById(id).classList.contains("open");};
+  if(abierto("lightbox")&&(e.key==="ArrowLeft"||e.key==="ArrowRight")&&_lbPhotos.length>1)lightboxMove(e.key==="ArrowLeft"?-1:1);
+  if(e.key!=="Escape")return;
+  // Se cierra solo lo que está más arriba.
+  if(abierto("age-gate"))ageGateDeny();else if(abierto("lightbox"))closeLightbox();else if(abierto("modal"))closeModal();else if(abierto("search-ov"))closeSearch();
+});
 
 // ── MARQUEE PAUSE ──
 function toggleMarquee(){
@@ -2509,7 +2555,7 @@ function closeLightbox(){
   if(Date.now()-_lbOpenedAt<300)return;
   var lb=document.getElementById("lightbox");
   if(lb)lb.classList.remove("open");
-  document.body.style.overflow="";
+  document.body.style.overflow=document.getElementById("modal").classList.contains("open")?"hidden":"";
 }
 function lightboxMove(dir){
   _lbIdx=(_lbIdx+dir+_lbPhotos.length)%_lbPhotos.length;
@@ -2533,7 +2579,12 @@ function _figuraPorId(id){
   }
   return null;
 }
+function _dec(s){try{return decodeURIComponent(s);}catch(e){return "";}}
 function routeHash(h){
+  _uvRuteando=true;
+  try{_rutear(h);}finally{_uvRuteando=false;}
+}
+function _rutear(h){
   h=h||"";
   if(!h||h==="#"){showPage("home");document.getElementById("nav-home").classList.add("active");return;}
   if(h==="#catalogo"){goCatalog();return;}
@@ -2541,17 +2592,17 @@ function routeHash(h){
   if(h==="#preordenes"){goPreOrdenes();return;}
   if(h==="#franquicias"){goFranchises();return;}
   var mFranq=h.match(/^#franquicia\/(.+)$/);
-  if(mFranq){goFranchise(decodeURIComponent(mFranq[1]));return;}
+  if(mFranq){var fr0=_dec(mFranq[1]);if(getFranchiseProducts(fr0).length)goFranchise(fr0);else goFranchises();return;}
   var mCat=h.match(/^#cat\/(.+)$/);
   if(mCat){
-    var catName=decodeURIComponent(mCat[1]);
+    var catName=_dec(mCat[1]);
     var idx=CAT_KEYS.indexOf(catName);
     if(idx>=0)goCategory(idx);else{showPage("home");document.getElementById("nav-home").classList.add("active");}
     return;
   }
   var mFig=h.match(/^#figura\/(.+)$/);
   if(mFig){
-    var figId=decodeURIComponent(mFig[1]);
+    var figId=_dec(mFig[1]);
     // Buscar por id estable primero; fallback: compatibilidad con links viejos catIdx/prodIdx
     var oldStyle=/^(\d+)\/(\d+)$/.exec(figId);
     var found=null,foundCat=null;
@@ -2570,25 +2621,36 @@ function routeHash(h){
 window.addEventListener("popstate",function(){
   if(_uvSkipPop){_uvSkipPop=false;return;}
   var modal=document.getElementById("modal");
+  if(document.getElementById("age-gate").classList.contains("open"))ageGateDeny();
+  // Con una foto ampliada, "atrás" cierra solo la foto y deja la ficha abierta.
+  if(modal&&modal.classList.contains("open")&&document.getElementById("lightbox").classList.contains("open")){
+    document.getElementById("lightbox").classList.remove("open");_uvSkipPop=true;history.forward();return;
+  }
   // Atrás del navegador/celular con la ficha abierta: se cierra y queda la página como estaba.
   if(modal&&modal.classList.contains("open")){_hideModal();return;}
   _uvOpenedFromNav=true;
+  // "Adelante" hacia una ficha: se vuelve a abrir sobre la página actual.
+  if(location.pathname.indexOf("/p/")===0){
+    var fig=_figuraPorId(_dec(location.pathname.slice(3)));
+    if(fig){window._uvPaso=true;try{openModal(fig.p,fig.cat);}finally{window._uvPaso=false;}return;}
+  }
   // If back/forward lands on a search URL, restore search view
   var q=new URLSearchParams(location.search).get("q");
   if(q&&q.trim().length>=2){
     openSearchPage();
     var inp=document.getElementById("search-inline-inp");
     if(inp){inp.value=q;}
-    doSearchInline(q);
+    doSearchInline(q);uvCatalogo.restaurar();
     return;
   }
   // If back/forward leaves search, clear search UI
   var inp2=document.getElementById("search-inline-inp");
   if(inp2&&inp2.value){clearSearchInline();}
   routeHash(location.hash);
+  uvCatalogo.restaurar();
 });
 </script>
-<script src="/uv-catalogo.js"></script>
+<script src="/uv-catalogo.js?v=6c740713"></script>
 <script>
 // Fetch productos.json fresh before rendering so web-admin changes reflect immediately
 (async function(){
@@ -2607,7 +2669,7 @@ window.addEventListener("popstate",function(){
   if(_initVer==="deluxe")modalSetVersion("deluxe");
   // Cold load: abrir modal si la URL es /p/:slug directamente (dev/sin CF Function)
   if(location.pathname.startsWith("/p/")){
-    var _slug=decodeURIComponent(location.pathname.slice(3));
+    var _slug=_dec(location.pathname.slice(3));
     var _fr=_figuraPorId(_slug);
     if(_fr){
       openModal(_fr.p,_fr.cat);
@@ -2715,27 +2777,27 @@ window.addEventListener("popstate",function(){
 </div>
 
 <nav class="mobile-nav" aria-label="Navegación principal">
-  <button class="mobile-nav-item active" id="mnav-home" onclick="goHome()" aria-label="Inicio">
+  <button class="mobile-nav-item active" id="mnav-home" data-ir="" onclick="goHome()" aria-label="Inicio">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
     Inicio
   </button>
-  <button class="mobile-nav-item" id="mnav-inmediata" onclick="goCategory(0)" aria-label="En Stock">
+  <button class="mobile-nav-item" id="mnav-inmediata" data-ir="#cat/Entrega%20Inmediata" onclick="goCategory(0)" aria-label="En Stock">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
     En Stock
   </button>
-  <button class="mobile-nav-item" id="mnav-pre" onclick="goPreOrdenes()" aria-label="Pre-Órdenes">
+  <button class="mobile-nav-item" id="mnav-pre" data-ir="#preordenes" onclick="goPreOrdenes()" aria-label="Pre-Órdenes">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
     Pre-Órdenes
   </button>
-  <button class="mobile-nav-item" onclick="openSearchPage()" aria-label="Buscar">
+  <button class="mobile-nav-item" onclick="openSearchPage()" data-ir="?q" aria-label="Buscar">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
     Buscar
   </button>
-  <button class="mobile-nav-item" id="mnav-catalog" onclick="goCatalog('recent')" aria-label="Catálogo completo">
+  <button class="mobile-nav-item" id="mnav-catalog" data-ir="#catalogo" onclick="goCatalog('recent')" aria-label="Catálogo completo">
     <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
     Catálogo
   </button>
-  <button class="mobile-nav-item" id="mnav-franq" onclick="goFranchises()" aria-label="Franquicias">
+  <button class="mobile-nav-item" id="mnav-franq" data-ir="#franquicias" onclick="goFranchises()" aria-label="Franquicias">
     <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
     Franquicias
   </button>

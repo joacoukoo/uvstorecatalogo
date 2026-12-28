@@ -6,6 +6,8 @@ on:
       - productos.json
       - index_template.html
       - inject_data.py
+      - uv-*.js
+      - uv-*.css
     branches:
       - main
 

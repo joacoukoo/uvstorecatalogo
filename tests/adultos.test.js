@@ -43,7 +43,7 @@ function entorno({ edadOk = false } = {}) {
     goFranchise: () => {},
     _abrir: (p, cat) => abiertas.push(p.id),
   };
-  const codigo = ['_edadOk', '_buscarProductos', 'getFranchiseProducts', 'makeCard', '_pedirEdad', 'showAgeGate', 'ageGateConfirm', 'ageGateDeny']
+  const codigo = ['_edadOk', '_buscarProductos', 'getFranchiseProducts', '_miniFoto', 'makeCard', '_pedirEdad', 'showAgeGate', 'ageGateConfirm', 'ageGateDeny']
     .map(fn).join('\n');
   const n = Object.keys(ctx);
   const api = new Function(...n, 'var _uvOpenedFromNav=false,_ageGateTarget=null;\n' + codigo +

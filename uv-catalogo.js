@@ -29,8 +29,9 @@ window.uvCatalogo = (() => {
   }
 
   /* ── Sala: encabezado de cada página del catálogo ── */
-  let lanzar = null;
+  let lanzar = null, turno = 0;
   function sala(tipo, nombre) {
+    const mio = ++turno; if (lanzar) lanzar(); // apaga el efecto de la sala anterior
     const caja = $('cp-sala'), s = tipo === 'universo' ? SALAS[nombre] : null, img = $('cp-fig'), tapa = $('cp-tapa');
     caja.style.setProperty('--luz', s ? s.luz : '150,110,255');
     caja.classList.toggle('sala--universo', !!s);
@@ -47,13 +48,17 @@ window.uvCatalogo = (() => {
       const act = nav.querySelector('[aria-current]'); if (act) nav.scrollLeft = act.offsetLeft - nav.clientWidth / 2 + act.offsetWidth / 2;
     }
     if (!s) return;
-    img.src = '/assets/hero/' + s.fig + '.webp';
-    img.classList.remove('entra'); void img.offsetWidth; img.classList.add('entra');
+    // La figura aparece recién cuando cargó: con conexión lenta no queda la de la sala anterior.
+    img.style.visibility = 'hidden'; img.classList.remove('entra'); img.src = '/assets/hero/' + s.fig + '.webp';
     lanzar = lanzar || uvHero.escena(caja.querySelector('.sala-fondo'), caja.querySelector('.sala-frente'));
-    (img.decode ? img.decode().catch(() => {}) : Promise.resolve()).then(() => setTimeout(() => {
-      if (!$('cat-page').classList.contains('active') || $('cp-title').textContent !== nombre) return;
-      lanzar(s.poder, { x: img.offsetLeft + img.offsetWidth / 2, y: img.offsetTop + img.offsetHeight * .42, w: img.offsetWidth, h: Math.min(img.offsetHeight, caja.offsetHeight * 1.05) });
-    }, 260));
+    (img.decode ? img.decode() : Promise.resolve()).then(() => {
+      if (mio !== turno) return;
+      img.style.visibility = ''; void img.offsetWidth; img.classList.add('entra');
+      setTimeout(() => {
+        if (mio !== turno || !$('cat-page').classList.contains('active')) return;
+        lanzar(s.poder, { x: img.offsetLeft + img.offsetWidth / 2, y: img.offsetTop + img.offsetHeight * .42, w: img.offsetWidth, h: Math.min(img.offsetHeight, caja.offsetHeight * 1.05) });
+      }, 260);
+    }, () => {});
   }
 
   /* ── Barra de filtros ── */
@@ -85,6 +90,10 @@ window.uvCatalogo = (() => {
   }
   function barra(ns, lista) {
     const caja = $(ns + '-facets'); if (!caja) return;
+    if (ns === 'cp' && !_cpProds.length) { caja.innerHTML = ''; return; }
+    // En "Otros" el grupo son franquicias sueltas (Alien, Transformers…), no universos.
+    _FACET_GROUPS[0].label = ns === 'cp' && $('cp-title').textContent === 'Otros' ? 'Franquicia' : 'Universo';
+    const af = caja.contains(document.activeElement) ? document.activeElement : null, foco = af && (af.matches('[data-orden]') ? '[data-orden]' : 'filtro' in af.dataset ? `[data-filtro="${af.dataset.filtro}"]` : 'grupo' in af.dataset ? `[data-grupo="${af.dataset.grupo}"]` : '');
     const L = LISTAS[ns], sel = _facetSel[ns], ops = opciones(ns, lista), total = lista.filter(r => _facetMatch(r.p, sel)).length;
     visto[ns] = { ops, total };
     const base = L.base && L.base(), hay = re => !base || base.some(r => re.test(r.p.disp || ''));
@@ -98,6 +107,7 @@ window.uvCatalogo = (() => {
       (puestos ? '<button type="button" class="fb-limpiar" data-limpiar>Limpiar</button>' : '') +
       `<span class="fb-total" aria-live="polite">${total} ${total === 1 ? 'resultado' : 'resultados'}</span>` +
       `<label class="fb-orden"><span>Ordenar por</span><select data-orden>${ordenes.map(([v, t]) => `<option value="${v}"${L.orden() === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label>`;
+    if (foco) caja.querySelector(foco)?.focus({ preventScroll: true });
     if (abierto && abierto.ns === ns) pintarPanel();
   }
   function pintarPanel() {
@@ -121,10 +131,15 @@ window.uvCatalogo = (() => {
   function abrirPanel(ns, grupo) {
     abierto = { ns, grupo }; panel.innerHTML = ''; pintarPanel(); panel.hidden = false;
     panel.classList.toggle('fb-panel--hoja', !grupo); velo.hidden = !!grupo;
-    panel.style.top = panel.style.left = ''; if (grupo) ubicarPanel();
+    panel.style.top = panel.style.left = ''; if (grupo) ubicarPanel(); else document.body.style.overflow = 'hidden';
     if (!movil.matches) panel.querySelector('input,button')?.focus({ preventScroll: true });
   }
-  function cerrarPanel() { if (!abierto) return; abierto = null; panel.hidden = velo.hidden = true; }
+  function cerrarPanel() {
+    if (!abierto) return;
+    if (!abierto.grupo) document.body.style.overflow = '';
+    if (panel.contains(document.activeElement)) $(abierto.ns + '-facets').querySelector(`[data-grupo="${abierto.grupo || ''}"]`)?.focus({ preventScroll: true });
+    abierto = null; panel.hidden = velo.hidden = true;
+  }
   // Si la barra ya está pegada arriba, un filtro nuevo muestra la lista desde el principio.
   function alInicio(ns) {
     const sec = $(ns + '-facets').parentElement, y = sec.getBoundingClientRect().top + scrollY - 60;
@@ -144,6 +159,43 @@ window.uvCatalogo = (() => {
   panel.addEventListener('input', e => filtrarMarcas(e.target.value));
   for (const ev of ['scroll', 'resize']) addEventListener(ev, () => { if (abierto && abierto.grupo) ubicarPanel(); }, { passive: true });
 
+  // Lista vacía: dice por qué y ofrece una salida.
+  function vacio(grid) {
+    const ns = { 'cp-grid': 'cp', 'catalog-grid': 'cat', 'search-inline-res': 'sr' }[grid.id]; if (!ns) return;
+    const nada = ns === 'cp' && !_cpProds.length, ofertas = nada && $('cp-title').textContent === 'Ofertas';
+    const d = el('div', 'vacio', `<b>${ofertas ? 'Ahora no hay ofertas activas' : nada ? 'Todavía no hay figuras acá' : 'Ninguna figura cumple con todos esos filtros'}</b>`);
+    const b = el('button', 'fb-btn on', nada ? 'Ver figuras en stock' : 'Quitar filtros'); b.type = 'button';
+    b.onclick = () => { if (nada) return goCategory(0); _facetSel[ns] = {}; LISTAS[ns].ponerFiltro('all'); };
+    d.append(b); grid.prepend(d);
+  }
+
+  /* ── Volver a una lista tal como estaba: filtros, orden y altura ── */
+  history.scrollRestoration = 'manual';
+  const DE = { 'cat-page': ['cp', 'cp-grid'], 'catalog-page': ['cat', 'catalog-grid'], 'search-page': ['sr', 'search-inline-res'] };
+  function guardar() {
+    if (_uvRuteando || $('modal').classList.contains('open')) return;
+    const pag = document.querySelector('.page.active').id, [ns, g] = DE[pag] || [], v = { pag, y: Math.round(scrollY) };
+    if (ns) Object.assign(v, { f: LISTAS[ns].filtro(), o: LISTAS[ns].orden(), s: { ..._facetSel[ns] }, n: $(g).children.length });
+    try { history.replaceState({ ...history.state, v }, ''); } catch (e) { /* Safari limita cuántas veces por minuto */ }
+  }
+  function restaurar() {
+    const v = history.state && history.state.v; if (!v || !$(v.pag).classList.contains('active')) return;
+    const [ns, g] = DE[v.pag] || [];
+    if (ns) {
+      _facetSel[ns] = { ...v.s }; _uvRuteando = true; // que rearmar la lista no pise lo guardado
+      if (ns === 'cp') { _cpFilter = v.f; _cpSort = v.o; _cpRenderGrid(); }
+      else if (ns === 'cat') { _catFilter = v.f; goCatalog(v.o); }
+      else { _srFilter = v.f; _srSort = v.o; _srRenderGrid(); }
+      if ($(g)._hasta) $(g)._hasta(v.n);
+      _uvRuteando = false;
+    }
+    scrollTo({ top: v.y, behavior: 'instant' });
+  }
+  for (const f of ['goCatalog', 'goOfertas', 'goPreOrdenes', 'goFranchises', 'goFranchise', 'goCategory', 'openSearchPage']) {
+    const original = window[f]; window[f] = (...a) => { guardar(); return original(...a); };
+  }
+  addEventListener('popstate', cerrarPanel);
+
   /* ── Grilla con ritmo ── */
   // Cada tanto una pieza ocupa todo el ancho: la mejor de las próximas (destacada, con precio y varias fotos).
   function elegirAnchas(grid, rows) {
@@ -157,9 +209,9 @@ window.uvCatalogo = (() => {
   function ensanchar(card, p) {
     card.classList.add('ancha');
     const wrap = card.querySelector('.prod-img-wrap');
-    p.fotos.slice(1, 3).forEach(f => { const i = el('img', 'prod-img'); i.loading = 'lazy'; i.decoding = 'async'; i.alt = ''; i.src = f; i.onerror = () => i.remove(); wrap.append(i); });
+    p.fotos.slice(1, 3).forEach(f => { const i = el('img', 'prod-img'); i.loading = 'lazy'; i.decoding = 'async'; i.alt = ''; i.src = _miniFoto(f, 800); i.onerror = () => i.remove(); wrap.append(i); });
     // Una foto apaisada va sola: partida en tres se corta la figura.
-    const primera = wrap.querySelector('.prod-img');
+    const primera = wrap.querySelector('.prod-img'); primera.src = _miniFoto(p.fotos[0], 1200);
     primera.addEventListener('load', () => wrap.classList.toggle('apaisada', primera.naturalWidth > primera.naturalHeight * 1.1));
     const txt = (p.content || []).find(b => b.t === 'notion-text' && b.x), info = card.querySelector('.prod-info');
     if (txt) { const d = el('p', 'ancha-txt'); d.textContent = txt.x; info.querySelector('.prod-name').after(d); }
@@ -169,11 +221,11 @@ window.uvCatalogo = (() => {
   if (matchMedia('(hover: hover)').matches) document.addEventListener('pointerover', e => {
     const c = e.target.closest?.('.prod-card'); if (!c || c._dos || c.classList.contains('ancha') || c.classList.contains('prod-adult')) return;
     c._dos = true; const f = c._p && (c._p.fotos || [])[1]; if (!f) return;
-    const i = el('img', 'prod-dos'); i.alt = ''; i.onload = () => i.classList.add('lista'); i.onerror = () => i.remove(); i.src = f; c.querySelector('.prod-img-wrap').append(i);
+    const i = el('img', 'prod-dos'); i.alt = ''; i.onload = () => i.classList.add('lista'); i.onerror = () => i.remove(); i.src = _miniFoto(f, 800); c.querySelector('.prod-img-wrap').append(i);
   });
 
   /* ── Ficha: la foto crece desde la tarjeta y se pasa de figura en figura ── */
-  let lista = null, origen = null, movida = false;
+  let lista = null, origen = null, movida = false, volverA = null;
   const paso = el('div', 'paso', '<button type="button" aria-label="Figura anterior">Anterior</button><span></span><button type="button" aria-label="Figura siguiente">Siguiente</button>');
   document.querySelector('#modal .modal-body').prepend(paso);
   const [ant, sig] = paso.querySelectorAll('button');
@@ -193,6 +245,7 @@ window.uvCatalogo = (() => {
     paso.hidden = i < 0 || lista.rows.length < 2;
     if (i >= 0) { lista.i = i; paso.querySelector('span').textContent = i + 1 + ' de ' + lista.rows.length; ant.disabled = vecina(-1) < 0; sig.disabled = vecina(1) < 0; }
     const m = document.querySelector('#modal>.modal'); m.scrollTop = 0; m.querySelector('.modal-body').scrollTop = 0;
+    if (!yaAbierta) { volverA = document.activeElement; m.tabIndex = -1; m.focus({ preventScroll: true }); }
     if (!yaAbierta && origen) volar(m, origen);
     origen = null;
   };
@@ -221,15 +274,18 @@ window.uvCatalogo = (() => {
     ocultarOriginal(); document.querySelector('#modal>.modal').style.animation = '';
     // Si avanzó a otras figuras, la lista queda en la última que vio.
     if (movida && lista) { const { g, rows, i } = lista, id = 'prod-' + rows[i].p.id; setTimeout(() => {
+      if (g._hasta) g._hasta(i);
       const c = [...g.children].find(x => x.id === id); if (!c) return; const b = c.getBoundingClientRect();
       if (b.top < 110 || b.bottom > innerHeight) c.scrollIntoView({ block: 'center', behavior: 'instant' });
       c.classList.add('vista'); setTimeout(() => c.classList.remove('vista'), 1400);
     }, 90); }
-    movida = false; lista = null;
+    else if (volverA && volverA.isConnected) volverA.focus({ preventScroll: true });
+    movida = false; lista = null; volverA = null;
   };
   ant.onclick = () => mover(-1); sig.onclick = () => mover(1);
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') cerrarPanel();
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.prod-card')) { e.preventDefault(); e.target.click(); return; }
     if (!$('modal').classList.contains('open') || $('lightbox').classList.contains('open') || e.target.matches('input,textarea,select')) return;
     if (e.key === 'ArrowLeft') mover(-1); else if (e.key === 'ArrowRight') mover(1);
   });
@@ -238,5 +294,5 @@ window.uvCatalogo = (() => {
   cuerpo.addEventListener('touchend', e => { if (!toque) return; const dx = e.changedTouches[0].clientX - toque[0], dy = e.changedTouches[0].clientY - toque[1]; toque = null; if (Math.abs(dx) > 70 && Math.abs(dx) > 2 * Math.abs(dy)) mover(dx < 0 ? 1 : -1); });
 
   window.buildFranchiseGrid = id => puertas($(id));
-  return { sala, barra, elegirAnchas, ensanchar, puertas };
+  return { sala, barra, vacio, restaurar, elegirAnchas, ensanchar, puertas };
 })();

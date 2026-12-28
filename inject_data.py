@@ -9,6 +9,7 @@ Uso:
     python inject_data.py --template index_template.html --data productos.json --output index.html
 """
 
+import hashlib
 import json, re, sys, argparse, unicodedata
 from datetime import date
 from pathlib import Path
@@ -44,10 +45,23 @@ def inject(template_path, data_path, output_path):
 
     new_html = html[:idx_data_start] + data_json + html[idx_end:]
 
+    new_html = versionar(new_html, template_path.parent)
     output_path.write_text(new_html, encoding="utf-8")
     size_kb = output_path.stat().st_size // 1024
     print("index.html generado: " + str(size_kb) + " KB")
     print("Listo para publicar.")
+
+
+def versionar(html, carpeta):
+    # El navegador guarda estos archivos varias horas: con ?v= pide el nuevo apenas cambia,
+    # y nunca mezcla una página nueva con un script viejo.
+    def con_version(m):
+        archivo = carpeta / m.group(1)
+        if not archivo.exists():
+            return m.group(0)
+        huella = hashlib.md5(archivo.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
+        return '"/' + m.group(1) + "?v=" + huella + '"'
+    return re.sub(r'"/(uv-[a-z]+\.(?:js|css))"', con_version, html)
 
 
 SITIO = "https://uvstore.shop"

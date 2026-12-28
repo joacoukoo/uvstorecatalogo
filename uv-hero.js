@@ -107,15 +107,18 @@ window.uvHero = (() => {
         }
       };
     } },
-    murcielagos: { dura: 2500, luz: '240,214,140', crear({ x, y, h, W, H }) {
+    murcielagos: { dura: 2500, luz: '240,214,140', crear({ x, y, h, W, H, encima }) {
       const banda = Array.from({ length: 64 }, () => { const g = azar(0, TAU), d = azar(0, .38);
         return { g, d, v: azar(.7, 1.3), s: azar(.022, .075) * h, giro: azar(-1.1, 1.1), al: azar(0, 6), delante: Math.random() < .3 }; });
       return (f, a, t, ms) => {
         const vida = 1 - tramo(t, .72, 1), ly = y - h * .2, r = h * .5 * suave(t * 4);
+        // Sobre la ficha solo vuelan los murciélagos: la luna taparía el nombre y el precio.
+        if (!encima) {
         halo(f, x, ly, r * 2.1, '240,206,120', .42 * vida);
         f.globalAlpha = vida * .95; const g = f.createRadialGradient(x, ly, 0, x, ly, r || 1);
         g.addColorStop(0, '#fff4cf'); g.addColorStop(.9, '#eccb7c'); g.addColorStop(1, '#eccb7c00');
         f.fillStyle = g; f.beginPath(); f.arc(x, ly, r, 0, TAU); f.fill(); f.globalAlpha = 1;
+        }
         for (const m of banda) {
           const k = tramo(t, m.d, m.d + .6 / m.v); if (!k || k === 1) continue;
           const dist = Math.pow(k, 1.25) * Math.max(W, H) * .85, gg = m.g + m.giro * k, c = m.delante ? a : f;
@@ -175,7 +178,7 @@ window.uvHero = (() => {
     const limpiar = () => { for (const c of [cf, ca]) { c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, c.canvas.width, c.canvas.height); } };
     return (nombre, punto) => {
       cancelAnimationFrame(id); limpiar();
-      if (quieto.matches) return;
+      if (!nombre || quieto.matches) return; // sin nombre: solo apaga
       const W = frente.clientWidth, H = frente.clientHeight, e = Math.min(devicePixelRatio || 1, 1.5), p = PODERES[nombre];
       for (const c of [fondo, frente]) { c.width = W * e; c.height = H * e; }
       const dibujar = p.crear({ ...punto, W, H }); let t0;
@@ -234,7 +237,7 @@ window.uvHero = (() => {
   document.addEventListener('click', e => {
     const t = e.target.closest('.prod-card'); if (!t || t.classList.contains('prod-adult')) return;
     const nombre = t.querySelector('.prod-name')?.textContent || '', hit = PERSONAJES.find(([re]) => re.test(nombre));
-    if (hit) { const b = t.getBoundingClientRect(); lanzarCapa(hit[1], { x: b.x + b.width / 2, y: b.y + b.height / 2, w: b.width * .8, h: Math.min(b.height, innerHeight * .6) }); }
+    if (hit) { const b = t.getBoundingClientRect(); lanzarCapa(hit[1], { x: b.x + b.width / 2, y: b.y + b.height / 2, w: Math.min(b.width, 420) * .8, h: Math.min(b.height, innerHeight * .6), encima: true }); }
   }, true);
 
   return {
