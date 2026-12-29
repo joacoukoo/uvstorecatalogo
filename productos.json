@@ -43293,6 +43293,41 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "isis-1-6-yu-gi-oh-qbygz-studio-my91swmy",
+        "n": "Isis 1:6 — Yu-Gi-Oh! · QBYGZ Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/jDD7rr0Q04p-aySDoRbMd1796178860871.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "QBYGZ Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/jDD7rr0Q04p-aySDoRbMd1796178860871.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/j5kPmsayzF6CQua8KctaI1796178851373.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/A4C1FrqV-up8YpDz5CM051796178851373.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/HGiRAFRW3h8WSnJkK3qNj1796178860871.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YhjicitDwBBSMTN4YvWCU1796178860872.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ASku0O-SBM5IAWh1DhE9I1796178860872.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PN6ZILa7DRl9moi5sqcRJ1796178860872.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/dSUiuwYpP7vxue_NmYWkE1796179038767.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Isis 1:6 de Yu-Gi-Oh!, fabricada por QBYGZ Studio. Escala 1:6. Materiales indicados por fabricante: PU, resina. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "660",
+        "entrega": "2027 Q2 (estimado)"
+      },
+      {
         "id": "dark-magician-girl-yu-gi-oh-bbsd-studio-my91rt5y",
         "n": "Dark Magician Girl — Yu-Gi-Oh! · BBSD Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XIpAf9Ejmh4lsojg-5B0o1764757958527.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
