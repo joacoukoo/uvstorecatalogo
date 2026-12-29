@@ -43293,6 +43293,34 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "seto-kaiba-obelisk-the-tormentor-1-6-yu-gi-oh-cx-s-my92a7t6",
+        "n": "Seto Kaiba / Obelisk the Tormentor 1:6 — Yu-Gi-Oh! · CX Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iX9EXgBRx6YEMCcCsinuW1779103206484.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "CX Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iX9EXgBRx6YEMCcCsinuW1779103206484.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Colección CX Studio de Yu-Gi-Oh! en escala 1:6. Versión Seto Kaiba: estatua individual, altura 28 cm × profundidad 35 cm × ancho 38 cm, en PU y resina importada. Obelisk y el set completo son versiones separadas. Bajo pedido, sujeto a disponibilidad; confirmar plazo antes del pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "860",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "red-eyes-black-dragon-yu-gi-oh-dreammaker-studio-s-my928m9e",
         "n": "Red-Eyes Black Dragon — Yu-Gi-Oh! · Dreammaker Studio (Standard / Funny Accessory Pack)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/l2fjhEwXWnup8LE3n5_jU1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
