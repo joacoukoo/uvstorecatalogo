@@ -43293,6 +43293,36 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "gandora-yu-gi-oh-dm-studio-my92688t",
+        "n": "Gandora — Yu-Gi-Oh! · DM Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/o3zhf5yalWutnURVttnqt1770111803662.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "DM Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "7800",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/o3zhf5yalWutnURVttnqt1770111803662.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VXx6KbiZNQmEqJue2jqQH1770111803662.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/pI08-W18A470zcgXD2Mkg1770111809304.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Gandora de Yu-Gi-Oh!, fabricada por DM Studio. Medidas (según fabricante): (H) 45 cm x (D) 42 cm x (W) 65 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1560",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "dark-yugi-1-6-yu-gi-oh-game-over-studio-my925r8d",
         "n": "Dark Yugi 1:6 — Yu-Gi-Oh! · Game Over Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kwHIkeTiHO4jIiDO4G95c1770204045325.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
