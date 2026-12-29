@@ -43293,6 +43293,42 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "ultimate-god-of-gods-yu-gi-oh-four-horsemen-studio-my91vtd2",
+        "n": "Ultimate God of Gods — Yu-Gi-Oh! · Four Horsemen Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5r6t4aggv-VYaquXflh2t1792138681941.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Four Horsemen Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "13900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5r6t4aggv-VYaquXflh2t1792138681941.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/L_E1sUkBaHW45xvFuAHk21792138693039.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PVbmqcPjC2ZHiRzLrKJo51792138693039.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iWKPKZiaU9_mM5qjwNtTl1792138693039.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VUldwbJKr6zg_AeKEzf7C1792138696642.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JBRUdSMtp_b5XIUk6azDz1792138696642.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/o4v4ywPJ9RMQ3Vs30BFoq1792138696642.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8syDmlrA2XJ2-1hRW7bWq1792138696642.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_fpuh4JmX2eTVsen9cSWz1792138678282.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Ultimate God of Gods de Yu-Gi-Oh!, fabricada por Four Horsemen Studio. Medidas (según fabricante): (H) 70 cm x (W) 68 cm x (D) 44 cm. Materiales indicados por fabricante: Transparent resina, transparent PU, PU, ABS, polystone, LED light strips. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "2780",
+        "entrega": "2027 Q1 (estimado)"
+      },
+      {
         "id": "rocket-warrior-yu-gi-oh-divine-officer-studio-my91vdec",
         "n": "Rocket Warrior — Yu-Gi-Oh! · Divine Officer Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e3Os8jqoW5XR1_B65NXPH1792332761841.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
