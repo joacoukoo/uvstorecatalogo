@@ -43293,6 +43293,39 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "yugi-mutou-yu-gi-oh-krc-studio-my91nrhu",
+        "n": "Yugi Mutou — Yu-Gi-Oh! · KRC Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7F0caDaqDuHUI76jzdIUU1789095804906.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "KRC Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3600",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7F0caDaqDuHUI76jzdIUU1789095804906.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/n_DpQVJwt9UXXCEAdejti1789095804907.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/oSUtkHmDQgviVrPiZtMqr1789095807720.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/fzYUjtNcKbXJxKrOHCa4n1789095811326.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3Tn9Uc92nLFF_Wpfil3mG1789095811327.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Bn1-oV22kDF1XEDP_vTMa1789095816562.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Yugi Mutou de Yu-Gi-Oh!, fabricada en resina y PU; medidas 34 × 35 × 35 cm. Bajo pedido y sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "720",
+        "entrega": "Bajo pedido; confirmar plazo"
+      },
+      {
         "id": "duke-devlin-yu-gi-oh-statue-divine-officer-studio-my919jvv",
         "n": "Duke Devlin – Yu-Gi-Oh! Statue (Divine Officer Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NYtnsLEkx_J0MHXVQafJH1795090738188.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
