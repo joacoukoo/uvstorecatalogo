@@ -43293,6 +43293,56 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "red-eyes-black-dragon-yu-gi-oh-dreammaker-studio-s-my928m9e",
+        "n": "Red-Eyes Black Dragon — Yu-Gi-Oh! · Dreammaker Studio (Standard / Funny Accessory Pack)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/l2fjhEwXWnup8LE3n5_jU1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Dreammaker Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "13500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/l2fjhEwXWnup8LE3n5_jU1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V5ZPldzHP24tUpRw65_mX1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e9T3DpLX_ePH7LzGVPISY1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CCWwG8J-xzy8P4DcsoFny1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tBC3BIgzQBCdKKP9iAuPH1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/W61lv_8hraDO8fs2KSUcf1796385285941.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Red-Eyes Black Dragon y Joey Wheeler de Dreammaker Studio, Yu-Gi-Oh!. Incluye figura principal, mascota y base, iluminación LED de dos modos. Medidas: 60 cm alto × 43 cm profundidad × 62 cm ancho. Resina importada y PU. Versión regular: Standard (sin pack de accesorios). Versión variante: Standard + Funny Accessory Pack. Bajo pedido, sujeto a disponibilidad; confirmar plazo antes del pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Standard + Funny Accessory Pack: misma estatua, base e iluminación de la edición Standard, con el pack de accesorios adicional. Bajo pedido, sujeto a disponibilidad."
+          }
+        ],
+        "precio_d": "14100",
+        "reserva": "2700",
+        "reserva_d": "2820",
+        "entrega": "Q2 2027 (estimado)",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Eo0-4u3FtFEUWBBLggEpx1796385291383.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/l2fjhEwXWnup8LE3n5_jU1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V5ZPldzHP24tUpRw65_mX1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e9T3DpLX_ePH7LzGVPISY1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CCWwG8J-xzy8P4DcsoFny1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tBC3BIgzQBCdKKP9iAuPH1796385279910.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/W61lv_8hraDO8fs2KSUcf1796385285941.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "magician-girl-1-6-yu-gi-oh-pps-studio-my927pv1",
         "n": "Magician Girl 1:6 — Yu-Gi-Oh! · PPS Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1CWDD0Oufpkote18S4snp1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
