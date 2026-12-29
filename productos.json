@@ -43293,6 +43293,43 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-magician-girl-1-4-yu-gi-oh-mountain-rain-clou-my91ovu0",
+        "n": "Dark Magician Girl 1:4 — Yu-Gi-Oh! · Mountain Rain Cloud Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6Nxh3NBakybElYTfB2OhI1795775719513.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Mountain Rain Cloud Studio",
+        "escala": "1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "8000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6Nxh3NBakybElYTfB2OhI1795775719513.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/hrxOprR6NpaxrNIBR8ve41795775719514.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/y43skB1QSu0gGxbQrB39N1795775719514.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4Ip0HTnzc3POFr33Xjh-71795775719514.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/orij9IW52T8DNqW3_oqdT1795775719515.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LVtNf2mz2J24vGGzMws201795775719515.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZONzsgR7p6zBEfNIeyNaK1795775719515.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/2ib8zXvgvuPINkczUvBxS1795775719515.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QWJmKqQRGE0XorHtPLioc1795775719515.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iPCiBVO2EG15YskEv-yTE1795775719517.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Dark Magician Girl 1:4 de Yu-Gi-Oh!, fabricada por Mountain Rain Cloud Studio. Escala 1:4. Medidas (según fabricante): (H) 53 cm x (D) 28 cm x (W) 27 cm. Materiales indicados por fabricante: Resin, PU, ABS. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1600",
+        "entrega": "Q2 2027 (estimado)"
+      },
+      {
         "id": "yugi-mutou-yu-gi-oh-krc-studio-my91nrhu",
         "n": "Yugi Mutou — Yu-Gi-Oh! · KRC Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7F0caDaqDuHUI76jzdIUU1789095804906.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
