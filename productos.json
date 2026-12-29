@@ -43293,6 +43293,37 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "red-eyes-black-flare-dragon-yu-gi-oh-sakura-studio-my923hgi",
+        "n": "Red-Eyes Black Flare Dragon — Yu-Gi-Oh! · Sakura Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iqJ9EayXkzY8tGGsbSdGC1777462262659.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Sakura Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iqJ9EayXkzY8tGGsbSdGC1777462262659.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Dx4e4PNjcTcMkzhrmo81J1777462262659.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1jIapRx714LzMxYpleBGZ1777462262659.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7XjQ4h3uC4JOF7yA41T4E1777462270729.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Red-Eyes Black Flare Dragon de Yu-Gi-Oh!, fabricada por Sakura Studio. Medidas (según fabricante): 28 cm de alto × 38 cm de ancho. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "680",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "black-magician-1-5-yu-gi-oh-yu-studio-my9231wh",
         "n": "Black Magician 1:5 — Yu-Gi-Oh! · YU Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KqCnorZTSJMcmTF6An8RY1782184868260.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
