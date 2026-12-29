@@ -43293,6 +43293,41 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "seto-kaiba-yu-gi-oh-divine-officer-studio-my91z1nv",
+        "n": "Seto Kaiba — Yu-Gi-Oh! · Divine Officer Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TwleFIEUZRIqaU_kQAU0O1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Divine Officer Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TwleFIEUZRIqaU_kQAU0O1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/O2PpjI4-u92QqLvIt2xEF1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/0E3cHSdErY_LaSV23hQ_F1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/IwrasuUWMPBISnfBV_JGI1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/cn2R2MFnpFe7w06tNufao1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/yGBCMJn-2exW8xPKs_7Ws1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/J0BVTUUCTrCogeCeI9aYm1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Fzu3iG2ViBfBRPLU4sjlO1787555262801.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Seto Kaiba de Yu-Gi-Oh!, fabricada por Divine Officer Studio. Medidas (según fabricante): (H) 27 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "600",
+        "entrega": "2027 Q2 (estimado)"
+      },
+      {
         "id": "gaia-the-fierce-knight-yu-gi-oh-sun-toys-studio-my91ypxl",
         "n": "Gaia the Fierce Knight — Yu-Gi-Oh! · Sun Toys Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4mSXaJsLlwafFzyPEShC-1787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
