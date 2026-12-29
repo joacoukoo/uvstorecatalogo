@@ -43293,6 +43293,35 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "aknadin-yu-gi-oh-divine-officer-studio-my922la3",
+        "n": "Aknadin — Yu-Gi-Oh! · Divine Officer Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KzHJeNrU9os_43EQE6O8B1783329645898.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Divine Officer Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KzHJeNrU9os_43EQE6O8B1783329645898.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/eHXqsrgvF3xq7W_piH9k31783329650947.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Aknadin de Yu-Gi-Oh!, fabricada por Divine Officer Studio. Medidas (según fabricante): (H) 32 cm x (D) 27 cm x (W) 36 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "860",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "blue-eyes-ultimate-dragon-seto-kaiba-yu-gi-oh-drea-my9222nf",
         "n": "Blue-Eyes Ultimate Dragon & Seto Kaiba — Yu-Gi-Oh! · Dreammaker Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/xXgCXFp6DzZEZx2C1MX1f1783421714128.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
