@@ -43135,6 +43135,59 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "usopp-grass-wolf-accessories-base-statue-jacksdo-s-my8uui3u",
+        "n": "Usopp Grass Wolf Accessories Base Statue – JacksDo Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8mwjNwBsiGEWdCyLk0PTB1798534124755.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "JacksDo Studio",
+        "escala": "19 cm",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1700",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8mwjNwBsiGEWdCyLk0PTB1798534124755.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/0zBrG3wWxuedM_eR65V8b1798534124755.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e7lrucVqXvHFIDeswlSa_1798534124756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/xgjfwVgJNwIYbt4wvBeoX1798534124756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/hmjEa8v4GVybcMERjQhR81798534124756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/w4DDe4asww4mzjdYs9nVt1798534124756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Gj-YjPqgeQKqw-t5NvBxr1798534124756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PE3vbIFMfAJGkCTTKVPAk1798534124756.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CLF7uMlEvNto7JdX5mQpH1798534124757.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/pVwNltblpDKi5t2vfr0wi1798534124757.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Base y accesorios Grass Wolf para figuras de Usopp, de One Piece. Serie JK.Scene-70 Vol.36. NO incluye la figura de Usopp."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Fabricante: JacksDo Studio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina GK"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 19 × 16 × 29 cm (alto × ancho × profundidad)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q1 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "340",
+        "entrega": "Q1 2027"
+      },
+      {
         "id": "skyward-sword-fi-1-6-1-4-statue-wake-studio-my7g9ed5",
         "n": "Skyward Sword Fi 1:6 / 1:4 Statue – Wake Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PvziY0fGwnBbjzLf3o96G1798471458899.webp",
