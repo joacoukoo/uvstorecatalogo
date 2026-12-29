@@ -43293,6 +43293,39 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "gaia-the-fierce-knight-yu-gi-oh-sun-toys-studio-my91ypxl",
+        "n": "Gaia the Fierce Knight — Yu-Gi-Oh! · Sun Toys Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4mSXaJsLlwafFzyPEShC-1787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Sun Toys Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4mSXaJsLlwafFzyPEShC-1787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/buPM2FMSo6KrCKpwCAsHd1787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EmBbD43_otU3n-Uhq3Ku41787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V6QdncwBIR49DCiXvZUQE1787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/R-eVSquz5g-N78ikjhQRO1787898133007.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/IUytNpPGzAP0w00iOu0Km1787898137036.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Gaia the Fierce Knight de Yu-Gi-Oh!, fabricada por Sun Toys Studio. Medidas (según fabricante): (H) 42 cm x (D) 25 cm x (W) 43 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1080",
+        "entrega": "2027 Q1 (estimado)"
+      },
+      {
         "id": "pharaoh-atem-throne-1-6-yu-gi-oh-kc-studio-my91yems",
         "n": "Pharaoh Atem Throne 1:6 — Yu-Gi-Oh! · KC Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3j3gy4AX_Xo-KwhZsyeuc1788157533500.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
