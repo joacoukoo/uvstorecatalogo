@@ -43293,6 +43293,39 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-magic-girl-1-6-yu-gi-oh-duelsoul-studio-my925cgf",
+        "n": "Dark Magic Girl 1:6 — Yu-Gi-Oh! · DuelSoul Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VNtkMWb7OiA5aShYcbPBB1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Duel Soul Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4200",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VNtkMWb7OiA5aShYcbPBB1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9oE3G-XXX9jUWAGWCHVSt1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/E-qwq5qYHfmtaA7j9gNmm1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mu026Lmrx08peZTODhVjt1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/2N0-B499JAVktJKhKqvfe1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VJj6hhgLYo03hCluRvMdl1770632275388.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Dark Magic Girl 1:6 de Yu-Gi-Oh!, fabricada por DuelSoul Studio. Escala 1:6. Medidas (según fabricante): (H) 33 cm x (D) 15 cm x (W) 15 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "840",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "winged-dragon-of-ra-yu-gi-oh-wasp-studio-my924zs2",
         "n": "Winged Dragon of Ra — Yu-Gi-Oh! · Wasp Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LttvyJon2fOs6QYik5c-g1772182993105.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
