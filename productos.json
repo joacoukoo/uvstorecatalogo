@@ -43293,6 +43293,37 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "rocket-warrior-yu-gi-oh-divine-officer-studio-my91vdec",
+        "n": "Rocket Warrior — Yu-Gi-Oh! · Divine Officer Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e3Os8jqoW5XR1_B65NXPH1792332761841.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Divine Officer Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/e3Os8jqoW5XR1_B65NXPH1792332761841.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/0R832aueIwpEQzi9RkDdx1792332761841.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/L1QvY9t6hQHHcRmQMy6Cg1792332761841.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mrYRT0yF5RjaTMiEq4Okj1792332758150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Rocket Warrior de Yu-Gi-Oh!, fabricada por Divine Officer Studio. Altura: 15 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "400",
+        "entrega": "2027 Q1 (estimado)"
+      },
+      {
         "id": "exodia-yu-gi-oh-skyrealm-studio-my91uohi",
         "n": "Exodia — Yu-Gi-Oh! · SkyRealm Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/F47EMlTzUxjipGY757NmM1793928202867.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
