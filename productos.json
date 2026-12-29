@@ -43135,6 +43135,61 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "nezuko-kamado-demon-slayer-1-4-1-1-statue-magic-ra-my8v1b94",
+        "n": "Nezuko Kamado – Demon Slayer 1:4 / 1:1 Statue (Magic Rabbit Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3OdXkKmO5RjSCdBbawU7p1798525529295.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Magic Rabbit Studio",
+        "escala": "1:4 / 1:1",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2800",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3OdXkKmO5RjSCdBbawU7p1798525529295.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Nezuko Kamado sentada, de Demon Slayer."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Fabricante: Magic Rabbit Studio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición regular escala 1:4: 12 × 15 × 8 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q1 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Edición escala 1:1: 42 × 48 × 30 cm. Material: PU y resina. Lanzamiento estimado Q1 2027."
+          }
+        ],
+        "precio_d": "9500",
+        "reserva": "560",
+        "reserva_d": "1900",
+        "entrega": "Q1 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JODkBVJSCkaNFVbyH6uU91798525536078.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "kaoru-hanayama-baki-the-grappler-1-4-statue-jamma--my8uxv88",
         "n": "Kaoru Hanayama – Baki the Grappler 1:4 Statue (JAMMA Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Kjt4Gdbaro7PVc8uYFeyZ1798526598723.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
