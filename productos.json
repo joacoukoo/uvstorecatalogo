@@ -43293,6 +43293,41 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "yami-yugi-yu-gi-oh-ane-studio-my924b04",
+        "n": "Yami Yugi — Yu-Gi-Oh! · ANE Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RHCPC5Mw5_WBXagC_an5V1773138026784.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "ANE Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RHCPC5Mw5_WBXagC_an5V1773138026784.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qvHWqr9spQIysBn2TtVlv1773138026784.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/h8u4F0qwNoi3ngiNmv7uY1773138026784.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vHHMf274Io2iNOpl_0AwZ1773138026784.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RCe93_QFBabsDQM8KNAlC1773138026784.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/DIP0plGrv0mcBFnT1jP-X1773138026784.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4oUg6X3dXI_s_LW0bT2sm1773138026785.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/J0KLdIV8S2giNKzvJiL7-1773138064008.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Yami Yugi de Yu-Gi-Oh!, fabricada por ANE Studio. Medidas (según fabricante): (H) 25.6 cm x (W) 14.3 cm x (D) 15.1 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "780",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "swift-gaia-the-fierce-knight-yu-gi-oh-wasp-studio-my923wxi",
         "n": "Swift Gaia the Fierce Knight — Yu-Gi-Oh! · WASP Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/WH7BgekbcyI9gPKULX_km1776761862449.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
