@@ -43293,6 +43293,35 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "obelisk-yu-gi-oh-deadman-studio-my91xrki",
+        "n": "Obelisk — Yu-Gi-Oh! · Deadman Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Te1Rz72Rafpbap24QY5oq1788254485304.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Deadman Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "15300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Te1Rz72Rafpbap24QY5oq1788254485304.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RUkhAQj0qdNnY5lvvXkSw1788254491085.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Obelisk de Yu-Gi-Oh!, fabricada por Deadman Studio. Medidas (según fabricante): (H) 70 cm x (W) 62 cm x (D) 50 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "3060",
+        "entrega": "2027 Q1 (estimado)"
+      },
+      {
         "id": "slifer-sky-dragon-yu-gi-oh-deadman-studio-my91xev1",
         "n": "Slifer Sky Dragon — Yu-Gi-Oh! · Deadman Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/-_1FFt4HcIuM4mNFRVcDU1773397003042.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
