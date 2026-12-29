@@ -43293,6 +43293,53 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "duke-devlin-yu-gi-oh-statue-divine-officer-studio-my919jvv",
+        "n": "Duke Devlin – Yu-Gi-Oh! Statue (Divine Officer Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NYtnsLEkx_J0MHXVQafJH1795090738188.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Divine Officer Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/NYtnsLEkx_J0MHXVQafJH1795090738188.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/DLwiMViN5b0GsxxAJQXp01795090741913.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/-MKUVWe4xrwjliTlQMVCM1795090745503.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6nInHHsOz3jSOeSHXaCZG1795090778168.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua coleccionable de Duke Devlin, personaje de Yu-Gi-Oh!, fabricada por Divine Officer Studio."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 25 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "La versión de producción incluirá aretes y un dado en la mano."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Preventa, lanzamiento estimado Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "500",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "nezuko-kamado-demon-slayer-1-4-1-1-statue-magic-ra-my8v1b94",
         "n": "Nezuko Kamado – Demon Slayer 1:4 / 1:1 Statue (Magic Rabbit Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3OdXkKmO5RjSCdBbawU7p1798525529295.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
