@@ -43323,10 +43323,20 @@
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2026-12-29",
         "reserva": "800",
-        "entrega": "Por confirmar"
+        "entrega": "Por confirmar",
+        "variantes": [
+          {
+            "label": "Red (rojo)",
+            "precio": "4000",
+            "reserva": "800",
+            "detalle": "Versión de color rojo (Red)"
+          }
+        ],
+        "label_base": "Purple (morado)",
+        "detalle_base": "Versión de color morado (Purple)",
+        "agotado_d": false
       },
       {
         "id": "seto-kaiba-obelisk-the-tormentor-1-6-yu-gi-oh-cx-s-my92a7t6",
