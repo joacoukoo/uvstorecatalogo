@@ -56025,7 +56025,7 @@
       },
       {
         "id": "kiwi-magician-girl-statue-mvv79wka",
-        "n": "Kiwi Magician Girl Statue",
+        "n": "Kiwi Magician Girl Statue — Yu-Gi-Oh! · Divine Officer Studio",
         "i": "https://cdn11.bigcommerce.com/s-5s1ah0hhi7/images/stencil/1280x1280/products/20883/440156/_2026-10-30_164027_103__82223.1793350350.jpg",
         "fotos": [
           "https://cdn11.bigcommerce.com/s-5s1ah0hhi7/images/stencil/1280x1280/products/20883/440156/_2026-10-30_164027_103__82223.1793350350.jpg",
@@ -56033,7 +56033,7 @@
           "https://cdn11.bigcommerce.com/s-5s1ah0hhi7/images/stencil/1280x1280/products/20883/440158/_2026-10-30_164024_327__48941.1793350350.jpg",
           "https://cdn11.bigcommerce.com/s-5s1ah0hhi7/images/stencil/1280x1280/products/20883/440159/_20261030163827_2082_11__08341.1793350362.jpg"
         ],
-        "franquicia": "Otros",
+        "franquicia": "Anime",
         "marca": "Divine Officer Studio",
         "escala": "",
         "disp": "Pre-Orden",
@@ -56070,7 +56070,6 @@
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2026-10-30",
         "origen": "https://www.fanaticanimestore.com/pre-order-divine-officer-studio-kiwi-magician-girl/",
         "entrega": "Q2 2027",
@@ -56083,7 +56082,8 @@
             "detalle": "Versión exclusiva con detalles mejorados"
           }
         ],
-        "detalle_base": "Versión estándar"
+        "detalle_base": "Versión estándar",
+        "agotado_d": false
       },
       {
         "id": "reze-statue-mvv79wkb",
