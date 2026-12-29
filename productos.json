@@ -43293,6 +43293,35 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "black-magician-1-5-yu-gi-oh-yu-studio-my9231wh",
+        "n": "Black Magician 1:5 — Yu-Gi-Oh! · YU Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KqCnorZTSJMcmTF6An8RY1782184868260.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "YU Studio",
+        "escala": "1:5",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "9100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KqCnorZTSJMcmTF6An8RY1782184868260.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TeIo3Ci1jRZYpB02037T11782184862380.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Black Magician 1:5 de Yu-Gi-Oh!, fabricada por YU Studio. Escala 1:5. Medidas (según fabricante): (H) 47 cm x (D) 39 cm x (W) 43 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1820",
+        "entrega": "Bajo pedido; confirmar plazo"
+      },
+      {
         "id": "aknadin-yu-gi-oh-divine-officer-studio-my922la3",
         "n": "Aknadin — Yu-Gi-Oh! · Divine Officer Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KzHJeNrU9os_43EQE6O8B1783329645898.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
