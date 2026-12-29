@@ -43135,6 +43135,60 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "kaoru-hanayama-baki-the-grappler-1-4-statue-jamma--my8uxv88",
+        "n": "Kaoru Hanayama – Baki the Grappler 1:4 Statue (JAMMA Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Kjt4Gdbaro7PVc8uYFeyZ1798526598723.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "JAMMA Studio",
+        "escala": "1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "8500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Kjt4Gdbaro7PVc8uYFeyZ1798526598723.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mOKGmddBBfQlZUtHrRezS1798526598723.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/p5Jz1XFqDgQq1PcDVZ2aZ1798526598724.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tezpdYPCNX6FuZXsYVX2v1798526598724.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JODyxqvXjaQZxerd9yLwp1798526598724.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ljSK8na2tcXTprqbXBTyJ1798526598724.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Oz-OVIpN8D274MoLgyqmy1798526606405.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Kaoru Hanayama, de Baki the Grappler, realizada en silicona."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Fabricante: JAMMA Studio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:4"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 54 × 35 × 25 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Tiraje anunciado: 100 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1700",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "walter-white-breaking-bad-statue-spk-studio-large--my8ux9au",
         "n": "Walter White – Breaking Bad Statue (SPK Studio) Large / Small",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uR1W6pyO7F8-MLHsLdQb_1798508241401.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
