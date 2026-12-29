@@ -43293,6 +43293,39 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "winged-dragon-of-ra-yu-gi-oh-wasp-studio-my924zs2",
+        "n": "Winged Dragon of Ra — Yu-Gi-Oh! · Wasp Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LttvyJon2fOs6QYik5c-g1772182993105.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "WASP studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "6500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LttvyJon2fOs6QYik5c-g1772182993105.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uceR3uQTev7QozqlgUq-u1772182997150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tgt1fsYWl8mBbMcFjZs7H1772182997150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/cc5JfBvicDhqBd6BcKdS11772182997150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/p69fYfIuYfNphCG-pQaOQ1772182997150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/n_j1zN9IuUw7S1YjKliv11772183080059.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Winged Dragon of Ra de Yu-Gi-Oh!, fabricada por Wasp Studio. Medidas (según fabricante): (H) 34cm x (D) 30cm x (W) 49cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1300",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "yami-yugi-yu-gi-oh-ane-studio-my924b04",
         "n": "Yami Yugi — Yu-Gi-Oh! · ANE Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RHCPC5Mw5_WBXagC_an5V1773138026784.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
