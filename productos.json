@@ -77081,6 +77081,37 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "pot-of-greed-cup-yu-gi-oh-psd-studio-my91sb28",
+        "n": "Pot of Greed Cup — Yu-Gi-Oh! · PSD Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PiVh2ja-5PmM3GbbRa5gf1796285864908.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "PSD Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PiVh2ja-5PmM3GbbRa5gf1796285864908.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V0Gv3q1BXy16XBX-3qiO31796285864908.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/gJh7Dd17AG_Lt2RyzIdX41796285864908.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZndlB6R5P4DqS0YqXuKDw1796285926718.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Taza coleccionable de Pot of Greed Cup de Yu-Gi-Oh!, fabricada por PSD Studio. Medidas (según fabricante): (H) 19 cm x (L) 15 cm x (W) 22 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "380",
+        "entrega": "Bajo pedido; confirmar plazo"
+      },
+      {
         "id": "diego-maradona-mundial-mexico-1986-1-6-action-figu-my6qm14u",
         "n": "Diego Maradona – Mundial México 1986 1:6 Action Figure – Memo Studio",
         "i": "https://cdn.shopify.com/s/files/1/0876/6554/1421/files/05_57b758e3-9745-4104-b037-17976e4d3f71.jpg?v=1798036871",
