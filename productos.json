@@ -43293,6 +43293,42 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "seto-kaiba-yu-gi-oh-time-studio-my91rb12",
+        "n": "Seto Kaiba — Yu-Gi-Oh! · Time Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Y9acf3c59U2_NEh8Vwl4N1782097146450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Time Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "15700",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Y9acf3c59U2_NEh8Vwl4N1782097146450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/WjgDW35RZ1Ys8aLts3vYs1782097146450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ribdPw1i62xKBeQvulJNp1782097146451.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/r51nQ3rsHjPyrvCtZWcnp1782097146451.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uu35-9MR7wYgDZTtHChsP1782097146452.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PpaV5BO91Yy_HKeJAPXPp1782097146452.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/X1IeUbfCv1DwyCEowsm1I1782097146453.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/S0EeOftE58mOcT1uZfSHc1782097146453.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/yx3YBLGRonm2pTp1yl3g01767855342990.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Seto Kaiba de Yu-Gi-Oh!, fabricada por Time Studio. Medidas (según fabricante): (H) 63 cm x (D) 47 cm x (W) 56 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "3140",
+        "entrega": "Bajo pedido; confirmar plazo"
+      },
+      {
         "id": "yugi-muto-1-6-yu-gi-oh-dreammaker-studio-my91pd6u",
         "n": "Yugi Muto 1:6 — Yu-Gi-Oh! · Dreammaker Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1wrkhXlYTRwY9XUoT-tLq1782724165669.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
