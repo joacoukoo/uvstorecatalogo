@@ -43293,6 +43293,40 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "slifer-silent-doll-yu-gi-oh-divine-officer-studio-my926jr4",
+        "n": "Slifer & Silent Doll — Yu-Gi-Oh! · Divine Officer Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/zVaGyJLydZaaaQBtYsdrw1764312760433.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Divine Officer Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "10400",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/zVaGyJLydZaaaQBtYsdrw1764312760433.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/C-NHJtOn8mjq8JIXoMHpd1764312763604.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/S0HBlnLy6ybRQVPEtikRP1764312763604.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/DTFRdJhVnjGaDcLYmi9aK1764312766580.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/2IDe83BR-X8HG9xdmhdhN1764312766580.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/DgBstWU1Z9XGKdkgvSBFu1764312766580.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/dxkQmfec8MwKl90OiAmGx1764312786288.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Slifer & Silent Doll de Yu-Gi-Oh!, fabricada por Divine Officer Studio. Medidas (según fabricante): (H) 35 cm x (D) 36 cm x (W) 36 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "2080",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "gandora-yu-gi-oh-dm-studio-my92688t",
         "n": "Gandora — Yu-Gi-Oh! · DM Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/o3zhf5yalWutnURVttnqt1770111803662.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
