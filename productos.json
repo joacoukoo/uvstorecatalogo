@@ -43330,12 +43330,10 @@
           {
             "label": "Red (rojo)",
             "precio": "4000",
-            "reserva": "800",
-            "detalle": "Versión de color rojo (Red)"
+            "reserva": "800"
           }
         ],
         "label_base": "Purple (morado)",
-        "detalle_base": "Versión de color morado (Purple)",
         "agotado_d": false
       },
       {
