@@ -43293,6 +43293,41 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "atem-b-1-6-yu-gi-oh-mestery-studio-my91thzs",
+        "n": "Atem B 1:6 — Yu-Gi-Oh! · Mestery Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8PcRAD2Wd4UqanVwuWTK01796051754895.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Mestery Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5200",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8PcRAD2Wd4UqanVwuWTK01796051754895.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/GsVgrv49uOYoFl2LtB1011796051754895.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EEufoJLmRxVO9-Acn3FYX1796051754895.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/duOkxXu8cJDz3NiIcWLge1796051754895.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/P7x--eaATbGGX7vZinmzT1796051754896.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/hhJMVIIpbxbD7sqETQSLl1796051754896.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wDG1BNfsR-yYnm5_rvfaW1796051754896.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qO6vMN0Wsg9TxWJ5jDOmC1796051779996.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Atem B 1:6 de Yu-Gi-Oh!, fabricada por Mestery Studio. Escala 1:6. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1040",
+        "entrega": "2027 Q3 (estimado)"
+      },
+      {
         "id": "isis-1-6-yu-gi-oh-qbygz-studio-my91swmy",
         "n": "Isis 1:6 — Yu-Gi-Oh! · QBYGZ Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/jDD7rr0Q04p-aySDoRbMd1796178860871.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
