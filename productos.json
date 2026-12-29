@@ -43293,6 +43293,41 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "pharaoh-atem-throne-1-6-yu-gi-oh-kc-studio-my91yems",
+        "n": "Pharaoh Atem Throne 1:6 — Yu-Gi-Oh! · KC Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3j3gy4AX_Xo-KwhZsyeuc1788157533500.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "KC Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3j3gy4AX_Xo-KwhZsyeuc1788157533500.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Gr17FgDZDMjvOXhadhUfK1788157545608.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/2sEhmtqBfYsjAN8tvlzVr1788157545608.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CLGp_7m8XU3H_ifhdkdUo1788157545609.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/BjjPKBr7lLfHYATuPj1RW1788157550117.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/90ll9yXS1DjRo7PSbJfyz1788157550117.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/GbdtHwFZId2ogiA2_vrW71788157550117.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/aVO8tk5MnN2W_MZxeVeEy1788157558691.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Pharaoh Atem Throne 1:6 de Yu-Gi-Oh!, fabricada por KC Studio. Escala 1:6. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "780",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "blue-eyes-white-dragon-yu-gi-oh-iron-curtain-studi-my91y394",
         "n": "Blue-Eyes White Dragon — Yu-Gi-Oh! · Iron Curtain Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/rje4DRzO3tL4KdWPyUzE51788254134078.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
