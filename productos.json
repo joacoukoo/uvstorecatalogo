@@ -43135,6 +43135,65 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "adult-princess-zelda-the-legend-of-zelda-1-6-1-4-s-my8uwoe5",
+        "n": "Adult Princess Zelda – The Legend of Zelda 1:6 / 1:4 Statue (LN Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Pq-mq4vL35WRIV_DB9Fnw1798534537114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Gaming",
+        "marca": "LN Studio",
+        "escala": "1:6 / 1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Pq-mq4vL35WRIV_DB9Fnw1798534537114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Princesa Zelda adulta, inspirada en The Legend of Zelda: Ocarina of Time Remake."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Fabricante: LN Studio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición regular: escala 1:6, 27 × 16 × 13 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Limitado a 99 unidades por escala"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Edición escala 1:4: 40 × 30 × 28 cm. Resina importada y PU; tiraje de 99 unidades por escala. Lanzamiento estimado Q2 2027."
+          }
+        ],
+        "precio_d": "7600",
+        "reserva": "1100",
+        "reserva_d": "1520",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1tkNOPbWNSAZ5BFJhV-Ni1798534586077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "goku-chi-chi-motorcycle-statue-so-studio-standard--my8uw5yr",
         "n": "Goku & Chi-Chi Motorcycle Statue – SO Studio (Standard / Deluxe)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/m1dd2OAz029tD8yy-SphY1798534424573.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
