@@ -43293,6 +43293,43 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-yugi-1-6-yu-gi-oh-game-over-studio-my925r8d",
+        "n": "Dark Yugi 1:6 — Yu-Gi-Oh! · Game Over Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kwHIkeTiHO4jIiDO4G95c1770204045325.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Game Over Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/kwHIkeTiHO4jIiDO4G95c1770204045325.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RzhxR9mg_gsOcutQs_93E1770204047862.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3c73_ArzPWl_0gRaOrqqQ1770204052228.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7gjMVmdztsfUZu3s6IeIf1770204052228.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Uatq6_vR1rxFrwFZbCbz51770204055946.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/82zFtdaRfGe-I-Gnr62Rt1770204052228.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/UD_GfE1yQBceZbEoS6j511770204055946.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iXPhZr43rRLpgbSVJhJPA1770204055947.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/wk87xSaSJ-7Btu5Som3JD1770204055947.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qBuEgJhq07ZnoA2_WDUBe1770204061857.png?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Dark Yugi 1:6 de Yu-Gi-Oh!, fabricada por Game Over Studio. Escala 1:6. Medidas (según fabricante): (H) 31 cm x (D) 16 cm x (W) 20 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "980",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "dark-magic-girl-1-6-yu-gi-oh-duelsoul-studio-my925cgf",
         "n": "Dark Magic Girl 1:6 — Yu-Gi-Oh! · DuelSoul Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VNtkMWb7OiA5aShYcbPBB1770632271077.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
