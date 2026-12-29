@@ -43293,6 +43293,36 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-magician-girl-yu-gi-oh-bbsd-studio-my91rt5y",
+        "n": "Dark Magician Girl — Yu-Gi-Oh! · BBSD Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XIpAf9Ejmh4lsojg-5B0o1764757958527.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "BBSD Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XIpAf9Ejmh4lsojg-5B0o1764757958527.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ODQTuOyb3BPKZWn9YrcO11764757958527.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/hWnMsVqnfiTG3ea-oNjf-1796869905681.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Dark Magician Girl de Yu-Gi-Oh!, fabricada por BBSD Studio. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "860",
+        "entrega": "Bajo pedido; confirmar plazo"
+      },
+      {
         "id": "seto-kaiba-yu-gi-oh-time-studio-my91rb12",
         "n": "Seto Kaiba — Yu-Gi-Oh! · Time Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Y9acf3c59U2_NEh8Vwl4N1782097146450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
