@@ -43293,6 +43293,42 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "magician-girl-1-6-yu-gi-oh-pps-studio-my927pv1",
+        "n": "Magician Girl 1:6 — Yu-Gi-Oh! · PPS Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1CWDD0Oufpkote18S4snp1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "PCS",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4100",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1CWDD0Oufpkote18S4snp1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1XtJogxJMBklAR53G6TD_1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/BuwIOQBJcfEMtX3gF9OoE1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/BkcyjCiAOChC3BqI-_BqT1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/nmj29csdw9yqS6GPnG2-U1787070683012.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PFmKrPx-ogCRia-w6D1dn1787070683013.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qMcI9O671TGWFANJZdI541787070683013.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KNX7-6ZGjzKMUJTB7--R91787070683013.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6GHtKKfpQ82tE4G0sTAxo1787070699604.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Magician Girl 1:6 de Yu-Gi-Oh!, fabricada por PPS Studio. Escala 1:6. Medidas (según fabricante): (H) 30 cm x (D) 22 cm x (W) 19 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "820",
+        "entrega": "2027 Q1 (estimado)"
+      },
+      {
         "id": "slifer-sky-dragon-yu-gi-oh-wasp-studio-my927bgh",
         "n": "Slifer Sky Dragon — Yu-Gi-Oh! · WASP Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/40yQkZAVxkGz3S4lgXDdU1758875520297.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
