@@ -43293,6 +43293,41 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-magician-girl-yu-gi-oh-aftershock-studio-my921dhn",
+        "n": "Dark Magician Girl — Yu-Gi-Oh! · Aftershock Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Rr7DgpJ6OLCscOdUxN4DT1783843028113.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Aftershock Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3900",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Rr7DgpJ6OLCscOdUxN4DT1783843028113.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/7JVOn3gSdZece_0e05fwV1783843028114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XZDRaDl5E8XBb8eXloRkt1783843028114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/FnOyhADiE7r8NwKMzGyJ51783843028114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/l3LfHnX_NNUby1pE9Wq811783843028114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/aHtJnvnLA9xG9dh7_EM6m1783843028114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YF5vV8RMzgNHdxUf0Vcap1783843028114.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1HaJ0MTDYm1HMR0FeGkkB1783843031933.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Dark Magician Girl de Yu-Gi-Oh!, fabricada por Aftershock Studio. Medidas (según fabricante): (H) 28 cm x (D) 12 cm x (W) 16 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "780",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "zorc-necrophades-yu-gi-oh-wasp-studio-my920v9b",
         "n": "Zorc Necrophades — Yu-Gi-Oh! · Wasp Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tQQAOD1vtkqvhZ6QIatlR1786330193197.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
