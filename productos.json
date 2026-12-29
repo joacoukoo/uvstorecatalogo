@@ -43293,6 +43293,37 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "yubel-yu-gi-oh-divine-studio-my91wkao",
+        "n": "Yubel — Yu-Gi-Oh! · Divine Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3SjJCKk_bvFoPfsNpSkBA1790145878752.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Divine Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3SjJCKk_bvFoPfsNpSkBA1790145878752.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CIOEepRjIQGDXfv6mdBuV1790145883637.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Cpu95mCOj7N5ARDDp186m1790145883638.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/FG1DY0gWat8w1pgzDaNUd1790145887743.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Yubel de Yu-Gi-Oh!, fabricada por Divine Studio. Medidas (según fabricante): (H) 25 cm. Materiales indicados por fabricante: PU y resina. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "600",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "blue-eyes-ultimate-dragon-yu-gi-oh-passion-studio-my91w8om",
         "n": "Blue-Eyes Ultimate Dragon — Yu-Gi-Oh! · Passion Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QzbVXXf87qxp4sXrgDuVq1791600609209.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
