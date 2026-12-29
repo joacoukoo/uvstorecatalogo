@@ -43293,6 +43293,42 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-magician-yu-gi-oh-ws-studio-purple-red-my92bnz9",
+        "n": "Dark Magician — Yu-Gi-Oh! · WS Studio (Purple / Red)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/61YpQBVdb_iZUSxoGLx6G1773624679694.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Ws Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/61YpQBVdb_iZUSxoGLx6G1773624679694.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/CKHdAY9O1wtlD43moQ18V1773624753955.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3r36pZVHUbOM5sM8019U51773624684087.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ypfj_tUOBKMA4s_BMGbJF1773624684087.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LDC8eSn3U3zwGQivoXoUM1773624684087.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/nw7nIVhDSgFN7_JR2_64k1773624684087.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/A2PmuojgXyhO8cUZ4BLZB1773624684087.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/hS_22XNKnNwOjO3bp3cTV1773624687165.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZlD9B8cjR8-K50WLRpssA1772953129444.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua Dark Magician de Yu-Gi-Oh! de WS Studio, disponible en morado (Purple) y rojo (Red), a elegir. Altura 37 cm, profundidad 22 cm. Resina importada y PU. Las fotos muestran ambas versiones. Bajo pedido, sujeto a disponibilidad; confirmar plazo antes del pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "800",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "seto-kaiba-obelisk-the-tormentor-1-6-yu-gi-oh-cx-s-my92a7t6",
         "n": "Seto Kaiba / Obelisk the Tormentor 1:6 — Yu-Gi-Oh! · CX Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iX9EXgBRx6YEMCcCsinuW1779103206484.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
