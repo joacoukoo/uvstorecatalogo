@@ -43303,22 +43303,47 @@
         "estado": "Nuevo",
         "precio": "4300",
         "fotos": [
-          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iX9EXgBRx6YEMCcCsinuW1779103206484.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iX9EXgBRx6YEMCcCsinuW1779103206484.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/bAT2Hx9Ydg6oMrTzX90Zl1779103030497.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/HcDhWtUQsjRUrWsSkRuUj1779103236946.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3AGo-7_4nIxo67iLsFWI31779103030497.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZK7b2s4K6hyJ6aa60l_Oz1779103030497.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/zSoHsWqtb8UvGfWgRXudy1779103030498.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/9xXq6-62h2dodfgtmqWoY1779103030498.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/S_TlwqZan8HaHLRCgqOXG1779103030498.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
         ],
         "content": [
           {
             "t": "notion-text",
-            "x": "Colección CX Studio de Yu-Gi-Oh! en escala 1:6. Versión Seto Kaiba: estatua individual, altura 28 cm × profundidad 35 cm × ancho 38 cm, en PU y resina importada. Obelisk y el set completo son versiones separadas. Bajo pedido, sujeto a disponibilidad; confirmar plazo antes del pago."
+            "x": "Colección CX Studio de Yu-Gi-Oh! en escala 1:6, fabricada en PU y resina importada. Tres opciones independientes: Seto Kaiba, Obelisk the Tormentor o set completo de ambos. Seto Kaiba mide 28 × 35 × 38 cm; Obelisk mide 59 × 51 × 68 cm. Las fotos muestran las diferentes versiones. Bajo pedido, sujeto a disponibilidad; confirmar plazo antes del pago."
           }
         ],
         "destacado": false,
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2026-12-29",
         "reserva": "860",
-        "entrega": "Por confirmar"
+        "entrega": "Por confirmar",
+        "variantes": [
+          {
+            "label": "Obelisk the Tormentor",
+            "precio": "10000",
+            "reserva": "2000",
+            "escala": "1:6",
+            "detalle": "Obelisk individual de 59 cm de alto, base de escena, avión de Kaiba, placa de piedra y cartas. Iluminación y efectos de resplandor según fabricante. No incluye la estatua de Seto Kaiba"
+          },
+          {
+            "label": "Set completo (Seto Kaiba + Obelisk)",
+            "precio": "14300",
+            "reserva": "2860",
+            "escala": "1:6",
+            "detalle": "Incluye las dos estatuas, Seto Kaiba y Obelisk the Tormentor, con sus bases y componentes indicados por el fabricante"
+          }
+        ],
+        "label_base": "Seto Kaiba",
+        "detalle_base": "Estatua de Seto Kaiba individual, 28 cm de alto. No incluye Obelisk",
+        "agotado_d": false
       },
       {
         "id": "red-eyes-black-dragon-yu-gi-oh-dreammaker-studio-s-my928m9e",
