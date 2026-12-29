@@ -43135,6 +43135,55 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "eren-yeager-ymir-fritz-in-the-paths-statue-titan-s-my8uvl2z",
+        "n": "Eren Yeager & Ymir Fritz in the Paths Statue – TITAN Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vEhQ1NfjRtJ4POaFfrI2u1798456359477.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "TITAN Studio",
+        "escala": "24 cm",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vEhQ1NfjRtJ4POaFfrI2u1798456359477.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/anSD5gOh-j_-unbYqXj-31798456359477.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/njVnOqmDGaDu36BhyFkJe1798456359477.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/SLEQyPi-LslQ19ybdXD1Z1798456359478.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/BXGQ0I35zJKmvnwXpXPsP1798456359479.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/GmaFGAKshyOnrwI_9Dr3g1798456364446.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Eren Yeager y Ymir Fritz en los Caminos, de Attack on Titan."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Fabricante: TITAN Studio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 24 × 21 × 21 cm (alto × ancho × profundidad)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1000",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "usopp-grass-wolf-accessories-base-statue-jacksdo-s-my8uui3u",
         "n": "Usopp Grass Wolf Accessories Base Statue – JacksDo Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8mwjNwBsiGEWdCyLk0PTB1798534124755.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
