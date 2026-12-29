@@ -43293,6 +43293,37 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "dark-paladin-yu-gi-oh-wasp-studio-my91twfd",
+        "n": "Dark Paladin — Yu-Gi-Oh! · WASP studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ANEEhweOzLM_b2P_7qtEj1739803801455.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "WASP studio",
+        "escala": "1:7",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "6000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ANEEhweOzLM_b2P_7qtEj1739803801455.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/IIu8JkFfgOuTyWeVrOW401739803925045.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EGQicfu-0HMWYfypIlX6U1739803925045.jpeg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vZqIjijTCJ76HLlR6MEoG1795516665332.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Dark Paladin de Yu-Gi-Oh!, fabricada por WASP studio. Escala 1:7. Medidas (según fabricante): Dark Paladin (H) 34 cm x (D) 42 cm x (W) 31 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1200",
+        "entrega": "Bajo pedido; confirmar plazo"
+      },
+      {
         "id": "atem-b-1-6-yu-gi-oh-mestery-studio-my91thzs",
         "n": "Atem B 1:6 — Yu-Gi-Oh! · Mestery Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8PcRAD2Wd4UqanVwuWTK01796051754895.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
