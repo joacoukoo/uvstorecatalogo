@@ -43293,6 +43293,40 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "swift-gaia-the-fierce-knight-yu-gi-oh-wasp-studio-my923wxi",
+        "n": "Swift Gaia the Fierce Knight — Yu-Gi-Oh! · WASP Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/WH7BgekbcyI9gPKULX_km1776761862449.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "WASP studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "7300",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/WH7BgekbcyI9gPKULX_km1776761862449.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/3YrmXsvfR_xkB1onDTapg1776761862449.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/bBv5I6FlCzuOyzhELHLOn1776761862450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4p1LsV-Drmk07KvpI15sH1776761862450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ExI5izFPuGhiLAuTu8NMa1776761862450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PgNLgTUls7at3wQNPHsMC1776761862450.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6vNuxb2Z2ougqMy7IkqeS1776761867138.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Swift Gaia the Fierce Knight de Yu-Gi-Oh!, fabricada por WASP Studio. Medidas (según fabricante): (H) 40 cm x (W) 39 cm x (D) 33.7 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1460",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "red-eyes-black-flare-dragon-yu-gi-oh-sakura-studio-my923hgi",
         "n": "Red-Eyes Black Flare Dragon — Yu-Gi-Oh! · Sakura Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/iqJ9EayXkzY8tGGsbSdGC1777462262659.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
