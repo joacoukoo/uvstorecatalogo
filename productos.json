@@ -43293,6 +43293,40 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "yami-yugi-dark-magician-yu-gi-oh-vzai-studio-my920fm1",
+        "n": "Yami Yugi & Dark Magician — Yu-Gi-Oh! · Vzai Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vvW_VRfTRkCnFGwsi2DLu1786351284507.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Vzai Studio",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5000",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vvW_VRfTRkCnFGwsi2DLu1786351284507.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/JUJ9GefsfTv15HFDsm8Ux1786351284508.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/87E-hiY5_cJZnSa5u1DJp1786351288452.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/gJAKAjynD7snjvt2EJfyp1786351288452.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/Gpzu-kt8ahrBkfD8iN_i91786351288452.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/veDVI12-kyEov-4CAS2Fu1786351291199.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/dC75Jv2CvQ4NvMs-6x_2H1786351297092.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Pieza coleccionable de Yami Yugi & Dark Magician de Yu-Gi-Oh!, fabricada por Vzai Studio. Medidas (según fabricante): (H) 35 cm x (D) 17 cm x (W) 20 cm. Materiales indicados por fabricante: resina importada y PU. Bajo pedido, sujeta a disponibilidad del proveedor. Confirmar disponibilidad y plazo antes de efectuar el pago."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "reserva": "1000",
+        "entrega": "Por confirmar"
+      },
+      {
         "id": "seto-kaiba-yu-gi-oh-divine-officer-studio-my91z1nv",
         "n": "Seto Kaiba — Yu-Gi-Oh! · Divine Officer Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/TwleFIEUZRIqaU_kQAU0O1787555259135.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
