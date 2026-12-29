@@ -43135,6 +43135,65 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "goku-chi-chi-motorcycle-statue-so-studio-standard--my8uw5yr",
+        "n": "Goku & Chi-Chi Motorcycle Statue – SO Studio (Standard / Deluxe)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/m1dd2OAz029tD8yy-SphY1798534424573.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "SO Studio",
+        "escala": "13 cm / 15 cm",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2800",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/m1dd2OAz029tD8yy-SphY1798534424573.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Goku y Chi-Chi en motocicleta de Dragon Ball. Edición Standard: personajes, motocicleta, caja y tarjeta numerada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Fabricante: SO Studio"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina importada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones Standard: 13 × 17 × 7.4 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Tiraje anunciado: 238 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q2 2027."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-29",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Edición Deluxe: personajes, motocicleta, base, caja y tarjeta numerada. Dimensiones: 15 × 18 × 18 cm. Lanzamiento estimado Q2 2027."
+          }
+        ],
+        "precio_d": "3200",
+        "reserva": "560",
+        "reserva_d": "640",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/XokcHMaCU6IPG5woIJvIF1798534460125.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "eren-yeager-ymir-fritz-in-the-paths-statue-titan-s-my8uvl2z",
         "n": "Eren Yeager & Ymir Fritz in the Paths Statue – TITAN Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vEhQ1NfjRtJ4POaFfrI2u1798456359477.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
