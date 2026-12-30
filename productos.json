@@ -43293,6 +43293,102 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "pegasus-seiya-saint-seiya-statue-jimei-palace-mang-myaawqde",
+        "n": "Pegasus Seiya Saint Seiya Statue — Jimei Palace (Manga / Anime)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/SN0AvVGf-5fn8AuM4qaCn1798620360153.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Jimei Palace",
+        "escala": "",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "14500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/SN0AvVGf-5fn8AuM4qaCn1798620360153.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4c5mRW0IfQZHZNIAPuq3G1798620327975.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/rkxS9QpBVd-UXSFE8jz021798620331753.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1-aCIMLq7qrQwqv8alXT71798620331753.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/5BBk5ylqa0WZ8OW98WNjA1798620337963.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/MYtFk6wL1V02ryThS6PqR1798620337963.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/4Jikv5U6bXsw7PPLIeWsN1798620337963.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/206fDbgLZ_ilz05bTB9mI1798620337963.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/uO-6o2pNi9aawhefBIEj51798620337963.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/b8YOOGfAiXARu2ijHKTZC1798620343808.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua licenciada de Pegasus Seiya de Jimei Palace, disponible en versiones Manga y Anime."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 48 × 41 × 37 cm (alto × ancho × fondo)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina, resina translúcida y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye efectos de base y Pegaso con iluminación"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala no anunciada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q4 2027"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición principal: Manga"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-30",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Estatua licenciada de Pegasus Seiya de Jimei Palace, disponible en versiones Manga y Anime."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 48 × 41 × 37 cm (alto × ancho × fondo)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina, resina translúcida y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye efectos de base y Pegaso con iluminación"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala no anunciada"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q4 2027"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición variante: Anime"
+          }
+        ],
+        "precio_d": "14500",
+        "reserva": "2900",
+        "reserva_d": "2900",
+        "entrega": "Q4 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/8HxhczA8rcs35l7ToMfF81798621413311.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "frieren-beyond-journey-s-end-1-6-statue-scorpion-s-myaaw3oy",
         "n": "Frieren: Beyond Journey’s End 1/6 Statue — Scorpion Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LWCOoODTVfcET-1l5FOM31798443480977.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
