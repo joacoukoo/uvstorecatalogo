@@ -43293,6 +43293,87 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "frieren-beyond-journey-s-end-1-6-statue-scorpion-s-myaaw3oy",
+        "n": "Frieren: Beyond Journey’s End 1/6 Statue — Scorpion Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LWCOoODTVfcET-1l5FOM31798443480977.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Scorpion Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5200",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/LWCOoODTVfcET-1l5FOM31798443480977.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mrsVUhRp4b-vCTCT3-MVj1798443436637.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZSyhZ93SYCbxPkARf9WII1798443436638.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/c4pVzpokhE4gWjf5OUdth1798443436638.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PwK0FhW9ccQ5qPAl9LqcK1798443436638.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/nP5SVEGA2Lf-uV6wbKAia1798443436638.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/cfL7eVr6OMxZoWBAJCkp81798443467195.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua Frieren de Scorpion Studio, edición Regular con figura principal y base sencilla."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones 25 × 20 × 15.8 cm (alto × ancho × fondo)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Tiraje anunciado: 128"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-30",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Edición EX con base escénica, vitral, adornos florales, miniaturas de Himmel, Fern y Stark, grimorio, pergaminos y pociones."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material PU y resina"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones 33 × 37 × 16 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q2 2027"
+          }
+        ],
+        "precio_d": "8700",
+        "reserva": "1040",
+        "reserva_d": "1740",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/cfL7eVr6OMxZoWBAJCkp81798443467195.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "dark-magician-yu-gi-oh-ws-studio-purple-red-my92bnz9",
         "n": "Dark Magician — Yu-Gi-Oh! · WS Studio (Purple / Red)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/61YpQBVdb_iZUSxoGLx6G1773624679694.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
