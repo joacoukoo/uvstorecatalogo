@@ -43294,7 +43294,7 @@
     "products": [
       {
         "id": "kim-dokja-omniscient-reader-s-viewpoint-statue-uto-mybq71n1",
-        "n": "Kim Dokja - Omniscient Reader’s Viewpoint Statue (Utopia Studio)",
+        "n": "Kim Dokja & Yoo Joonghyuk - Omniscient Reader’s Viewpoint Statue (Utopia Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z5qQZg8HUKO46txfwQ-wS1798022261018.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
         "franquicia": "Anime",
         "marca": "Utopia Studio",
@@ -43303,16 +43303,31 @@
         "estado": "Nuevo",
         "precio": "4200",
         "fotos": [
-          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z5qQZg8HUKO46txfwQ-wS1798022261018.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z5qQZg8HUKO46txfwQ-wS1798022261018.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/KKBRye_1SGONhC9NaseMQ1798022270045.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ffcwVdzDLgAXXRVHz-uCb1798022443968.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/G7G292nE6ICVM3VYkG4sy1798022458860.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
         ],
         "content": [
           {
             "t": "notion-text",
-            "x": "Estatua de Kim Dokja de Omniscient Reader’s Viewpoint, fabricada por Utopia Studio en resina, PU y ABS. Efectos de iluminación LED en portarretrato y bloque de cristal de energía de la base."
+            "x": "Utopia Studio presenta Kim Dokja y Yoo Joonghyuk de Omniscient Reader’s Viewpoint. Piezas de resina, PU y ABS con funciones de iluminación LED en marco y cristal de energía."
           },
           {
             "t": "notion-bulleted-list",
-            "x": "Medidas: 35 cm alto × 27 cm ancho × 19 cm fondo."
+            "x": "Kim Dokja: alto 35 × ancho 27 × fondo 19 cm, bonus tarjeta transparente."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Yoo Joonghyuk: alto 22 × ancho 18 × fondo 15 cm, bonus tarjeta transparente."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Kim Dokja + DLC: estatua Kim Dokja y busto Broken Form con base (23 cm)."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Combo: ambos personajes; bonus busto con base, cabeza y mano alternativas Broken Form, Biyoo (8 × 7.8 × 7.2 cm) y tarjeta transparente."
           },
           {
             "t": "notion-bulleted-list",
@@ -43320,25 +43335,46 @@
           },
           {
             "t": "notion-bulleted-list",
-            "x": "Incluye tarjeta transparente del personaje como bonus individual."
-          },
-          {
-            "t": "notion-bulleted-list",
             "x": "Lanzamiento estimado Q2 2027."
           },
           {
-            "t": "notion-bulleted-list",
-            "x": "Pre-Orden, no stock local."
+            "t": "notion-text",
+            "x": "Elegí la versión al reservar; la galería incluye las distintas opciones. No es stock local."
           }
         ],
         "destacado": false,
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2026-12-31",
         "reserva": "840",
-        "entrega": "Q2 2027"
+        "entrega": "Q2 2027",
+        "variantes": [
+          {
+            "label": "Yoo Joonghyuk",
+            "precio": "3600",
+            "reserva": "720",
+            "escala": "No anunciada",
+            "detalle": "Una estatua Yoo Joonghyuk: 22 × 18 × 15 cm. Incluye tarjeta transparente del personaje"
+          },
+          {
+            "label": "Kim Dokja + DLC",
+            "precio": "4800",
+            "reserva": "960",
+            "escala": "No anunciada",
+            "detalle": "Kim Dokja y DLC: busto Broken Form con base, altura 23 cm"
+          },
+          {
+            "label": "Combo (ambos personajes)",
+            "precio": "8200",
+            "reserva": "1640",
+            "escala": "No anunciada",
+            "detalle": "Incluye ambos personajes, busto Kim Dokja con base, cabeza y mano alternativas Broken Form, figura Biyoo y tarjeta transparente"
+          }
+        ],
+        "label_base": "Kim Dokja",
+        "detalle_base": "Una estatua Kim Dokja: 35 × 27 × 19 cm. Incluye tarjeta transparente del personaje",
+        "agotado_d": false
       },
       {
         "id": "lucy-david-martinez-cyberpunk-edgerunners-1-5-stat-mybq51qm",
