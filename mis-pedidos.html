@@ -15,6 +15,7 @@
   <meta property="og:site_name" content="UV Store GT">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/recorrido.css?v=20261231">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -94,6 +95,7 @@
         <div class="header-name" id="clienteNombre"></div>
       </div>
       <div class="container">
+        <div id="recorrido" style="display:none"></div>
         <div class="rango" id="rango" style="display:none"></div>
         <div class="fundador" id="fundador" style="display:none"></div>
         <input class="buscar" id="buscar" type="search" placeholder="🔍 Buscar figura o marca..." autocomplete="off" style="display:none">
@@ -105,6 +107,8 @@
   </div>
 
   <script src="/rangos.js?v=20261025"></script>
+  <script src="/recorrido-personajes.js?v=20261231"></script>
+  <script src="/recorrido.js?v=20261231"></script>
   <script>
     const token = new URLSearchParams(location.search).get('t');
     const WA_TIENDA = '50230261622';
@@ -279,6 +283,7 @@
 
         ORDENES = data.ordenes || [];
         CLIENTE = data.cliente.nombre || '';
+        try { uvRecorrido.montar(document.getElementById('recorrido'), data.cliente, ORDENES); } catch (e) { console.error(e); }
         if (!ORDENES.length) {
           document.getElementById('ordenes').innerHTML = '<div class="empty">No tenés pedidos registrados aún.</div>';
         } else {

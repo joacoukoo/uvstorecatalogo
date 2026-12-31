@@ -1,0 +1,120 @@
+.rc-entrada{display:flex;align-items:center;gap:14px;width:100%;margin:14px 0 16px;padding:12px 16px;border:1px solid #7c3aed;border-radius:10px;background:linear-gradient(120deg,#2d1f5c,#1a1d27 80%);color:#fff;font:inherit;text-align:left;cursor:pointer}
+.rc-entrada b{display:block;font-size:15px}.rc-entrada small{display:block;margin-top:2px;font-size:12px;color:#c4b5fd}
+.rc-entrada>span:nth-child(2){flex:1;min-width:0}.rc-entrada>i{font-style:normal;color:#c4b5fd}
+.rc-mini{width:44px;height:44px;flex-shrink:0}.rc-mini svg{width:100%;height:100%;overflow:visible}
+.rc-entrada:focus-visible,.rc button:focus-visible{outline:3px solid #ffdc73;outline-offset:3px}
+
+.rc{--luz:#9b5cff;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden;color:#f7f6ff;background:#070914;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+.rc[open]{display:flex;flex-direction:column}
+.rc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#07091499,#070914d9),url(/experiencia/assets/nebula.webp) center/cover}
+.rc::after{content:"";position:absolute;left:50%;top:46%;width:130vmin;height:130vmin;transform:translate(-50%,-50%);z-index:-1;border-radius:50%;background:radial-gradient(circle,var(--luz),transparent 62%);opacity:.28;pointer-events:none}
+.rc-barras{display:flex;gap:5px;width:100%;max-width:560px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 16px 0}
+.rc-barras i{flex:1;height:3px;border-radius:3px;background:#ffffff38;transition:background .3s}.rc-barras i.lista{background:#fff}
+.rc-x{align-self:flex-end;width:48px;height:48px;margin:4px 6px 0 0;border:0;background:none;color:#fff;font-size:20px;cursor:pointer}
+.rc-escena{flex:1;min-height:0;overflow:hidden auto;display:flex;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rc-pantalla{position:relative;margin:auto;width:100%;max-width:520px;padding:10px 26px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.rc-pantalla>:not(button,.rc-papel){animation:rc-texto .75s cubic-bezier(.2,.8,.3,1) backwards}
+.rc-pantalla>:nth-child(2){animation-delay:.14s}.rc-pantalla>:nth-child(3){animation-delay:.28s}.rc-pantalla>:nth-child(4){animation-delay:.42s}.rc-pantalla>:nth-child(n+5){animation-delay:.56s}
+.rc h2{margin:0;font-size:clamp(28px,8vw,40px);font-weight:850;letter-spacing:-.045em;line-height:1.08;text-wrap:balance;overflow-wrap:anywhere}
+.rc h2.rc-grande{font-size:clamp(44px,13vw,68px);line-height:1}
+.rc p{margin:0;font-size:17px;line-height:1.5;color:#d6d3ea;text-wrap:pretty}.rc p b{color:#fff}
+.rc p.rc-chico{font-size:16px;color:#c3c1da}.rc p.rc-firma{font-weight:700;color:#cbabff}
+.rc-numero{font-size:clamp(120px,40vw,190px);font-weight:900;letter-spacing:-.07em;line-height:.9;font-variant-numeric:tabular-nums}
+.rc-nav{display:flex;gap:10px;width:100%;max-width:520px;margin:0 auto;padding:12px 20px calc(20px + env(safe-area-inset-bottom))}
+.rc-nav button,.rc-botones button{min-height:50px;padding:0 20px;border:1px solid #ffffff45;border-radius:99px;background:#0a0d1c80;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.rc-nav .rc-principal{flex:1}.rc button.rc-principal{background:#fff;border-color:#fff;color:#15182a}
+.rc-botones{display:flex;flex-direction:column;gap:10px;width:100%;max-width:320px;margin-top:12px}
+
+/* Caja y escudo: antes y después comparten lugar, así nada salta al abrir. */
+.rc-caja,.rc-escudo{padding:0;border:0;background:none;cursor:pointer}
+.rc-caja{width:min(56vw,230px);margin-top:14px}.rc-caja svg{display:block;width:100%;overflow:visible}
+.rc-antes,.rc-despues{display:flex;flex-direction:column;align-items:center;gap:12px}
+.cerrada .rc-despues,.abierta .rc-antes{display:none}
+.cerrada .rc-caja{animation:rc-tiembla 2.2s ease-in-out infinite}
+.rc-tapa{transform-box:fill-box;transform-origin:85% 100%}
+.abierta .rc-tapa{animation:rc-tapa .7s cubic-bezier(.2,.7,.3,1) forwards}
+.abierta .rc-caja{order:2;width:min(30vw,120px);margin-top:26px}
+.abierta .rc-despues{animation:rc-sale .75s .12s cubic-bezier(.2,1.35,.4,1) backwards}
+.rc-placas{display:flex;justify-content:center;gap:10px;width:100%}
+.rc-placa{display:grid;place-items:center;width:min(70vw,290px);height:170px;padding:20px;border-radius:24px;background:#fff;box-shadow:0 24px 70px #0009;color:#15182a}
+.rc-placa.oscura{background:#15182a;color:#fff}
+.rc-placa img{width:100%;height:100%;min-height:0;object-fit:contain}.rc-placa span{font-size:30px;font-weight:900;letter-spacing:-.04em;line-height:1.05;overflow-wrap:anywhere}
+.n2 .rc-placa,.n3 .rc-placa{width:auto;flex:1 1 0;min-width:0;height:110px;padding:12px;border-radius:18px}
+.n2 .rc-placa span,.n3 .rc-placa span{font-size:16px}
+.rc-escudo{margin:16px 0}
+.cerrada .rc-inclina{filter:grayscale(1) brightness(.32)}.cerrada .rc-rayos,.cerrada .rc-onda,.cerrada .rc-brillo{display:none}
+.cerrada .rc-escudo{animation:rc-late 1.8s ease-in-out infinite}
+
+.rc-papel{position:absolute;left:50%;top:45%;width:9px;height:14px;border-radius:2px;pointer-events:none}
+.rc-flyer{width:auto;height:min(25vh,270px);border-radius:14px;border:1px solid #ffffff40;box-shadow:0 18px 50px #000a;transform:rotate(-2deg);animation:rc-entra .5s}.rc-flyer[hidden]{display:none}
+@keyframes rc-entra{from{opacity:0;transform:translateY(22px)}}
+@keyframes rc-tiembla{0%,62%,100%{transform:none}68%,80%{transform:rotate(-5deg) scale(1.03)}74%,86%{transform:rotate(5deg) scale(1.03)}}
+@keyframes rc-tapa{to{transform:translate(46px,-34px) rotate(38deg)}}
+@keyframes rc-sale{from{opacity:0;transform:translateY(130px) scale(.25)}}
+@keyframes rc-late{50%{transform:scale(1.05)}}
+@keyframes rc-texto{from{opacity:0;transform:translateY(26px);filter:blur(8px)}}
+/* Piezas en 3D: estrella de fundador y escudo del rango. */
+.rc-polvo{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.rc-3d{position:relative;display:block;width:190px;height:190px;perspective:800px;pointer-events:none}
+.rc-inclina,.rc-giro{position:absolute;inset:0;display:block;transform-style:preserve-3d}.rc-inclina{transition:transform .25s ease-out}
+.rc-canto,.rc-cara{position:absolute;inset:0}.rc-canto svg{filter:brightness(.72) saturate(1.2)}
+.rc-canto svg,.rc-cara svg{display:block;width:100%;height:100%}.rc-cara{backface-visibility:hidden}
+.rc-brillo{position:absolute;inset:0;background:linear-gradient(115deg,transparent 42%,#ffffffd9 50%,transparent 58%) 160% 0/260% 100% no-repeat;mix-blend-mode:soft-light;animation:rc-barre 3.4s 1.5s ease-in-out infinite}
+.rc-escudo .rc-brillo{clip-path:polygon(50% 4%,89% 18%,89% 48%,80% 72%,50% 95%,20% 72%,11% 48%,11% 18%)}
+.rc-estrella .rc-brillo{clip-path:polygon(50% 6%,62.4% 34.5%,93.1% 37.6%,70% 58%,76.6% 88.2%,50% 72.6%,23.4% 88.2%,30% 58%,6.9% 37.6%,37.6% 34.5%)}
+.rc-rayos{position:absolute;inset:-75%;border-radius:50%;background:repeating-conic-gradient(var(--luz) 0 7deg,transparent 7deg 24deg);-webkit-mask:radial-gradient(circle,#000 18%,transparent 66%);mask:radial-gradient(circle,#000 18%,transparent 66%);opacity:.34;animation:rc-rayos 26s linear infinite,rc-aparece .9s .55s backwards}
+.rc-onda{position:absolute;inset:0;border-radius:50%;border:4px solid var(--luz);opacity:0;animation:rc-onda 1s .62s ease-out}
+.rc-estrella{margin:8px 0 14px}
+.rc-estrella .rc-giro{animation:rc-cae 1.15s cubic-bezier(.3,.7,.3,1) backwards,rc-vaiven 5s 1.15s ease-in-out infinite}
+.abierta .rc-giro{animation:rc-moneda 1.3s cubic-bezier(.15,.75,.25,1),rc-vaiven 5s 1.3s ease-in-out infinite}
+.rc-numero.llego{animation:rc-golpe .45s cubic-bezier(.3,1.6,.5,1)}
+/* Luz que sale de la caja al abrirse. */
+.rc-caja{position:relative}.rc-caja svg{position:relative}
+.rc-haz{position:absolute;left:50%;bottom:45%;width:260%;height:320%;transform:translateX(-50%);transform-origin:50% 100%;background:linear-gradient(to top,#ffe9a8cc,transparent 85%);clip-path:polygon(44% 100%,56% 100%,92% 0,8% 0);opacity:0;pointer-events:none}
+.abierta .rc-haz{animation:rc-haz 1.7s ease-out}.abierta .rc-despues{position:relative;z-index:1}.rc-despues>h2,.rc-despues>p{position:relative;z-index:2}
+.abierta .rc-placa{animation:rc-flota 4s 1s ease-in-out infinite}.abierta .rc-placa:nth-child(2){animation-delay:1.3s}.abierta .rc-placa:nth-child(3){animation-delay:1.6s}
+
+/* Preguntas */
+.rc-opciones{display:flex;flex-direction:column;gap:12px;width:min(100%,320px);margin-top:18px}
+.rc-opciones button{min-height:60px;padding:8px 20px;border:1px solid #ffffff45;border-radius:18px;background:#141833cc;color:#fff;font:inherit;font-size:21px;font-weight:800;cursor:pointer;transition:transform .2s,opacity .3s,background .3s}
+.rc-opciones button:active{transform:scale(.97)}
+.rc-opciones .bien{background:#1f9d5b;border-color:#7cf0b0;transform:scale(1.05)}.rc-opciones .mal{background:#8f2338;border-color:#ff7a8f;animation:rc-no .4s}.rc-opciones .otra{opacity:.35}
+.rc-despues p.rc-veredicto{font-weight:700;color:#fff}
+/* Años, universos y torre: barras que crecen */
+.rc-pantalla .rc-despues{width:100%}
+.rc-anios,.rc-torre{display:flex;justify-content:center;align-items:stretch;gap:12px;width:100%;height:min(38vh,300px);margin:8px 0}
+.rc-anios>div,.rc-torre>div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;flex:1;max-width:72px;min-width:0;min-height:0}
+.rc-torre>div{max-width:130px}.rc-anios i,.rc-torre i{flex:0 1 var(--h);width:100%;min-height:6px;border-radius:10px 10px 4px 4px;background:linear-gradient(#8fa0ff,#3a47b5);transform-origin:bottom;animation:rc-crece .8s calc(.4s + var(--i,0)*.13s) cubic-bezier(.2,1.2,.4,1) backwards}
+.rc-anios .mejor i{background:linear-gradient(#ffe9a8,#c9930a);box-shadow:0 0 34px #efbd6680}
+.rc-anios b,.rc-torre b{font-size:18px;font-variant-numeric:tabular-nums}.rc-anios span,.rc-torre span{font-size:14px;line-height:1.2;color:#d6d3ea}.rc-torre span{min-height:2.4em}
+.rc-torre>div:first-child i{background:repeating-linear-gradient(0deg,#0c3d22 0 2px,#4ade80 2px 20px)}.rc-torre>div:last-child i{background:linear-gradient(#ffffff80,#ffffff2e)}
+.rc-universos{display:flex;flex-direction:column;gap:12px;width:100%;margin-top:14px}
+.rc-universos>div{display:grid;grid-template-columns:7.2em 1fr 2em;align-items:center;gap:10px;font-size:16px;text-align:left}.rc-universos b{text-align:right}
+.rc-universos i{width:var(--w);height:16px;border-radius:99px;background:#ffffff5c;transform-origin:left;animation:rc-ancho .8s calc(.35s + var(--i)*.13s) cubic-bezier(.2,.9,.3,1) backwards}.rc-universos>div:first-child i{background:linear-gradient(90deg,#ff5f7a,#ffb36b)}
+/* Personaje repetido */
+.rc-eco{display:grid;width:100%;margin:12px 0 14px}
+.rc-eco span{font-size:clamp(38px,12vw,60px);font-weight:900;letter-spacing:-.05em;line-height:1.02;overflow-wrap:anywhere;opacity:calc(1 - var(--i)*.2);animation:rc-eco .6s calc(.35s + var(--i)*.16s) cubic-bezier(.2,1.3,.4,1) backwards}
+.rc-eco span:not(:first-child){color:transparent;-webkit-text-stroke:1.5px #efbd66}
+@keyframes rc-no{25%{transform:translateX(-8px)}50%{transform:translateX(8px)}75%{transform:translateX(-5px)}}
+@keyframes rc-crece{from{transform:scaleY(0)}}@keyframes rc-ancho{from{transform:scaleX(0)}}@keyframes rc-eco{from{opacity:0;transform:translateY(-40px)}}
+
+/* Botón de entrada: titila hasta que lo abren. */
+.rc-entrada{position:relative;overflow:hidden}
+.rc-entrada.llama{overflow:visible;border-color:#cbabff;animation:rc-titila 1.5s ease-in-out infinite}
+.rc-entrada.llama::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#ffffff59 50%,transparent 60%) 160% 0/260% 100% no-repeat;animation:rc-barre 2.6s ease-in-out infinite}
+.rc-entrada.llama .rc-mini{animation:rc-tiembla 2.2s ease-in-out infinite}
+
+@keyframes rc-titila{0%,100%{box-shadow:0 0 0 0 #a97bff00,0 0 10px #a97bff40}50%{box-shadow:0 0 0 4px #a97bff59,0 0 34px #a97bffd9;background-color:#4c2a9a}}
+@keyframes rc-barre{0%{background-position:160% 0}55%,100%{background-position:-60% 0}}
+@keyframes rc-rayos{to{rotate:360deg}}
+@keyframes rc-aparece{from{opacity:0;scale:.2}}
+@keyframes rc-onda{0%{opacity:.95;transform:scale(.5)}100%{opacity:0;transform:scale(2.7);border-width:1px}}
+@keyframes rc-cae{0%{opacity:0;transform:translateY(-70vh) rotateY(-900deg) rotateZ(-70deg) scale(1.5)}20%{opacity:1}58%{transform:translateY(0) rotateY(-120deg) scale(1.12)}74%{transform:translateY(-26px) rotateY(-30deg)}100%{transform:none}}
+@keyframes rc-moneda{0%{transform:rotateY(-1080deg) scale(.55)}65%{transform:rotateY(-60deg) scale(1.16)}100%{transform:none}}
+@keyframes rc-vaiven{0%,100%{transform:rotateY(0) translateY(0)}25%{transform:rotateY(28deg) translateY(-7px)}75%{transform:rotateY(-28deg) translateY(-7px)}}
+@keyframes rc-golpe{40%{transform:scale(1.14)}}
+@keyframes rc-haz{0%{opacity:0;transform:translateX(-50%) scaleY(.1)}25%{opacity:.9;transform:translateX(-50%) scaleY(1)}100%{opacity:0;transform:translateX(-50%) scaleY(1.1)}}
+@keyframes rc-flota{50%{transform:translateY(-8px) rotate(-.6deg)}}
+@media(max-height:700px){.rc-flyer{display:none}}
+@media(max-height:620px){.rc-placa{height:120px}.abierta .rc-caja{display:none}.rc-caja{width:150px}}
+@media(prefers-reduced-motion:reduce){.rc *,.rc,.rc-entrada,.rc-entrada *,.rc-entrada::after{animation-duration:.01s!important;animation-iteration-count:1!important}}
