@@ -81,6 +81,12 @@
                  padding: 10px; border-radius: 8px; background: rgba(37,211,102,.12); border: 1px solid rgba(37,211,102,.35);
                  color: #4ade80; font-size: 13px; font-weight: 700; text-decoration: none; }
     .btn-abono:active { background: rgba(37,211,102,.22); }
+    .orden { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 600; color: #9ca3af; }
+    .orden select { min-width: 0; min-height: 40px; -webkit-appearance: none; appearance: none; border: 1px solid #2a2d3a; border-radius: 10px;
+                    background: #1a1d27 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%239ca3af' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center / 11px;
+                    color: #e8eaf0; font: inherit; font-size: 16px; font-weight: 400; padding: 6px 32px 6px 12px; cursor: pointer; }
+    .orden option { background: #1a1d27; color: #e8eaf0; }
+    .orden select:focus-visible { outline: 2px solid #a78bfa; outline-offset: 2px; }
     .empty   { text-align: center; padding: 60px 20px; color: #6b7280; }
     .error   { text-align: center; padding: 60px 20px; color: #f87171; }
     .loading { text-align: center; padding: 60px 20px; color: #6b7280; font-size: 14px; }
@@ -100,6 +106,14 @@
         <div class="fundador" id="fundador" style="display:none"></div>
         <input class="buscar" id="buscar" type="search" placeholder="🔍 Buscar figura o marca..." autocomplete="off" style="display:none">
         <div class="filtros" id="filtros" style="display:none"></div>
+        <div class="orden" id="orden" style="display:none">
+          <label for="ordenPor">Ordenar por</label>
+          <select id="ordenPor" autocomplete="off">
+            <option value="">Más recientes</option>
+            <option value="menor">Precio: menor a mayor</option>
+            <option value="mayor">Precio: mayor a menor</option>
+          </select>
+        </div>
         <div id="ordenes"></div>
       </div>
     </div>
@@ -113,13 +127,25 @@
   <script>
     const token = new URLSearchParams(location.search).get('t');
     const WA_TIENDA = '50230261622';
-    let ORDENES = [], CLIENTE = '', FILTRO = 'todas', BUSQUEDA = '';
+    let ORDENES = [], CLIENTE = '', FILTRO = 'todas', BUSQUEDA = '', ORDEN = '';
 
     const normalizar = t => (t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
     // Órdenes que coinciden con la búsqueda; los filtros y contadores trabajan sobre esto.
     function buscadas() {
       const q = normalizar(BUSQUEDA).trim();
       return q ? ORDENES.filter(o => normalizar(o.producto + ' ' + (o.marca || '')).includes(q)) : ORDENES;
+    }
+
+    // Por precio total de la figura, no por saldo. Un 0 es un precio que todavía no se cargó:
+    // esos van al final en los dos sentidos. Sin elegir nada, queda el orden de siempre.
+    function ordenarPorPrecio(lista, orden) {
+      if (!orden) return lista;
+      const precio = o => { const n = Number(o.precio_venta_gtq); return n > 0 ? n : null; };
+      return [...lista].sort((a, b) => {
+        const x = precio(a), y = precio(b);
+        if (x === null || y === null) return (x === null) - (y === null);
+        return orden === 'menor' ? x - y : y - x;
+      });
     }
 
     function saldoDe(o) {
@@ -233,7 +259,7 @@
 
     function renderOrdenes() {
       const f = FILTROS.find(x => x.id === FILTRO);
-      const lista = buscadas().filter(f.fn);
+      const lista = ordenarPorPrecio(buscadas().filter(f.fn), ORDEN);
       document.getElementById('ordenes').innerHTML = lista.length
         ? lista.map(renderOrden).join('')
         : `<div class="empty">${BUSQUEDA.trim() ? 'No encontramos figuras con esa búsqueda.' : 'No hay pedidos en esta categoría.'}</div>`;
@@ -242,6 +268,11 @@
     document.getElementById('buscar').addEventListener('input', e => {
       BUSQUEDA = e.target.value;
       renderFiltros();
+      renderOrdenes();
+    });
+
+    document.getElementById('ordenPor').addEventListener('change', e => {
+      ORDEN = e.target.value;
       renderOrdenes();
     });
 
@@ -287,6 +318,7 @@
           document.getElementById('ordenes').innerHTML = '<div class="empty">No tenés pedidos registrados aún.</div>';
         } else {
           if (ORDENES.length > 3) document.getElementById('buscar').style.display = '';
+          if (ORDENES.length > 1) document.getElementById('orden').style.display = '';
           renderFiltros();
           renderOrdenes();
         }
