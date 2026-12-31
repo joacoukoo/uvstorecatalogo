@@ -435,11 +435,41 @@
   }
 
   const VISTO = 'uv-recorrido-visto';
-  function montar(el, cliente, ordenes) {
+  // Tarjeta grande de la primera visita. Se recuerda por navegador y por cliente con una huella de su link:
+  // el link es secreto y nunca se guarda, y de la huella no se puede volver a él.
+  async function claveHero(token, cripto = globalThis.crypto) {
+    if (!token) return null;
+    try {
+      const h = await cripto.subtle.digest('SHA-256', new TextEncoder().encode('uv-rewind-hero:' + token));
+      return 'uv-rewind-hero-' + [...new Uint8Array(h)].slice(0, 10).map(b => b.toString(16).padStart(2, '0')).join('');
+    } catch { return null; }
+  }
+  // Si el navegador no deja guardar, no hay forma de saber si ya la vio: queda el botón de siempre.
+  function heroPendiente(clave, caja) {
+    try {
+      if (!clave || caja.getItem(clave)) return false;
+      caja.setItem('uv-rewind-prueba', '1'); caja.removeItem('uv-rewind-prueba');
+      return true;
+    } catch { return false; }
+  }
+  // Cuenta como vista recién cuando aparece en pantalla, no al cargar en una pestaña de fondo.
+  function alVerse(el, hacer) {
+    if (!globalThis.IntersectionObserver) { requestAnimationFrame(hacer); return; }
+    const o = new IntersectionObserver(v => { if (v.some(x => x.isIntersecting)) { o.disconnect(); hacer(); } }, { threshold: .5 });
+    o.observe(el);
+  }
+  const HERO = `<section class="rc-hero" aria-labelledby="rc-hero-titulo"><span class="rc-hero-caja">${CAJA}</span>
+    <h2 id="rc-hero-titulo">¡Tu Rewind <span>2026</span> está listo!</h2><p>Revive tu historia como coleccionista</p>
+    <button type="button">Ver mi Rewind 2026</button></section>`;
+
+  function montar(el, cliente, ordenes, clave) {
     const r = resumen(cliente, ordenes); if (!r) return;
-    el.innerHTML = `<button type="button" class="rc-entrada"><span class="rc-mini">${CAJA}</span>
+    let caja; try { caja = localStorage; } catch {}
+    const hero = heroPendiente(clave, caja);
+    el.innerHTML = hero ? HERO : `<button type="button" class="rc-entrada"><span class="rc-mini">${CAJA}</span>
       <span><b>${r.unica ? 'Así empezó tu colección' : 'Mirá tu historia de coleccionista'}</b><small>${r.unica ? 'Tocá para verlo' : '¿De qué team sos? Descubrilo'}</small></span><i>▶</i></button>`;
-    const b = el.firstElementChild;
+    const b = el.querySelector('button');
+    if (hero) alVerse(el.firstElementChild, () => { try { caja.setItem(clave, '1'); } catch {} });
     if (!musica && globalThis.uvMusica) { const m = uvMusica.crear(window); if (m.disponible) musica = m; }
     // Titila hasta que lo abren por primera vez en ese teléfono.
     let visto = false; try { visto = !!localStorage.getItem(VISTO); } catch {}
@@ -448,5 +478,5 @@
     el.style.display = '';
   }
 
-  globalThis.uvRecorrido = { marcaDe, fechaDe, textoFecha, porFecha, resumen, saludo, pantallas, imagen, montar };
+  globalThis.uvRecorrido = { marcaDe, fechaDe, textoFecha, porFecha, resumen, saludo, pantallas, imagen, montar, claveHero, heroPendiente };
 })();

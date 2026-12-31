@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="UV Store GT">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="/favicon.png">
-  <link rel="stylesheet" href="/recorrido.css?v=20261231c">
+  <link rel="stylesheet" href="/recorrido.css?v=20261231d">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -109,7 +109,7 @@
   <script src="/rangos.js?v=20261025"></script>
   <script src="/recorrido-personajes.js?v=20261231"></script>
   <script src="/recorrido-musica.js?v=20261231"></script>
-  <script src="/recorrido.js?v=20261231c"></script>
+  <script src="/recorrido.js?v=20261231d"></script>
   <script>
     const token = new URLSearchParams(location.search).get('t');
     const WA_TIENDA = '50230261622';
@@ -261,9 +261,11 @@
         return;
       }
       try {
+        const claveHero = uvRecorrido.claveHero(token);
         const res = await fetch('/api/mis-pedidos?t=' + encodeURIComponent(token));
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || 'Error');
+        const clave = await claveHero;
 
         document.getElementById('loading').style.display = 'none';
         document.getElementById('content').style.display = '';
@@ -280,7 +282,7 @@
 
         ORDENES = uvRecorrido.porFecha(data.ordenes);
         CLIENTE = data.cliente.nombre || '';
-        try { uvRecorrido.montar(document.getElementById('recorrido'), data.cliente, ORDENES); } catch (e) { console.error(e); }
+        try { uvRecorrido.montar(document.getElementById('recorrido'), data.cliente, ORDENES, clave); } catch (e) { console.error(e); }
         if (!ORDENES.length) {
           document.getElementById('ordenes').innerHTML = '<div class="empty">No tenés pedidos registrados aún.</div>';
         } else {
