@@ -318,7 +318,8 @@
           document.getElementById('ordenes').innerHTML = '<div class="empty">No tenés pedidos registrados aún.</div>';
         } else {
           if (ORDENES.length > 3) document.getElementById('buscar').style.display = '';
-          if (ORDENES.length > 1) document.getElementById('orden').style.display = '';
+          // Solo para quien lo tiene habilitado; lo decide el servidor.
+          if (data.cliente.orden_precio === true && ORDENES.length > 1) document.getElementById('orden').style.display = '';
           renderFiltros();
           renderOrdenes();
         }
