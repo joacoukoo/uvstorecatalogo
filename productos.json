@@ -43294,7 +43294,7 @@
     "products": [
       {
         "id": "white-ichigo-bleach-1-6-statue-flyleaf-studio-mybpwfq7",
-        "n": "White Ichigo - Bleach 1:6 Statue (FlyLeaf Studio)",
+        "n": "Ichigo Kurosaki & White Ichigo - Bleach 1:6 Statue (FlyLeaf Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RDQI4tqkhW01kmYoz9JWE1798026675167.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
         "franquicia": "Anime",
         "marca": "FlyLeaf Studio",
@@ -43305,20 +43305,26 @@
         "fotos": [
           "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RDQI4tqkhW01kmYoz9JWE1798026675167.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
           "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/vrEA8n6kGpPLcy7-Dl_-w1798026675168.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
-          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/GGeQ6CJnqsHY6bEUzrZwZ1798026693262.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/GGeQ6CJnqsHY6bEUzrZwZ1798026693262.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/bE70gqucfAyr2pw6Ir-Bn1798026700177.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/HqL19QUg7fU1aC34HNhVO1798026706167.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
         ],
         "content": [
           {
             "t": "notion-text",
-            "x": "Estatua de White Ichigo de Bleach realizada por FlyLeaf Studio. Pieza de escala 1:6 en resina importada y PU, con hoja metálica de exhibición y placa independiente."
+            "x": "Colección Bleach realizada por FlyLeaf Studio a escala 1:6 en resina importada y PU. Cada versión cuenta con hoja metálica de exhibición y placa de nombre independiente. Elegí la variante antes de reservar."
           },
           {
             "t": "notion-bulleted-list",
-            "x": "Versión: White Ichigo (una estatua)"
+            "x": "White Ichigo: 40 cm alto × 38 cm fondo × 48–50 cm largo (una estatua)."
           },
           {
             "t": "notion-bulleted-list",
-            "x": "Medidas: 40 cm alto × 38 cm fondo × 48–50 cm largo"
+            "x": "Ichigo Kurosaki: 46 cm alto × 43 cm fondo × 48–51 cm largo (una estatua)."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Combo: ambas estatuas, 75–80 cm de largo."
           },
           {
             "t": "notion-bulleted-list",
@@ -43326,25 +43332,43 @@
           },
           {
             "t": "notion-bulleted-list",
-            "x": "Material: resina y PU"
+            "x": "Material: resina importada y PU"
           },
           {
             "t": "notion-bulleted-list",
             "x": "Lanzamiento estimado Q4 2027"
           },
           {
-            "t": "notion-bulleted-list",
-            "x": "Pre-Orden, no entrega inmediata."
+            "t": "notion-text",
+            "x": "Las imágenes de la galería muestran las diferentes ediciones; únicamente el combo incluye ambas. Pre-Orden, no stock local."
           }
         ],
         "destacado": false,
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2026-12-31",
         "reserva": "1700",
-        "entrega": "Q4 2027"
+        "entrega": "Q4 2027",
+        "variantes": [
+          {
+            "label": "Ichigo Kurosaki",
+            "precio": "9000",
+            "reserva": "1800",
+            "escala": "1:6",
+            "detalle": "Una estatua Ichigo Kurosaki; 46 cm alto × 43 cm fondo × 48–51 cm largo"
+          },
+          {
+            "label": "Combo (ambas estatuas)",
+            "precio": "17500",
+            "reserva": "3500",
+            "escala": "1:6",
+            "detalle": "Incluye White Ichigo e Ichigo Kurosaki; conjunto de 75–80 cm de largo"
+          }
+        ],
+        "label_base": "White Ichigo",
+        "detalle_base": "Una estatua White Ichigo; 40 cm alto × 38 cm fondo × 48–50 cm largo",
+        "agotado_d": false
       },
       {
         "id": "pegasus-seiya-saint-seiya-statue-jimei-palace-mang-myaawqde",
