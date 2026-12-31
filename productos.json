@@ -78511,6 +78511,67 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "cyborg-superman-revoltech-amazing-yamaguchi-nr158-myat1kj7",
+        "n": "Cyborg Superman Revoltech Amazing Yamaguchi NR158",
+        "i": "https://figure.itembox.cloud/product/014/000000001426/000000001426-01.jpg?size=xl&w=MTIwMA&t=20261127094425",
+        "franquicia": "DC Comics",
+        "marca": "Kaiyodo",
+        "escala": "1:12 aprox.",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "1500",
+        "fotos": [
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-01.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-02.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-03.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-04.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-05.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-06.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-07.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-08.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-09.jpg?size=xl&w=MTIwMA&t=20261127094425",
+          "https://figure.itembox.cloud/product/014/000000001426/000000001426-10.jpg?size=xl&w=MTIwMA&t=20261127094425"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Figura articulada de Cyborg Superman de la línea Revoltech Amazing Yamaguchi de Kaiyodo. Combina su traje clásico de DC Comics con componentes mecánicos, acabado metálico y capa de tela con alambre para poses dinámicas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Referencia: NR158"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura aproximada: 17 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Materiales: PVC, ABS, POK, POM y tela"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye 2 cabezas y 10 manos alternativas, brazo cibernético, cañón y gatling de brazo, 3 efectos y base de exhibición"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición regular; no incluye el extra exclusivo de la tienda oficial"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: octubre de 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-31",
+        "reserva": "300",
+        "entrega": "Octubre 2027"
+      },
+      {
         "id": "pot-of-greed-cup-yu-gi-oh-psd-studio-my91sb28",
         "n": "Pot of Greed Cup — Yu-Gi-Oh! · PSD Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/PiVh2ja-5PmM3GbbRa5gf1796285864908.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
