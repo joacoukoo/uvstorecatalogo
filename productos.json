@@ -43293,6 +43293,66 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "lucy-david-martinez-cyberpunk-edgerunners-1-5-stat-mybq51qm",
+        "n": "Lucy & David Martinez - Cyberpunk Edgerunners 1:5 Statue (Absurd Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6A89fqLcMgkHBSxaYgjJa1798017713451.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Absurd Studio",
+        "escala": "1:5",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "14500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6A89fqLcMgkHBSxaYgjJa1798017713451.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/DGkr_zeLs4M1QzSKEavdZ1798017713451.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/IEH7YkVaKRIvuWXU0lwPI1798017713452.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ZA_Bo5HEVLMWgbDbKfjf11798017713452.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/tssWtLHAvC6vy9n9ksy7Q1798017713452.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Diorama de Lucy y David Martinez de Cyberpunk: Edgerunners, fabricado por Absurd Studio. Incluye los personajes, base con iluminación LED, caja de presentación, certificado de autenticidad y placa personalizada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:5"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 65 cm alto × 58 cm ancho × 46 cm fondo"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina, PU y PU translúcido"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Edición limitada: 128 unidades"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "El fabricante indica que ajustará los efectos y retirará los meteoritos de la luna durante la producción; el resultado final puede diferir del prototipo."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pre-Orden, no stock local."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-31",
+        "reserva": "2900",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "enel-one-piece-1-6-1-4-statue-melody-studio-mybq2wvu",
         "n": "Enel - One Piece 1:6 / 1:4 Statue (Melody Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V5ytuYBoekQt6R_mRz6ba1798018249970.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
