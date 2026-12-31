@@ -45,12 +45,26 @@
   }
 
   // Días en que se cargaron pedidos viejos en bloque: ahí created_at no dice cuándo se compró.
+  // Los del 2022-01-01 sin fecha de venta son de fundadores: compras anteriores a 2022, sin más dato.
   const CARGAS = new Set(['2026-05-06', '2022-01-01']);
+  const dia = o => (o.created_at || '').slice(0, 10);
   function fechaDe(o) {
     if (o.fecha_venta) return o.fecha_venta.slice(0, 10);
-    const d = (o.created_at || '').slice(0, 10);
-    return d && !CARGAS.has(d) ? d : null;
+    if (dia(o) === '2022-01-01') return '2021-12-01';
+    return dia(o) && !CARGAS.has(dia(o)) ? dia(o) : null;
   }
+  // La fecha como la ve el cliente, con la precisión que realmente tenemos. Del Excel salió solo el mes
+  // (guardado como día 1), y de 2022 y 2023 solo el año.
+  function textoFecha(o) {
+    const f = fechaDe(o);
+    if (!f) return '';
+    if (f < '2022') return 'Antes de 2022';
+    const [a, m, d] = f.split('-').map(Number);
+    if (CARGAS.has(dia(o)) && d === 1) return a < 2024 ? String(a) : new Date(a, m - 1, 1).toLocaleDateString('es-GT', { month: 'long' }) + ' ' + a;
+    return (o.fecha_venta ? new Date(a, m - 1, d) : new Date(o.created_at)).toLocaleDateString('es-GT', { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+  // De lo más nuevo a lo más viejo; sin fecha, al final.
+  const porFecha = ordenes => [...(ordenes || [])].sort((a, b) => { const x = fechaDe(a) || '', y = fechaDe(b) || ''; return x < y ? 1 : x > y ? -1 : 0; });
 
   const contarPor = lista => { const m = new Map(); for (const x of lista) if (x) m.set(x, (m.get(x) || 0) + 1); return [...m].map(([nombre, n]) => ({ nombre, n })).sort((a, b) => b.n - a.n); };
   const lider = l => l.length && l[0].n > 1 && (!l[1] || l[1].n < l[0].n) ? l[0] : null; // sin empates
@@ -63,7 +77,7 @@
   // Compras por año, solo si casi todas tienen fecha y hay al menos dos años para comparar.
   function aniosDe(conFecha, total) {
     if (conFecha.length < total * .8) return null;
-    const l = contarPor(conFecha.map(x => x.f.slice(0, 4)));
+    const l = contarPor(conFecha.map(x => x.f < '2022' ? '2021' : x.f.slice(0, 4)));
     return l.length < 2 ? null : { lista: [...l].sort((a, b) => a.nombre - b.nombre), mejor: lider(l) };
   }
   // Altura aproximada (en metros) de una figura de pie en cada escala. Las 1:1 no cuentan: suelen ser cascos y bustos.
@@ -101,7 +115,7 @@
       const { o, f } = conFecha[0];
       // Solo es "la primera" si no hay otra del mismo día ni pedidos sin fecha.
       const segura = !cliente.fundador && conFecha.length === os.length && (!conFecha[1] || conFecha[1].f !== f);
-      primera = { producto: o.producto || '', marca: marcaDe(o.marca), anio: cliente.fundador ? null : f.slice(0, 4), segura };
+      primera = { producto: o.producto || '', marca: marcaDe(o.marca), anio: cliente.fundador || f < '2022' ? null : f.slice(0, 4), segura };
     }
     const entregadas = os.filter(o => o.entregado).length;
     return {
@@ -164,7 +178,7 @@
     } else {
       if (r.primera) ps.push({ luz: '#efbd66', html: `<p class="rc-chico">${r.primera.segura ? 'Todo empezó con' : 'Una de tus primeras figuras'}</p>
         <h2>${esc(r.primera.producto)}</h2>
-        <p>${r.fundador ? 'Estás con nosotros desde antes de 2022.' : `Corría el año ${r.primera.anio}.`}</p>` });
+        <p>${!r.primera.anio ? 'Estás con nosotros desde antes de 2022.' : `Corría el año ${r.primera.anio}.`}</p>` });
       const partes = [];
       if (!r.porVenir) partes.push('Todas ya en tu vitrina');
       else if (r.entregadas) partes.push(`<b>${r.entregadas}</b> ya en tu vitrina`);
@@ -178,10 +192,10 @@
       }
       if (r.anios) {
         const max = Math.max(...r.anios.lista.map(x => x.n)), m = r.anios.mejor;
-        const nombre = a => r.fundador && a === '2022' ? 'Hasta 2022' : a;
+        const nombre = a => a === '2021' ? 'Antes' : a;
         ps.push({ luz: '#5b6cff', html: `<p class="rc-chico">Tu colección, año por año</p>
           <div class="rc-anios">${r.anios.lista.map((x, i) => `<div class="${m && x.nombre === m.nombre ? 'mejor' : ''}" style="--h:${Math.round(x.n / max * 100)}%;--i:${i}"><b>${x.n}</b><i></i><span>${nombre(x.nombre)}</span></div>`).join('')}</div>
-          <h2>${!m ? 'Siempre a buen ritmo' : r.fundador && m.nombre === '2022' ? 'Empezaste con todo' : `${m.nombre} fue tu gran año`}</h2>` });
+          <h2>${!m ? 'Siempre a buen ritmo' : m.nombre === '2021' ? 'Empezaste con todo' : `${m.nombre} fue tu gran año`}</h2>` });
       }
       if (r.favoritas.length) {
         const f = r.favoritas[0];
@@ -426,5 +440,5 @@
     el.style.display = '';
   }
 
-  globalThis.uvRecorrido = { marcaDe, fechaDe, resumen, saludo, pantallas, imagen, montar };
+  globalThis.uvRecorrido = { marcaDe, fechaDe, textoFecha, porFecha, resumen, saludo, pantallas, imagen, montar };
 })();

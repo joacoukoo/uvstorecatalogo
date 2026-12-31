@@ -24,6 +24,20 @@ describe('recorrido', () => {
     expect(fechaDe(o({ created_at: '2026-05-06T15:00:00Z', fecha_venta: '2023-04-01' }))).toBe('2023-04-01');
     expect(fechaDe(o())).toBe('2026-10-01');
   });
+  it('muestra cada fecha con la precisión que tenemos', () => {
+    const t = globalThis.uvRecorrido.textoFecha, x = '2026-05-06T15:00:00Z';
+    expect(t(o({ created_at: x, fecha_venta: '2024-08-01' }))).toBe('agosto 2024');
+    expect(t(o({ created_at: x, fecha_venta: '2022-02-01' }))).toBe('2022');
+    expect(t(o({ created_at: x, fecha_venta: '2023-03-01' }))).toBe('2023');
+    expect(t(o({ created_at: x, fecha_venta: '2021-12-01' }))).toBe('Antes de 2022');
+    expect(t(o({ created_at: '2022-01-01T00:00:00Z' }))).toBe('Antes de 2022');
+    expect(t(o({ created_at: x }))).toBe('');
+    expect(t(o({ created_at: '2026-10-23T18:00:00Z' }))).toMatch(/23.*oct.*2026/);
+  });
+  it('ordena de lo más nuevo a lo más viejo, sin fecha al final', () => {
+    const l = globalThis.uvRecorrido.porFecha([o({ producto: 's', created_at: '2026-05-06' }), o({ producto: 'v', fecha_venta: '2021-12-01' }), o({ producto: 'n' })]);
+    expect(l.map(x => x.producto)).toEqual(['n', 'v', 's']);
+  });
   it('no cuenta canceladas y sin pedidos no hay recorrido', () => {
     expect(resumen(cli, [o({ estado: 'cancelada' })])).toBeNull();
     const r = resumen(cli, [o(), o({ entregado: true }), o({ estado: 'cancelada' })]);

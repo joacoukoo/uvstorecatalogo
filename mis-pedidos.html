@@ -108,7 +108,7 @@
 
   <script src="/rangos.js?v=20261025"></script>
   <script src="/recorrido-personajes.js?v=20261231"></script>
-  <script src="/recorrido.js?v=20261231"></script>
+  <script src="/recorrido.js?v=20261231b"></script>
   <script>
     const token = new URLSearchParams(location.search).get('t');
     const WA_TIENDA = '50230261622';
@@ -153,10 +153,6 @@
     function fmtQ(n) {
       return 'Q' + Number(n || 0).toLocaleString('es-GT', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     }
-    function fmtDate(dt) {
-      if (!dt) return '';
-      return new Date(dt).toLocaleDateString('es-GT', { day: '2-digit', month: 'short', year: 'numeric' });
-    }
     function estadoClass(o) { return categoriaDe(o).clase; }
     function estadoLabel(o) { return categoriaDe(o).etiqueta; }
     function renderOrden(o) {
@@ -182,7 +178,7 @@
             </div>
             <span class="estado ${estadoClass(o)}">${estadoLabel(o)}</span>
           </div>
-          <div class="fecha-row">${fmtDate(o.created_at)}</div>
+          <div class="fecha-row">${uvRecorrido.textoFecha(o)}</div>
           <div class="montos">
             <div class="monto-item">
               <div class="monto-label">Precio</div>
@@ -281,7 +277,7 @@
           f.style.display = '';
         }
 
-        ORDENES = data.ordenes || [];
+        ORDENES = uvRecorrido.porFecha(data.ordenes);
         CLIENTE = data.cliente.nombre || '';
         try { uvRecorrido.montar(document.getElementById('recorrido'), data.cliente, ORDENES); } catch (e) { console.error(e); }
         if (!ORDENES.length) {
