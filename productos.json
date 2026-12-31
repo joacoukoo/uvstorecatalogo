@@ -78796,6 +78796,67 @@
     "slug": "escalas-112-y-otros",
     "products": [
       {
+        "id": "voltron-precision-masterpiece-carbotix-mybu2phn",
+        "n": "Voltron Precision Masterpiece (Carbotix)",
+        "i": "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__1.jpg?v=1798566420",
+        "franquicia": "Anime",
+        "marca": "Blitzway",
+        "escala": "Sin escala",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "2900",
+        "fotos": [
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__1.jpg?v=1798566420",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__2.jpg?v=1798566420",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__3.jpg?v=1798566420",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__10.jpg?v=1798566416",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__11.jpg?v=1798566416",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__12.jpg?v=1798566416",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__18.jpg?v=1798566417",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__5.jpg?v=1798566416",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__7.jpg?v=1798566416",
+          "https://cdn.shopify.com/s/files/1/0618/7394/6666/files/BW_VOLTRON_Precision_Masterpiece__8.jpg?v=1798566416"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Blitzway presenta a Voltron en su línea Carbotix Precision Masterpiece, una figura articulada de tamaño compacto con los colores clásicos de Defender of the Universe. Los cinco leones se combinan para formar a Voltron sin necesidad de intercambiar piezas, con articulaciones de aleación die-cast y POM, estructura interna metálica y acabado metálico mate."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 18.2 cm (19.6 cm incluyendo las alas)."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Peso aproximado: 360 g."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Materiales: die-cast, ABS, metal, POM, PVC e imanes."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye Blazing Sword, versión con efecto de Blazing Sword, Space Cutter, rostro intercambiable rugiendo y base de exhibición con almacenamiento para 17 armas."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Código: BW-CA-11701."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado por el fabricante: primer trimestre de 2027. Sujeto a cambios."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-31",
+        "reserva": "580",
+        "entrega": "Q1 2027"
+      },
+      {
         "id": "spider-man-ver-2-0-ex-revoltech-amazing-yamaguchi--myat2ceh",
         "n": "Spider-Man Ver. 2.0 EX Revoltech Amazing Yamaguchi NR151",
         "i": "https://figure.itembox.cloud/product/014/000000001425/000000001425-01.jpg?size=xl&w=MTIwMA&t=20261124144126",
