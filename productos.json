@@ -43293,6 +43293,69 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "enel-one-piece-1-6-1-4-statue-melody-studio-mybq2wvu",
+        "n": "Enel - One Piece 1:6 / 1:4 Statue (Melody Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V5ytuYBoekQt6R_mRz6ba1798018249970.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Melody Studio",
+        "escala": "1:6 / 1:4",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "7700",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/V5ytuYBoekQt6R_mRz6ba1798018249970.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/OT0Dqshs2cJn_CbNfb8Ry1798018223023.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/VMcgxAKvyLwUmQKmLXbdl1798018223024.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/QwccmViuEB9stNKn1YvLS1798018223024.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/m_hZvINeVtQWDOKT3r77c1798018223024.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/-esZu8vCB3KXHuXrYyh8i1798018223024.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/1q-BX_mhEgagghNRINdX71798018223025.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/j3tRKCGONmw7xB6TiIUk11798018223025.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/R7zoFK_MPnYEAgU1GKr4h1798018223025.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Enel de One Piece fabricada por Melody Studio en resina y PU. Incorpora funciones de iluminación en el orbe de la mano, efectos eléctricos de los dedos y base en forma de vórtice."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Versión regular 1:6: 46.7 cm alto × 33.4 cm ancho × 28.4 cm fondo."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q2 2027."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pre-Orden, sin stock local."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-31",
+        "content_d": [
+          {
+            "t": "notion-text",
+            "x": "Versión 1:4: 70 cm alto × 50.1 cm ancho × 42.6 cm fondo. Resina y PU con iluminación en orbe, efectos de electricidad y base. Lanzamiento estimado Q2 2027."
+          }
+        ],
+        "precio_d": "13900",
+        "reserva": "1540",
+        "reserva_d": "2780",
+        "entrega": "Q2 2027",
+        "fotos_d": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/36tnru5IekoSxqYaRnUdb1798018256885.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ]
+      },
+      {
         "id": "white-ichigo-bleach-1-6-statue-flyleaf-studio-mybpwfq7",
         "n": "Ichigo Kurosaki & White Ichigo - Bleach 1:6 Statue (FlyLeaf Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/RDQI4tqkhW01kmYoz9JWE1798026675167.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
