@@ -352,11 +352,16 @@
     })(antes);
   }
 
+  // La música vive en recorrido-musica.js; si no cargó, el recorrido funciona igual, sin botón.
+  let musica = null;
+  const PARLANTE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="rc-ondas" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a7.8 7.8 0 0 1 0 11"/><path class="rc-tachado" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>';
+
   function abrir(r) {
     const ps = pantallas(r, new Date());
     const d = document.createElement('dialog'); d.className = 'rc'; d.setAttribute('aria-label', 'Tu recorrido en UV Store');
     d.innerHTML = `<canvas class="rc-polvo" aria-hidden="true"></canvas><div class="rc-barras">${ps.map(() => '<i></i>').join('')}</div>
       <button type="button" class="rc-x" data-cerrar aria-label="Cerrar">✕</button>
+      ${musica ? `<button type="button" class="rc-musica" data-musica aria-label="Música" aria-pressed="${musica.activa()}">${PARLANTE}</button>` : ''}
       <div class="rc-escena" aria-live="polite"></div>
       <div class="rc-nav"><button type="button" data-atras>Atrás</button><button type="button" class="rc-principal" data-seguir></button></div>`;
     document.body.append(d);
@@ -410,6 +415,7 @@
     d.addEventListener('click', e => {
       const t = e.target;
       if (t.closest('[data-cerrar]')) d.close();
+      else if (t.closest('[data-musica]')) t.closest('[data-musica]').setAttribute('aria-pressed', musica.alternar());
       else if (t.closest('[data-compartir]')) compartir(t.closest('[data-compartir]'));
       else if (t.closest('[data-atras]')) volver();
       else if (t.closest('[data-opcion]')) responder(t.closest('[data-opcion]'));
@@ -422,9 +428,10 @@
       p.style.transform = `rotateY(${(e.clientX / d.clientWidth - .5) * 50}deg) rotateX(${(.5 - e.clientY / d.clientHeight) * 34}deg)`;
     });
     d.addEventListener('keydown', e => { if (e.key === 'ArrowRight') avanzar(); else if (e.key === 'ArrowLeft') volver(); });
-    d.addEventListener('close', () => { d.remove(); document.documentElement.style.overflow = ''; });
+    d.addEventListener('close', () => { if (musica) musica.cerrar(); d.remove(); document.documentElement.style.overflow = ''; });
     document.documentElement.style.overflow = 'hidden';
     mostrar(0); d.showModal(); polvo(d); seguir.focus({ preventScroll: true });
+    if (musica) musica.abrir();
   }
 
   const VISTO = 'uv-recorrido-visto';
@@ -433,6 +440,7 @@
     el.innerHTML = `<button type="button" class="rc-entrada"><span class="rc-mini">${CAJA}</span>
       <span><b>${r.unica ? 'Así empezó tu colección' : 'Mirá tu historia de coleccionista'}</b><small>${r.unica ? 'Tocá para verlo' : '¿De qué team sos? Descubrilo'}</small></span><i>▶</i></button>`;
     const b = el.firstElementChild;
+    if (!musica && globalThis.uvMusica) { const m = uvMusica.crear(window); if (m.disponible) musica = m; }
     // Titila hasta que lo abren por primera vez en ese teléfono.
     let visto = false; try { visto = !!localStorage.getItem(VISTO); } catch {}
     b.classList.toggle('llama', !visto);
