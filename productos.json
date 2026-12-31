@@ -43293,6 +43293,54 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "kim-dokja-omniscient-reader-s-viewpoint-statue-uto-mybq71n1",
+        "n": "Kim Dokja - Omniscient Reader’s Viewpoint Statue (Utopia Studio)",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z5qQZg8HUKO46txfwQ-wS1798022261018.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Utopia Studio",
+        "escala": "No anunciada",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4200",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z5qQZg8HUKO46txfwQ-wS1798022261018.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua de Kim Dokja de Omniscient Reader’s Viewpoint, fabricada por Utopia Studio en resina, PU y ABS. Efectos de iluminación LED en portarretrato y bloque de cristal de energía de la base."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: 35 cm alto × 27 cm ancho × 19 cm fondo."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala no anunciada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Incluye tarjeta transparente del personaje como bonus individual."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q2 2027."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Pre-Orden, no stock local."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2026-12-31",
+        "reserva": "840",
+        "entrega": "Q2 2027"
+      },
+      {
         "id": "lucy-david-martinez-cyberpunk-edgerunners-1-5-stat-mybq51qm",
         "n": "Lucy & David Martinez - Cyberpunk Edgerunners 1:5 Statue (Absurd Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6A89fqLcMgkHBSxaYgjJa1798017713451.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
