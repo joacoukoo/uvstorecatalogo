@@ -43350,10 +43350,35 @@
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2027-01-01",
         "reserva": "900",
-        "entrega": "Q3 2027 (estimado)"
+        "entrega": "Q3 2027 (estimado)",
+        "variantes": [
+          {
+            "label": "D Deluxe",
+            "precio": "10300",
+            "reserva": "2060",
+            "escala": "1:6",
+            "detalle": "Figura + base diorama + Capricorn; 65 × 28 × 30 cm sin standee"
+          },
+          {
+            "label": "Roman Regular",
+            "precio": "4100",
+            "reserva": "820",
+            "escala": "1:6",
+            "detalle": "Figura sola; 18 × 18 × 17 cm"
+          },
+          {
+            "label": "Roman Deluxe",
+            "precio": "7500",
+            "reserva": "1500",
+            "escala": "1:6",
+            "detalle": "Figura + base diorama; 30 × 27 × 35 cm"
+          }
+        ],
+        "label_base": "D Regular",
+        "detalle_base": "Figura + standee Capricorn; 24 × 16.5 × 21 cm sin standee",
+        "agotado_d": false
       },
       {
         "id": "loong-tianlie-legend-of-iron-wings-aurora-1-72-sta-myd668gp",
