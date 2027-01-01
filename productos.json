@@ -43293,6 +43293,69 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "d-roman-cyberpunk-edgerunners-2-1-6-statue-myd6a485",
+        "n": "D & Roman - Cyberpunk: Edgerunners 2 1:6 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_9XweKU6Q-avfHfQlTvwR1796886319194.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "BARD Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "4500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_9XweKU6Q-avfHfQlTvwR1796886319194.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/YAuw3DRBebrz_2Md4AwT61796886326537.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/rddJGWws1a4TryN-RajHF1796886331819.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/6Q1pR3eLyhI7Dd2l_Ac1g1796886335913.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatuas coleccionables de D y Roman, Cyberpunk: Edgerunners 2, BARD Studio. Cada opción se vende por separado."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala 1:6; resina importada y PU."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "D Regular: figura y standee acrílico Capricorn, 24 × 16.5 × 21 cm sin standee."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "D Deluxe: figura, base diorama y standee Capricorn, 65 × 28 × 30 cm sin standee."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Roman Regular: figura, 18 × 18 × 17 cm."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Roman Deluxe: figura y base diorama, 30 × 27 × 35 cm."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Medidas: largo × profundidad × alto."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado Q3 2027."
+          },
+          {
+            "t": "notion-text",
+            "x": "Fotos de las cuatro versiones; seleccioná la correspondiente."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2027-01-01",
+        "reserva": "900",
+        "entrega": "Q3 2027 (estimado)"
+      },
+      {
         "id": "loong-tianlie-legend-of-iron-wings-aurora-1-72-sta-myd668gp",
         "n": "Loong Tianlie - Legend of Iron Wings: Aurora 1/72 Statue",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EqMje69pGPdulYl9RpA4I1798221441499.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
