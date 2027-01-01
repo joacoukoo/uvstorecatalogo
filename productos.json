@@ -43293,6 +43293,71 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "loong-tianlie-legend-of-iron-wings-aurora-1-72-sta-myd668gp",
+        "n": "Loong Tianlie - Legend of Iron Wings: Aurora 1/72 Statue",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EqMje69pGPdulYl9RpA4I1798221441499.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Otros",
+        "marca": "MadMuse Studio",
+        "escala": "1:72",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "5600",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/EqMje69pGPdulYl9RpA4I1798221441499.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/0qBn-yu0x2bJmb5c_xxd31798221419016.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/S1_su-r245Yi5QlLgKvqs1798221436037.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/rhuUEck_dhc_BAJBGlQ891798221314772.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/BgqylAE65KsvQI6fcMtJX1798221314773.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/nN9zN4VDsOZ9E1-i7VsgB1798221314774.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/mL5kV10jVT24tUdll43eE1798221314774.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/yiV1tg-4inVIM9nmC0JFd1798221314774.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/ORGfb3XKsaCls31_eKfMa1798221314774.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/_Lj0NMDCCZpvPPQUWg-W11798221314775.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Estatua coleccionable licenciada de Loong Tianlie (Legend of Iron Wings: Aurora) de MadMuse Studio."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala 1:72."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y compuesto PU."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Estatua sola: 24.5 × 19 × 14.7 cm (alto × ancho × profundidad)."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base decorativa sola: 5.5 × 25.4 × 21.8 cm; no incluye la estatua."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Combo estatua + base: 30 × 25.4 × 21.8 cm."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: tercer trimestre de 2027."
+          },
+          {
+            "t": "notion-text",
+            "x": "Las fotos muestran las distintas configuraciones; elegí la opción correspondiente."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2027-01-01",
+        "reserva": "1120",
+        "entrega": "Q3 2027 (estimado)"
+      },
+      {
         "id": "kim-dokja-omniscient-reader-s-viewpoint-statue-uto-mybq71n1",
         "n": "Kim Dokja & Yoo Joonghyuk - Omniscient Reader’s Viewpoint Statue (Utopia Studio)",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/z5qQZg8HUKO46txfwQ-wS1798022261018.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
