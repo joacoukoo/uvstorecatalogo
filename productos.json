@@ -43352,10 +43352,28 @@
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2027-01-01",
         "reserva": "1120",
-        "entrega": "Q3 2027 (estimado)"
+        "entrega": "Q3 2027 (estimado)",
+        "variantes": [
+          {
+            "label": "Base sola (sin estatua)",
+            "precio": "1900",
+            "reserva": "380",
+            "escala": "1:72",
+            "detalle": "Base decorativa de 5.5 × 25.4 × 21.8 cm. No incluye figura"
+          },
+          {
+            "label": "Combo estatua + base",
+            "precio": "7500",
+            "reserva": "1500",
+            "escala": "1:72",
+            "detalle": "Incluye estatua y base decorativa; medidas totales 30 × 25.4 × 21.8 cm"
+          }
+        ],
+        "label_base": "Estatua sola",
+        "detalle_base": "24.5 × 19 × 14.7 cm; no incluye base decorativa adicional",
+        "agotado_d": false
       },
       {
         "id": "kim-dokja-omniscient-reader-s-viewpoint-statue-uto-mybq71n1",
