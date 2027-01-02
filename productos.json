@@ -39112,22 +39112,13 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "3300",
-        "precio_d": "",
         "reserva": "660",
         "entrega": "Agosto 2026",
         "cantidad": "2",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura auténtica y detallada del piloto de caza TIE de Star Wars: Episodio IV Una Nueva Esperanza. Esta réplica premium captura todos los detalles del icónico uniforme imperial con una precisión excepcional."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,135. Precio regular (tarjeta): Q3,300.\n\nDescripción\nFigura auténtica y detallada del piloto de caza TIE de Star Wars: Episodio IV Una Nueva Esperanza. Esta réplica premium captura todos los detalles del icónico uniforme imperial con una precisión excepcional.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -39142,7 +39133,7 @@
             "x": "Puntos de articulación: Más de 30"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Disfraz y Armadura"
           },
           {
@@ -39178,7 +39169,7 @@
             "x": "Dos accesorios para cinturón acoplables"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Manos Intercambiables"
           },
           {
@@ -39194,7 +39185,7 @@
             "x": "Un par de manos gesticulares"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Armas y Accesorios"
           },
           {
@@ -39215,10 +39206,9 @@
           }
         ],
         "id": "tie-fighter-pilot",
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914268/hot-toys-star-wars-tie-fighter-pilot-sixth-scale-figure-gallery-67c72475be379.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914268/hot-toys-star-wars-tie-fighter-pilot-sixth-scale-figure-scale-67c7263fe8a8c.jpg",
@@ -39229,7 +39219,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914268/hot-toys-star-wars-tie-fighter-pilot-sixth-scale-figure-gallery-67c72477dcb32.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914268/hot-toys-star-wars-tie-fighter-pilot-sixth-scale-figure-gallery-67c7247846bf3.jpg"
         ],
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Blade",
