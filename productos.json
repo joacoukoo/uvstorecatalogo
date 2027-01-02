@@ -6004,14 +6004,11 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "2900",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
             "t": "notion-text",
-            "x": "Hot Toys | Star Wars: The Bad Batch™ | Escala 1/6 Reconocidos por suentrenamiento excepcional y habilidades de combate, losClone Commandosse encuentran entre los soldados más élite del Ejército Clon. Equipados conarmadura pesaday rifles bláster de alto poder, son enviados a lasmisiones más peligrosasen nombre de la República. Aunque comparten el mismo origen, cada Clone Commando vive experiencias únicas y enfrenta batallas personales ocultas tras su armadura. Continuando la expansión de la línea coleccionable de Star Wars,SideshowyHot Toyspresentan elClone Commando Sixth Scale Collectible Figure, inspirado en su aparición enStar Wars: The Bad Batch. Esta figura en escala 1/6 destaca por suarmadura finamente desarrollada,casco con iluminación LED, mochila militar pesada, armamento completo y una base de exhibición temática."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,755. Precio regular (tarjeta): Q2,900.\n\nHot Toys | Star Wars: The Bad Batch™ | Escala 1/6 Reconocidos por suentrenamiento excepcional y habilidades de combate, losClone Commandosse encuentran entre los soldados más élite del Ejército Clon. Equipados conarmadura pesaday rifles bláster de alto poder, son enviados a lasmisiones más peligrosasen nombre de la República. Aunque comparten el mismo origen, cada Clone Commando vive experiencias únicas y enfrenta batallas personales ocultas tras su armadura. Continuando la expansión de la línea coleccionable de Star Wars,SideshowyHot Toyspresentan elClone Commando Sixth Scale Collectible Figure, inspirado en su aparición enStar Wars: The Bad Batch. Esta figura en escala 1/6 destaca por suarmadura finamente desarrollada,casco con iluminación LED, mochila militar pesada, armamento completo y una base de exhibición temática."
           },
           {
             "t": "notion-bulleted-list",
@@ -6034,10 +6031,9 @@
             "x": "Mochila militar pesadaconsistema magnético2 detonadores térmicosBase de exhibicióncon logo de Star Wars y placa con el nombre del personaje"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913610/hot-toys-star-wars-clone-commando-sixth-scale-figure-gallery-671a61fdd99fa.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913610/hot-toys-star-wars-clone-commando-sixth-scale-figure-scale-671a63c0b0d13.jpg",
@@ -6048,7 +6044,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913610/hot-toys-star-wars-clone-commando-sixth-scale-figure-gallery-671a620005bbc.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913610/hot-toys-star-wars-clone-commando-sixth-scale-figure-gallery-671a62008eb30.jpg"
         ],
-        "id": "clone-commando"
+        "id": "clone-commando",
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Captain Carter",
