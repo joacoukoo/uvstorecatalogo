@@ -3661,25 +3661,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/shadow-trooper",
         "marca": "Hot Toys",
         "escala": "1:6 - 30CM",
-        "estado": "Sellado",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "2800",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura auténtica y detallada de Shadow Trooper de Star Wars en sexta escala. Esta representación premium del icónico personaje captura todos los detalles característicos con una armadura de negro brillante y efectos de envejecimiento."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,660. Precio regular (tarjeta): Q2,800.\n\nDescripción\nFigura auténtica y detallada de Shadow Trooper de Star Wars en sexta escala. Esta representación premium del icónico personaje captura todos los detalles característicos con una armadura de negro brillante y efectos de envejecimiento.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -3694,7 +3683,7 @@
             "x": "Puntos de articulación: más de 30"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -3754,7 +3743,7 @@
             "x": "Un (1) panel de pared de diodrama de la Estrella de la Muerte iluminado con LED"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -3778,10 +3767,9 @@
             "x": "Diorama de la Estrella de la Muerte mide aproximadamente 35 cm de alto x 15 cm de ancho"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913222/shadow-trooper-with-death-star-environment_star-wars_gallery_6633bb5cca74c.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913222/shadow-trooper-with-death-star-environment_star-wars_scale_6633bb6477046.jpg",
@@ -3793,7 +3781,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913222/shadow-trooper-with-death-star-environment_star-wars_gallery_6633bb5fc1343.jpg"
         ],
         "id": "shadow-trooper",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Batman vs Superman Deluxe Edition",
