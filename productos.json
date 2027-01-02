@@ -35545,24 +35545,15 @@
         "marca": "Hot Toys",
         "escala": "1:6 - 30CM",
         "estado": "Nuevo",
-        "disp": "Pre Orden",
+        "disp": "Vendido",
         "precio": "3700",
-        "precio_d": "",
         "reserva": "Q740",
         "entrega": "Febrero 2027",
-        "cantidad": "",
+        "cantidad": "0",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de sexta escala de Mister Fantástico, con la imagen auténtica y detallada de Pedro Pascal en su rol como Mister Fantástico en Los Cuatro Fantásticos: Primeros Pasos. Esta figura coleccionable premium presenta dos cuerpos intercambiables que permiten hasta 4 modos de visualización diferentes."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "Descripción\nFigura de sexta escala de Mister Fantástico, con la imagen auténtica y detallada de Pedro Pascal en su rol como Mister Fantástico en Los Cuatro Fantásticos: Primeros Pasos. Esta figura coleccionable premium presenta dos cuerpos intercambiables que permiten hasta 4 modos de visualización diferentes.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -35581,7 +35572,7 @@
             "x": "Puntos de articulación: más de 30 en el cuerpo articulado"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -35601,7 +35592,7 @@
             "x": "Cuerpo de estatua esculpida diseñado para replicar su capacidad de estiramiento"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -35650,8 +35641,6 @@
           }
         ],
         "id": "mr-fantastic",
-        "precio_orig": "",
-        "yt": "",
         "franquicia": "Marvel",
         "destacado": false,
         "oferta": false,
@@ -35665,7 +35654,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914699/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-687a7660bd2ac.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914699/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-687a766110ca5.jpg"
         ],
-        "content_ok": true
+        "content_ok": true,
+        "agotado": true,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Human Torch",
