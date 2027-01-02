@@ -7498,25 +7498,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/luke-skywalker-deluxe",
         "marca": "Sideshow",
         "escala": "1:6 - 30CM",
-        "estado": "Exhibido - Excelente Estado",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "2500",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "\"No me pasaré al lado oscuro. Has fracasado, alteza. Soy un Jedi, como mi padre antes que yo.\" La Fuerza acompaña a esta espectacular figura de Luke Skywalker, inspirada en Star Wars: Episodio VI – El Retorno del Jedi. Esta versión Deluxe recorre el viaje completo de Luke en la película, ofreciendo tres apariencias distintivas para recrear escenas clave de la saga: desde su infiltración en el palacio de Jabba hasta su enfrentamiento final contra Darth Vader. Esta figura permite múltiples configuraciones gracias a su amplio set de vestuario, retratos y manos intercambiables."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,375. Precio regular (tarjeta): Q2,500.\n\nDescripción\n\"No me pasaré al lado oscuro. Has fracasado, alteza. Soy un Jedi, como mi padre antes que yo.\" La Fuerza acompaña a esta espectacular figura de Luke Skywalker, inspirada en Star Wars: Episodio VI – El Retorno del Jedi. Esta versión Deluxe recorre el viaje completo de Luke en la película, ofreciendo tres apariencias distintivas para recrear escenas clave de la saga: desde su infiltración en el palacio de Jabba hasta su enfrentamiento final contra Darth Vader. Esta figura permite múltiples configuraciones gracias a su amplio set de vestuario, retratos y manos intercambiables.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -7531,7 +7520,7 @@
             "x": "Fabricante: Sideshow Collectibles"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Configuraciones incluidas"
           },
           {
@@ -7547,7 +7536,7 @@
             "x": "Luke Caballero Jedi"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Retratos intercambiables"
           },
           {
@@ -7559,7 +7548,7 @@
             "x": "Luke con casco de comando de Endor"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Manos intercambiables (11)"
           },
           {
@@ -7607,7 +7596,7 @@
             "x": "Mano derecha con guante – agarre"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Vestuario"
           },
           {
@@ -7635,7 +7624,7 @@
             "x": "Botas negras articuladas"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Armas y accesorios"
           },
           {
@@ -7647,7 +7636,7 @@
             "x": "Pistola bláster DL-18"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características destacadas"
           },
           {
@@ -7663,10 +7652,9 @@
             "x": "Múltiples configuraciones para recrear escenas clave de la película"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/100190/luke-skywalker-deluxe_star-wars_gallery_5c54cc651a7b0.jpg",
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/100190/luke-skywalker-deluxe_star-wars_gallery_5c54cc65a7330.jpg",
@@ -7678,7 +7666,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/100190/luke-skywalker-deluxe_star-wars_gallery_5c54cc69dea7b.jpg"
         ],
         "id": "luke-skywalker-deluxe",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Dragon Balls – Life Size Earth (1:1)",
