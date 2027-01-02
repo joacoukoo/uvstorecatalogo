@@ -21344,7 +21344,7 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Experimenta la maestría de Saesee Tiin en esta figura de colección premium de Hot Toys que captura al Jedi Twi'lek en su armadura de clon con detalles cinematográficos impecables. Con cabezas intercambiables, cuerpo articulado de 30 puntos y un sable de luz LED funcional, esta pieza limitada a 2,000 unidades es imprescindible para coleccionistas de Star Wars. Cada detalle, desde el weathering realista hasta las manos intercambiables, refleja el compromiso de Hot Toys con la excelencia."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,945. Precio regular (tarjeta): Q3,100.\n\nExperimenta la maestría de Saesee Tiin en esta figura de colección premium de Hot Toys que captura al Jedi Twi'lek en su armadura de clon con detalles cinematográficos impecables. Con cabezas intercambiables, cuerpo articulado de 30 puntos y un sable de luz LED funcional, esta pieza limitada a 2,000 unidades es imprescindible para coleccionistas de Star Wars. Cada detalle, desde el weathering realista hasta las manos intercambiables, refleja el compromiso de Hot Toys con la excelencia."
           },
           {
             "t": "notion-bulleted-list",
@@ -21420,13 +21420,14 @@
           }
         ],
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-05-13",
         "reserva": "720",
         "entrega": "Nov. 2026",
-        "cantidad": "1"
+        "cantidad": "1",
+        "agotado": false
       },
       {
         "id": "ezra-bridger-mp4e87bh",
