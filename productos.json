@@ -15087,7 +15087,7 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Domina tu colección con el Stormtrooper Squad Leader de HONO Studio, una figura de acción premium en escala 1:6 que captura la precisión militar del Imperio Galáctico. Con su icónico armadura blanca, hombreras naranjas distintivas y arsenal completo, esta pieza de lujo es obligatoria para cualquier fan de Star Wars. Cada detalle ha sido meticulosamente elaborado para ofrecerte una figura de museum quality que destaca en cualquier vitrina."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,090. Precio regular (tarjeta): Q2,200.\n\nDomina tu colección con el Stormtrooper Squad Leader de HONO Studio, una figura de acción premium en escala 1:6 que captura la precisión militar del Imperio Galáctico. Con su icónico armadura blanca, hombreras naranjas distintivas y arsenal completo, esta pieza de lujo es obligatoria para cualquier fan de Star Wars. Cada detalle ha sido meticulosamente elaborado para ofrecerte una figura de museum quality que destaca en cualquier vitrina."
           },
           {
             "t": "notion-bulleted-list",
@@ -15143,7 +15143,7 @@
           }
         ],
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
