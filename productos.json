@@ -35666,24 +35666,15 @@
         "marca": "Hot Toys",
         "escala": "1:6 - 30CM",
         "estado": "Nuevo",
-        "disp": "Pre Orden",
+        "disp": "Vendido",
         "precio": "3400",
-        "precio_d": "",
         "reserva": "Q680",
         "entrega": "Febrero 2027",
-        "cantidad": "2",
+        "cantidad": "0",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de sexta escala de la Antorcha Humana (Human Torch) basada en la interpretación de Joseph Quinn del personaje en Los Cuatro Fantásticos: Primeros Pasos. Una réplica auténtica y detallada del superhéroe con tecnología de articulación avanzada."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "Descripción\nFigura de sexta escala de la Antorcha Humana (Human Torch) basada en la interpretación de Joseph Quinn del personaje en Los Cuatro Fantásticos: Primeros Pasos. Una réplica auténtica y detallada del superhéroe con tecnología de articulación avanzada.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -35698,7 +35689,7 @@
             "x": "Puntos de articulación: 30"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -35730,7 +35721,7 @@
             "x": "Soporte de figura especialmente diseñado con logo, silueta y placa de nombre de The Fantastic Four: First Steps"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -35747,8 +35738,6 @@
           }
         ],
         "id": "human-torch",
-        "precio_orig": "",
-        "yt": "",
         "franquicia": "Marvel",
         "destacado": false,
         "oferta": false,
@@ -35762,7 +35751,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914702/hot-toys-marvel-human-torch-sixth-scale-figure-gallery-68d6c3cd3efe7.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914702/hot-toys-marvel-human-torch-sixth-scale-figure-gallery-68d6c3cd88a3a.jpg"
         ],
-        "content_ok": true
+        "content_ok": true,
+        "agotado": true,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "The Thing",
