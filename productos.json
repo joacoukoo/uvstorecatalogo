@@ -1902,25 +1902,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/arc-trooper-fives",
         "marca": "Hot Toys",
         "escala": "1:6 - 30CM",
-        "estado": "Sellado",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "3200",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de sexta escala del soldado ARC Trooper Fives de la serie Star Wars: The Clone Wars. Esta figura presenta una imagen auténtica y detallada del personaje con expresión facial precisa, peinado, barba, textura detallada de la piel y tatuajes característicos."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,040. Precio regular (tarjeta): Q3,200.\n\nDescripción\nFigura de sexta escala del soldado ARC Trooper Fives de la serie Star Wars: The Clone Wars. Esta figura presenta una imagen auténtica y detallada del personaje con expresión facial precisa, peinado, barba, textura detallada de la piel y tatuajes característicos.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -1935,7 +1924,7 @@
             "x": "Puntos de articulación: Más de 30"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -1999,7 +1988,7 @@
             "x": "Soporte para figuras con logo de Star Wars y placa del personaje"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -2023,10 +2012,9 @@
             "x": "Accesorios con función magnética"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913577/arc-trooper-fives_star-wars_gallery_66878f47e4f26.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913577/arc-trooper-fives_star-wars_scale_668c1e5dc358c.jpg",
@@ -2038,7 +2026,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913577/arc-trooper-fives_star-wars_gallery_66878f4a44568.jpg"
         ],
         "id": "arc-trooper-fives",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Spider-Man (Black Suit)",
