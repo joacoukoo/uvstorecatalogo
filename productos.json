@@ -10669,6 +10669,72 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "mr-fantastic-avengers-doomsday-mye0xype",
+        "n": "Mr. Fantastic (Avengers: Doomsday)",
+        "i": "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b185488d59fc.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3800",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b185488d59fc.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-scale-6b18548bf2ac8.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b185489326c9.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b18548988cea.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b185489d2d2c.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b18548a21b85.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b18548a664da.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b18548ada1c1.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b18548b29988.jpg",
+          "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b18548b6bffd.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Figura Hot Toys de Mister Fantastic (Reed Richards), basada en la aparicion de Pedro Pascal en Avengers: Doomsday. Incluye dos cuerpos intercambiables para exhibir al personaje en poses clásicas y con sus poderes elásticos."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cuerpo articulado de aproximadamente 30 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cuerpo esculpido de aproximadamente 40 cm con brazo izquierdo elástico flexible"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escultura facial con ojos de movimiento independiente"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Manos intercambiables, incluyendo manos agrandadas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Traje de los Cuatro Fantásticos y chaqueta"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base de exhibición con logo Avengers: Doomsday y brazo de Sentinel dañado"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2027-01-02",
+        "reserva": "760",
+        "entrega": "Dic. 2027",
+        "cantidad": "2"
+      },
+      {
         "id": "mystique-avengers-doomsday-mye0xd7r",
         "n": "Mystique (Avengers: Doomsday)",
         "i": "https://www.sideshow.com/storage/product-images/916380/hot-toys-marvel-mystique-sixth-scale-figure-gallery-6b1898c9c4270.jpg",
