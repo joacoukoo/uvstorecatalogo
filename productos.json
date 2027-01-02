@@ -10669,6 +10669,68 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "the-thing-avengers-doomsday-mye0yify",
+        "n": "The Thing (Avengers: Doomsday)",
+        "i": "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed1c151a.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3600",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed1c151a.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-scale-6b185ed5ace0e.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed23ffa9.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed2886b8.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed2d5a8c.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed32d1da.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed3a6b1f.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed427f16.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed497a15.jpg",
+          "https://www.sideshow.com/storage/product-images/916377/hot-toys-marvel-the-thing-sixth-scale-figure-gallery-6b185ed5168fc.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Figura Hot Toys de The Thing (Ben Grimm), basada en Avengers: Doomsday. Captura el aspecto rocoso de Ebon Moss-Bachrach con un cuerpo articulado y uniforme de los Cuatro Fantásticos."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: aproximadamente 31,5 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cabeza esculpida con ojos de movimiento independiente"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Manos intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Uniforme azul y blanco, cinturón y botas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base diorama con placa de acero deformada y escombros"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2027-01-02",
+        "reserva": "720",
+        "entrega": "Dic. 2027",
+        "cantidad": "2"
+      },
+      {
         "id": "mr-fantastic-avengers-doomsday-mye0xype",
         "n": "Mr. Fantastic (Avengers: Doomsday)",
         "i": "https://www.sideshow.com/storage/product-images/916376/hot-toys-marvel-mister-fantastic-sixth-scale-figure-gallery-6b185488d59fc.jpg",
