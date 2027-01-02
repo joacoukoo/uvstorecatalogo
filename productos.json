@@ -35393,7 +35393,7 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "4500",
-        "cantidad": "0",
+        "cantidad": "1",
         "content": [
           {
             "t": "notion-text",
@@ -35477,7 +35477,7 @@
           "https://www.sideshow.com/storage/product-images/914703/hot-toys-marvel-galactus-jumbo-sofvi-collectible-figure-gallery-687ac9b468ba9.jpg"
         ],
         "content_ok": true,
-        "agotado": true,
+        "agotado": false,
         "agotado_r": false,
         "agotado_d": false
       },
