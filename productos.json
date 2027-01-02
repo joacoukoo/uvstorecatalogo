@@ -31224,14 +31224,13 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "3200",
-        "precio_d": "",
         "reserva": "Q640",
         "entrega": "Octubre 2026",
         "cantidad": "2",
         "content": [
           {
             "t": "notion-text",
-            "x": "Hot Toys – Life-Size Masterpiece Series – The Mandalorian & Grogu Hot Toys presenta alAnzellan Droidsmithen escala real, inspirado en su aparición enThe Mandalorian & Grogu, capturando a la perfección el carisma y detalle de estos pequeños pero talentosos mecánicos del universo Star Wars. A pesar de su tamaño reducido, los Anzellans son expertos en reparación y reprogramación de droides, y esta figura refleja ese carácter único con un nivel de realismo sobresaliente. El head sculpt muestra una expresión fiel a pantalla, con arrugas detalladas y cabello en fibra (cejas y barba) que aporta un acabado más natural. El cuerpo, fabricado en vinilo suave, permite recrear sus gestos característicos gracias a sus puntos de articulación. Además, incluye herramientas propias de su oficio, reforzando su identidad como técnico dentro del universo Mandaloriano. Línea:Life-Size Masterpiece Series Fabricante:Hot Toys Tipo:Life-Size Figure Género:Sci-fi / Pop Culture / Action Adventure Afiliación:The M"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,040. Precio regular (tarjeta): Q3,200.\n\nHot Toys – Life-Size Masterpiece Series – The Mandalorian & Grogu Hot Toys presenta alAnzellan Droidsmithen escala real, inspirado en su aparición enThe Mandalorian & Grogu, capturando a la perfección el carisma y detalle de estos pequeños pero talentosos mecánicos del universo Star Wars. A pesar de su tamaño reducido, los Anzellans son expertos en reparación y reprogramación de droides, y esta figura refleja ese carácter único con un nivel de realismo sobresaliente. El head sculpt muestra una expresión fiel a pantalla, con arrugas detalladas y cabello en fibra (cejas y barba) que aporta un acabado más natural. El cuerpo, fabricado en vinilo suave, permite recrear sus gestos característicos gracias a sus puntos de articulación. Además, incluye herramientas propias de su oficio, reforzando su identidad como técnico dentro del universo Mandaloriano. Línea:Life-Size Masterpiece Series Fabricante:Hot Toys Tipo:Life-Size Figure Género:Sci-fi / Pop Culture / Action Adventure Afiliación:The M"
           },
           {
             "t": "notion-bulleted-list",
@@ -31247,11 +31246,9 @@
           }
         ],
         "id": "anzellan-droidsmith-life-size",
-        "precio_orig": "",
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/915302/hot-toys-star-wars-anzellan-droidsmith-life-size-figure-gallery-69c156f8b0f2d.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/915302/hot-toys-star-wars-anzellan-droidsmith-life-size-figure-scale-69c158b398a7f.jpg",
@@ -31262,7 +31259,9 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/915302/hot-toys-star-wars-anzellan-droidsmith-life-size-figure-gallery-69c156fa6e115.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/915302/hot-toys-star-wars-anzellan-droidsmith-life-size-figure-gallery-69c156fac1b98.jpg"
         ],
-        "agotado": false
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Grogu™ – Accessories Set",
