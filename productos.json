@@ -11865,7 +11865,7 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Figura de sexta escala de Boba Fett con la armadura repintada que luce en The Mandalorian. Casco con telémetro articulado, jetpack con desgaste y efecto de lanzallamas. Collector Edition."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,470. Precio regular (tarjeta): Q2,600.\n\nFigura de sexta escala de Boba Fett con la armadura repintada que luce en The Mandalorian. Casco con telémetro articulado, jetpack con desgaste y efecto de lanzallamas. Collector Edition."
           },
           {
             "t": "notion-bulleted-list",
@@ -11913,7 +11913,7 @@
           }
         ],
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
