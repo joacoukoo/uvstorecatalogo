@@ -38446,22 +38446,13 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "3600",
-        "precio_d": "",
         "reserva": "Q720",
         "entrega": "Noviembre 2026",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de la sexta escala del Soldado de Rango de la Temporada 2 de Star Wars: Andor. Una representación auténtica y detallada de este icónico personaje con apariencia especialmente trabajada."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,420. Precio regular (tarjeta): Q3,600.\n\nDescripción\nFigura de la sexta escala del Soldado de Rango de la Temporada 2 de Star Wars: Andor. Una representación auténtica y detallada de este icónico personaje con apariencia especialmente trabajada.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -38476,7 +38467,7 @@
             "x": "Puntos de articulación: Más de 30 puntos de articulación"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -38516,7 +38507,7 @@
             "x": "Soporte para figuras con logo de Star Wars y placa del personaje"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -38537,10 +38528,9 @@
           }
         ],
         "id": "range-trooper",
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914462/other--range-trooper-8-inch-figure-gallery-680a64105a185.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914462/other--range-trooper-8-inch-figure-scale-680a641440ee6.jpg",
@@ -38551,7 +38541,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914462/other--range-trooper-8-inch-figure-gallery-680a641261936.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914462/other--range-trooper-8-inch-figure-gallery-680a6412bcad2.jpg"
         ],
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Scarecrow (2.0)",
