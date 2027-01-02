@@ -24326,7 +24326,7 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Figura de colección premium de Hot Toys que captura la esencia amenazante del Imperial Remnant AT-RT Driver de Star Wars: The Mandalorian & Grogu. Con detalles de envejecimiento experto, armadura desarrollada específicamente y textura realista, esta figura de 30 cm es una pieza imprescindible para coleccionistas que buscan autenticidad y precisión cinematográfica. Equipada con accesorios temáticos de nieve y armas de combate, representa la sofisticación técnica característica de Hot Toys."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,945 (regular). Precio regular (tarjeta): Q3,100. Deluxe con AT-RT: Q5,700 por transferencia o depósito / Q6,000 precio regular.\n\nFigura de colección premium de Hot Toys que captura la esencia amenazante del Imperial Remnant AT-RT Driver de Star Wars: The Mandalorian & Grogu. Con detalles de envejecimiento experto, armadura desarrollada específicamente y textura realista, esta figura de 30 cm es una pieza imprescindible para coleccionistas que buscan autenticidad y precisión cinematográfica. Equipada con accesorios temáticos de nieve y armas de combate, representa la sofisticación técnica característica de Hot Toys."
           },
           {
             "t": "notion-bulleted-list",
@@ -24406,14 +24406,14 @@
           }
         ],
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "agotado_r": false,
         "agotado_d": false,
         "added_at": "2026-04-15",
         "content_d": [
           {
             "t": "notion-text",
-            "x": "La edición Deluxe eleva la experiencia coleccionista al incluir el AT-RT totalmente funcional y articulado, transformando esta en una pieza de exhibición épica que recrea la amenaza imperial en toda su escala. Con iluminación LED integrada y más de 10 puntos de articulación, el vehículo se convierte en el complemento definitivo para el figurante, ofreciendo una representación cinematográfica incomparable."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento de esta variante Deluxe: Q5,700. Precio regular (tarjeta): Q6,000.\n\nLa edición Deluxe eleva la experiencia coleccionista al incluir el AT-RT totalmente funcional y articulado, transformando esta en una pieza de exhibición épica que recrea la amenaza imperial en toda su escala. Con iluminación LED integrada y más de 10 puntos de articulación, el vehículo se convierte en el complemento definitivo para el figurante, ofreciendo una representación cinematográfica incomparable."
           },
           {
             "t": "notion-bulleted-list",
@@ -24470,7 +24470,8 @@
           "https://www.sideshow.com/storage/product-images/9153002/hot-toys-star-wars-imperial-remnant-at-rt-driver-and-at-rt-sixth-scale-figure-set-gallery-69dfaacc9e972.jpg",
           "https://www.sideshow.com/storage/product-images/9153002/hot-toys-star-wars-imperial-remnant-at-rt-driver-and-at-rt-sixth-scale-figure-set-gallery-69dfaacd17a47.jpg",
           "https://www.sideshow.com/storage/product-images/9153002/hot-toys-star-wars-imperial-remnant-at-rt-driver-and-at-rt-sixth-scale-figure-set-gallery-69dfaacd912eb.jpg"
-        ]
+        ],
+        "agotado": false
       },
       {
         "id": "lieutenant-starbuck-mntu7wqa",
