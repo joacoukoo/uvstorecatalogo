@@ -43436,6 +43436,53 @@
     "slug": "estatuas",
     "products": [
       {
+        "id": "train-conductor-gojo-satoru-1-6-statue-lumin-studi-myekb9j1",
+        "n": "Train Conductor Gojo Satoru 1:6 Statue – Lumin Studio",
+        "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qF745uxsTcQTJYAOfoik61797688022150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+        "franquicia": "Anime",
+        "marca": "Lumin Studio",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3500",
+        "fotos": [
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/qF745uxsTcQTJYAOfoik61797688022150.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/2tNp7kW38mBJP0tkZJpwM1797688022157.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/nzT3YoZQHRx4prdQuOo241797688022157.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
+          "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/0cPViXO_fwj-zmMt0G-h01797688027838.jpg?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Satoru Gojo de Jujutsu Kaisen caracterizado como conductor de tren, con uniforme y gorra, sobre base temática de estación que incorpora un gato y señal de Shibuya, tal como muestran las fotografías del fabricante."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Dimensiones: 32 × 18 × 19 cm (alto × ancho × profundidad)"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: PU y resina"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q1 2027"
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2027-01-02",
+        "reserva": "700",
+        "entrega": "2027 Q1"
+      },
+      {
         "id": "satoru-gojo-jujutsu-kaisen-statue-floating-light-l-myek6273",
         "n": "Satoru Gojo (Jujutsu Kaisen) Statue – Floating Light × Lue Ying Studio",
         "i": "https://hexapus.oss-us-west-1.aliyuncs.com/upload-assets/32qN12nqnTVD_9wvjViZK1798377802254.webp?x-oss-process=image%2Fresize%2Cm_lfit%2Cw_1000%2Ch_1000",
