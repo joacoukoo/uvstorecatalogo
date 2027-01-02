@@ -13168,7 +13168,7 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Figura de sexta escala del Jetpack Trooper del videojuego Star Wars Jedi: Survivor, los soldados imperiales que persiguen a Cal Kestis. Cabeza con casco nueva, armadura con efecto de desgaste y jetpack magnético con efectos de llamas. Edición limitada a 2,000 unidades."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,755. Precio regular (tarjeta): Q2,900.\n\nFigura de sexta escala del Jetpack Trooper del videojuego Star Wars Jedi: Survivor, los soldados imperiales que persiguen a Cal Kestis. Cabeza con casco nueva, armadura con efecto de desgaste y jetpack magnético con efectos de llamas. Edición limitada a 2,000 unidades."
           },
           {
             "t": "notion-bulleted-list",
@@ -13183,7 +13183,7 @@
             "x": "30 puntos de articulación"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -13216,7 +13216,7 @@
           }
         ],
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
