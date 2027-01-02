@@ -5950,14 +5950,11 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "2900",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
             "t": "notion-text",
-            "x": "Hot Toys | Star Wars: The Clone Wars™ | Escala 1/6 Comandado por elJedi General Plo Koony elClone Commander Wolffe, el104.º Batallón, conocido como el“Wolf Pack”, fue una unidad de élite del Gran Ejército de la República. Tras sufrir grandes pérdidas enAbregado, el batallón abandonó sus marcas color granate y adoptó unapaleta grisen honor a los clones caídos. Para completar la colección del 104.º Batallón,Hot Toyspresenta el104th Battalion “Wolfpack” Clone Trooper™en escala 1/6, inspirado enStar Wars: The Clone Wars. Esta figura de alta precisión recrea con fidelidad elcasco y la armadura gris y blancacon las inconfundibles marcas “Wolf Pack” y efectos de desgaste, e incluyejetpack, armamento y base de exhibición."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,755. Precio regular (tarjeta): Q2,900.\n\nHot Toys | Star Wars: The Clone Wars™ | Escala 1/6 Comandado por elJedi General Plo Koony elClone Commander Wolffe, el104.º Batallón, conocido como el“Wolf Pack”, fue una unidad de élite del Gran Ejército de la República. Tras sufrir grandes pérdidas enAbregado, el batallón abandonó sus marcas color granate y adoptó unapaleta grisen honor a los clones caídos. Para completar la colección del 104.º Batallón,Hot Toyspresenta el104th Battalion “Wolfpack” Clone Trooper™en escala 1/6, inspirado enStar Wars: The Clone Wars. Esta figura de alta precisión recrea con fidelidad elcasco y la armadura gris y blancacon las inconfundibles marcas “Wolf Pack” y efectos de desgaste, e incluyejetpack, armamento y base de exhibición."
           },
           {
             "t": "notion-bulleted-list",
@@ -5980,10 +5977,9 @@
             "x": "Jetpackcon2 efectos de propulsiónrealistas (conimanes)Base de exhibicióncon logo de Star Wars y placa con el nombre del personaje"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914066/hot-toys-star-wars-104th-trooper-sixth-scale-figure-gallery-67698fa152dda.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914066/hot-toys-star-wars-104th-battalion-wolfpack-clone-trooper-sixth-scale-figure-scale-67699229a4842.jpg",
@@ -5994,7 +5990,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914066/hot-toys-star-wars-104th-trooper-sixth-scale-figure-gallery-67698fa3647cd.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914066/hot-toys-star-wars-104th-trooper-sixth-scale-figure-gallery-67698fa3bf8d1.jpg"
         ],
-        "id": "104th-battalion-wolfpack-clone-trooper"
+        "id": "104th-battalion-wolfpack-clone-trooper",
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Clone Commando",
