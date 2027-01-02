@@ -3133,25 +3133,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/boba-fett-quarter-scale-deluxe",
         "marca": "Hot Toys",
         "escala": "1:6 - 45CM",
-        "estado": "Nueva",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "5500",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura coleccionable a escala de cuarto de Boba Fett en versión Deluxe. Presenta una imagen auténtica y detallada de Temuera Morrison como Boba Fett en la serie Star Wars: El Libro de Boba Fett."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q5,225. Precio regular (tarjeta): Q5,500.\n\nDescripción\nFigura coleccionable a escala de cuarto de Boba Fett en versión Deluxe. Presenta una imagen auténtica y detallada de Temuera Morrison como Boba Fett en la serie Star Wars: El Libro de Boba Fett.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -3166,7 +3155,7 @@
             "x": "Puntos de articulación: Más de 30"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Cabeza y Manos"
           },
           {
@@ -3194,7 +3183,7 @@
             "x": "Tres manos gesticulares"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Vestuario y Armadura"
           },
           {
@@ -3230,7 +3219,7 @@
             "x": "Un par de botas negras"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Armas y Accesorios"
           },
           {
@@ -3262,7 +3251,7 @@
             "x": "Un holograma de la nave estelar de Boba Fett"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Diorama y Base"
           },
           {
@@ -3282,7 +3271,7 @@
             "x": "Encendido operado mediante alimentación USB"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características Destacadas"
           },
           {
@@ -3294,10 +3283,9 @@
             "x": "Nota: El cable de conexión USB Micro no está incluido"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/910333/boba-fett_star-wars_gallery_61fdc395460ce.jpg",
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/910333/boba-fett_star-wars_gallery_61fdc3959e00f.jpg",
@@ -3309,7 +3297,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/910333/boba-fett_star-wars_gallery_61fdc397e8cf4.jpg"
         ],
         "id": "boba-fett-quarter-scale-deluxe",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Venom (Let There be Carnage)",
