@@ -38285,22 +38285,13 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "3700",
-        "precio_d": "",
         "reserva": "Q740",
         "entrega": "Noviembre 2026",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de Sexta Escala de Palpatine (Darth Sidious) interpretado por Ian McDiarmid en Star Wars: Episodio III – La venganza de los Sith. Una representación auténtica y detallada del icónico personaje con expresión facial fiel a la pantalla."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,515. Precio regular (tarjeta): Q3,700.\n\nDescripción\nFigura de Sexta Escala de Palpatine (Darth Sidious) interpretado por Ian McDiarmid en Star Wars: Episodio III – La venganza de los Sith. Una representación auténtica y detallada del icónico personaje con expresión facial fiel a la pantalla.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -38315,7 +38306,7 @@
             "x": "Articulación: Más de 30 puntos de articulación"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Cabezas Intercambiables"
           },
           {
@@ -38327,7 +38318,7 @@
             "x": "Una escultura de cabeza de Palpatine con ojos rodantes separados"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Manos Intercambiables"
           },
           {
@@ -38351,7 +38342,7 @@
             "x": "Una mano de gesto"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Vestuario"
           },
           {
@@ -38383,7 +38374,7 @@
             "x": "Botas negras"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Armas y Accesorios"
           },
           {
@@ -38403,7 +38394,7 @@
             "x": "Hoja de sable de luz roja estática acoplable"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Base y Presentación"
           },
           {
@@ -38411,7 +38402,7 @@
             "x": "Base de figura especialmente diseñada con placa de personaje y logotipo de Star Wars"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características Destacadas"
           },
           {
@@ -38428,10 +38419,9 @@
           }
         ],
         "id": "palpatine-darth-sidious",
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914439/other-star-wars-palpatine-sixth-scale-figure-gallery-680fb29cb3537.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914439/other-star-wars-palpatine-sixth-scale-figure-scale-680fb55a07121.jpg",
@@ -38442,7 +38432,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914439/other-star-wars-palpatine-sixth-scale-figure-gallery-680fb29e7cf85.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914439/other-star-wars-palpatine-sixth-scale-figure-gallery-680fb29ee467a.jpg"
         ],
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Range Trooper",
