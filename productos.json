@@ -38172,22 +38172,13 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "3400",
-        "precio_d": "",
         "reserva": "Q680",
         "entrega": "Noviembre 2026",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Imagen auténtica y detallada de Darth Nihilus de Star Wars. Una escultura de cabeza enmascarada recién desarrollada que captura la esencia del Lord Sith."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,230. Precio regular (tarjeta): Q3,400.\n\nDescripción\nImagen auténtica y detallada de Darth Nihilus de Star Wars. Una escultura de cabeza enmascarada recién desarrollada que captura la esencia del Lord Sith.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -38202,7 +38193,7 @@
             "x": "Cuerpo especializado con más de 30 puntos de articulación"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -38267,10 +38258,9 @@
           }
         ],
         "id": "darth-nihilus",
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914472/hot-toys-star-wars-darth-nihilus-sixth-scale-figure-gallery-680fcc914397b.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/914472/hot-toys-star-wars-darth-nihilus-sixth-scale-figure-scale-680fcc9924901.jpg",
@@ -38282,7 +38272,9 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/914472/hot-toys-star-wars-darth-nihilus-sixth-scale-figure-gallery-680fcc945df7d.jpg"
         ],
         "content_ok": true,
-        "agotado": false
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Palpatine (Darth Sidious)",
