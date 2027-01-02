@@ -3566,25 +3566,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/kx-enforcer-droid",
         "marca": "Hot Toys",
         "escala": "1:6 - 36CM",
-        "estado": "Sellado",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "3600",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura coleccionable del Droide Ejecutor KX de Star Wars: El Libro de Boba Fett. Esta réplica premium captura todos los detalles del icónico droide de seguridad con acabados profesionales y tecnología LED integrada."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,420. Precio regular (tarjeta): Q3,600.\n\nDescripción\nFigura coleccionable del Droide Ejecutor KX de Star Wars: El Libro de Boba Fett. Esta réplica premium captura todos los detalles del icónico droide de seguridad con acabados profesionales y tecnología LED integrada.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -3599,7 +3588,7 @@
             "x": "Articulaciones: 30 puntos de articulación"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -3623,7 +3612,7 @@
             "x": "Articulaciones mejoradas en la cintura"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -3647,10 +3636,9 @@
             "x": "Batería incluida (se requieren celdas de botón adicionales)"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/910740/kx-enforcer-droid_star-wars_gallery_623b8d731b095.jpg",
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/910740/kx-enforcer-droid_star-wars_gallery_623b8d7367660.jpg",
@@ -3662,7 +3650,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/910740/kx-enforcer-droid_star-wars_gallery_623b8d75587a4.jpg"
         ],
         "id": "kx-enforcer-droid",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Shadow Trooper",
