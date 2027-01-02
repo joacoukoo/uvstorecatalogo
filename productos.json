@@ -12020,7 +12020,7 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Figura de sexta escala del Artillery Stormtrooper de The Mandalorian, el soldado imperial de artillería con su mortero articulado y mochila militar. Armadura con marcas amarillas y efecto de desgaste."
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q1,900. Precio regular (tarjeta): Q2,000.\n\nFigura de sexta escala del Artillery Stormtrooper de The Mandalorian, el soldado imperial de artillería con su mortero articulado y mochila militar. Armadura con marcas amarillas y efecto de desgaste."
           },
           {
             "t": "notion-bulleted-list",
@@ -12060,7 +12060,7 @@
           }
         ],
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "agotado": false,
         "agotado_r": false,
         "agotado_d": false,
