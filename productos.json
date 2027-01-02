@@ -2414,25 +2414,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/mandalorian-super-commando-captain",
         "marca": "Hot Toys",
         "escala": "1:6 - 31CM",
-        "estado": "Sellado",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "2800",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura de colección del Capitán Super Comando Mandaloriano, personaje de la serie Star Wars: Ahsoka. Esta figura presenta una imagen auténtica y detallada del personaje con efectos de peligro especialmente aplicados en armaduras, armas y accesorios."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,660. Precio regular (tarjeta): Q2,800.\n\nDescripción\nFigura de colección del Capitán Super Comando Mandaloriano, personaje de la serie Star Wars: Ahsoka. Esta figura presenta una imagen auténtica y detallada del personaje con efectos de peligro especialmente aplicados en armaduras, armas y accesorios.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -2447,7 +2436,7 @@
             "x": "Articulación: Más de 30 puntos de articulación"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -2515,7 +2504,7 @@
             "x": "Soporte para figuras especialmente diseñado con placa de nombre de personaje"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -2531,10 +2520,9 @@
             "x": "Función magnética en el propulsor"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913183/mandalorian-super-commando_star-wars_gallery_65e0ac0835657.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/913183/mandalorian-super-commando_star-wars_scale_65e0ae27aad5f.jpg",
@@ -2546,7 +2534,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/913183/mandalorian-super-commando_star-wars_gallery_65e0ac0c53cbf.jpg"
         ],
         "id": "mandalorian-super-commando-captain",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Spider-Man Homemade Suit",
