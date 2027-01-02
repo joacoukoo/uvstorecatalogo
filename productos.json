@@ -43459,17 +43459,101 @@
         "content": [
           {
             "t": "notion-text",
-            "x": "Estatua de Satoru Gojo de Jujutsu Kaisen, elaborada en resina importada y PU. Versión Regular A: traje blanco y base simple. Altura de figura A: 36 cm. Lanzamiento estimado Q2 2027. Escala no anunciada por el fabricante."
+            "x": "Estatua de Satoru Gojo de Jujutsu Kaisen por Floating Light × Lue Ying Studio, realizada en resina importada y PU. Disponible en nueve configuraciones: Regular A/B/C con base sencilla; EX A/B/C con diorama y LED; tres combos, según la opción seleccionada."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Alturas de las figuras A/B/C: 36/36/41 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Diorama EX: 63 × 48 × 38 cm"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Material: resina importada y PU"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Versiones Regular: figura y base simple"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Versiones EX: figura y diorama iluminado"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Combos: contenido específico en cada opción"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Lanzamiento estimado: Q2 2027"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala no anunciada por el fabricante. Fotos de todas las opciones en la galería."
           }
         ],
         "destacado": false,
         "oferta": false,
         "agotado": false,
         "agotado_r": false,
-        "agotado_d": false,
         "added_at": "2027-01-02",
         "reserva": "900",
-        "entrega": "2027 Q2"
+        "entrega": "2027 Q2",
+        "variantes": [
+          {
+            "label": "Regular B",
+            "precio": "4500",
+            "reserva": "900",
+            "detalle": "Traje negro, brazos extendidos, base simple. Altura 36 cm"
+          },
+          {
+            "label": "Regular C",
+            "precio": "4500",
+            "reserva": "900",
+            "detalle": "Traje negro, apunta al cielo, base simple. Altura 41 cm"
+          },
+          {
+            "label": "EX A",
+            "precio": "15800",
+            "reserva": "3160",
+            "detalle": "Traje blanco + diorama LED de 63 × 48 × 38 cm"
+          },
+          {
+            "label": "EX B",
+            "precio": "15800",
+            "reserva": "3160",
+            "detalle": "Traje negro, brazos extendidos + diorama LED de 63 × 48 × 38 cm"
+          },
+          {
+            "label": "EX C",
+            "precio": "15800",
+            "reserva": "3160",
+            "detalle": "Traje negro, apunta al cielo + diorama LED de 63 × 48 × 38 cm"
+          },
+          {
+            "label": "Regular Combo",
+            "precio": "5600",
+            "reserva": "1120",
+            "detalle": "Regular B + busto C"
+          },
+          {
+            "label": "Medium Combo",
+            "precio": "17300",
+            "reserva": "3460",
+            "detalle": "EX B con diorama LED + busto C"
+          },
+          {
+            "label": "Ultimate Combo",
+            "precio": "22000",
+            "reserva": "4400",
+            "detalle": "EX A con diorama LED + Regular B + busto C"
+          }
+        ],
+        "label_base": "Regular A",
+        "detalle_base": "Traje blanco + base simple. Altura 36 cm",
+        "agotado_d": false
       },
       {
         "id": "d-roman-cyberpunk-edgerunners-2-1-6-statue-myd6a485",
