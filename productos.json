@@ -10669,6 +10669,80 @@
     "slug": "hot-toys-pre-ordenes",
     "products": [
       {
+        "id": "haazareth-emerald-avengers-doomsday-mye0whoj",
+        "n": "Haazareth Emerald (Avengers: Doomsday)",
+        "i": "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696b5fe5b.jpg",
+        "franquicia": "Marvel",
+        "marca": "Hot Toys",
+        "escala": "1:6",
+        "disp": "Pre-Orden",
+        "estado": "Nuevo",
+        "precio": "3300",
+        "fotos": [
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696b5fe5b.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-scale-6b186970795c7.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696bcb410.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696c19277.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696c5b7c2.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696c9de58.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696d15f90.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696d89fd5.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696dcc551.jpg",
+          "https://www.sideshow.com/storage/product-images/916375/hot-toys-marvel-haazareth-emerald-sixth-scale-figure-gallery-6b18696e45872.jpg"
+        ],
+        "content": [
+          {
+            "t": "notion-text",
+            "x": "Figura Hot Toys de Haazareth Emerald basada en Avengers: Doomsday. Una de las enigmáticas ejecutoras arcanas de Doctor Doom, con cabeza enmascarada, ojos de movimiento independiente y un detallado atuendo ceremonial verde."
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Escala: 1:6"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Altura: 28,5 cm aproximadamente"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Cabeza enmascarada con ojos de movimiento independiente"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Manos intercambiables"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Capa verde con capucha y alambre integrado, cierres plateados y cadenas metálicas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Túnica, armadura de cuello, cinturón y botas"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Efectos de poder místico verde translúcido para los antebrazos"
+          },
+          {
+            "t": "notion-bulleted-list",
+            "x": "Base temática con logo de Avengers: Doomsday"
+          },
+          {
+            "t": "notion-text",
+            "x": "Edición regular; no incluye el anillo exclusivo de la Special Edition."
+          }
+        ],
+        "destacado": false,
+        "oferta": false,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false,
+        "added_at": "2027-01-02",
+        "reserva": "660",
+        "entrega": "Mar. 2028",
+        "cantidad": "2"
+      },
+      {
         "id": "spider-man-3-my0j1xb6",
         "n": "Spider-Man 3",
         "i": "https://www.sideshow.com/storage/product-images/916392/hot-toys-marvel-spider-man-sixth-scale-figure-gallery-6b2c09ceb3f31.jpg",
