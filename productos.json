@@ -31378,14 +31378,13 @@
         "estado": "Nuevo",
         "disp": "Entrega Inmediata",
         "precio": "3600",
-        "precio_d": "",
         "reserva": "Q720",
         "entrega": "Noviembre 2026",
         "cantidad": "1",
         "content": [
           {
             "t": "notion-text",
-            "x": "Hot Toys – Life-Size Masterpiece Series – The Mandalorian & Grogu Hot Toys presenta aGroguen escala real, inspirado en su aparición enThe Mandalorian & Grogu, capturando toda la ternura y presencia del personaje en una pieza de exhibición única. Con una altura aproximada de 37.5 cm, esta figura life-size ha sido cuidadosamente diseñada para replicar con precisión su apariencia en pantalla. El head sculpt presenta una expresión fiel, con textura de piel detallada y cabello aplicado en fibra para un acabado más realista. El cuerpo, fabricado en vinilo suave, permite cierto nivel de articulación para recrear sus gestos más icónicos. Además, incluye accesorios inspirados en sus momentos más memorables, combinando su lado adorable con su creciente poder dentro del universo Star Wars. Línea:Life-Size Masterpiece Series Fabricante:Hot Toys Tipo:Life-Size Figure Género:Sci-fi / Pop Culture / Action Adventure Afiliación:The Mandalorian Manos intercambiables (3 piezas) Traje Accesorios y equipo"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q3,420. Precio regular (tarjeta): Q3,600.\n\nHot Toys – Life-Size Masterpiece Series – The Mandalorian & Grogu Hot Toys presenta aGroguen escala real, inspirado en su aparición enThe Mandalorian & Grogu, capturando toda la ternura y presencia del personaje en una pieza de exhibición única. Con una altura aproximada de 37.5 cm, esta figura life-size ha sido cuidadosamente diseñada para replicar con precisión su apariencia en pantalla. El head sculpt presenta una expresión fiel, con textura de piel detallada y cabello aplicado en fibra para un acabado más realista. El cuerpo, fabricado en vinilo suave, permite cierto nivel de articulación para recrear sus gestos más icónicos. Además, incluye accesorios inspirados en sus momentos más memorables, combinando su lado adorable con su creciente poder dentro del universo Star Wars. Línea:Life-Size Masterpiece Series Fabricante:Hot Toys Tipo:Life-Size Figure Género:Sci-fi / Pop Culture / Action Adventure Afiliación:The Mandalorian Manos intercambiables (3 piezas) Traje Accesorios y equipo"
           },
           {
             "t": "notion-bulleted-list",
@@ -31409,11 +31408,9 @@
           }
         ],
         "id": "grogu-life-size-2",
-        "precio_orig": "",
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/915301/hot-toys-star-wars-grogu-life-size-figure-gallery-69c159738fda4.jpg",
           "https://www.sideshow.com/cdn-cgi/image/height=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/915301/hot-toys-star-wars-grogu-life-size-figure-scale-69c15b391cece.jpg",
@@ -31424,7 +31421,9 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/915301/hot-toys-star-wars-grogu-life-size-figure-gallery-69c1597539e19.jpg",
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/915301/hot-toys-star-wars-grogu-life-size-figure-gallery-69c159758a950.jpg"
         ],
-        "agotado": false
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Riderman",
