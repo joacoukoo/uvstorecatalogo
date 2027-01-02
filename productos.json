@@ -35163,24 +35163,13 @@
         "marca": "Hot Toys",
         "escala": "1:6 - 70CM",
         "estado": "Nuevo",
-        "disp": "Pre Orden",
+        "disp": "Entrega Inmediata",
         "precio": "4500",
-        "precio_d": "",
-        "reserva": "Q900",
-        "entrega": "Marzo 2027",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Figura coleccionable Galactus Jumbo Sofvi que presenta una imagen auténtica y detallada del personaje de Los Cuatro Fantásticos: Primeros Pasos, con un diseño premium y detalles artesanales de alta calidad."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "Descripción\nFigura coleccionable Galactus Jumbo Sofvi que presenta una imagen auténtica y detallada del personaje de Los Cuatro Fantásticos: Primeros Pasos, con un diseño premium y detalles artesanales de alta calidad.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -35203,7 +35192,7 @@
             "x": "Acabado: Aplicaciones finas de pintura en armaduras con esquema de colores rojo metálico y morado"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -35227,7 +35216,7 @@
             "x": "Silver Surfer"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características de las miniaturas"
           },
           {
@@ -35244,8 +35233,6 @@
           }
         ],
         "id": "galactus",
-        "precio_orig": "",
-        "yt": "",
         "franquicia": "Marvel",
         "destacado": false,
         "oferta": false,
@@ -35259,7 +35246,9 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/9147031/hot-toys-marvel-galactus-jumbo-sofvi-special-edition-collectible-figure-square.jpg"
         ],
         "content_ok": true,
-        "agotado": false
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Iron Man Mark III (Armour Suit Up Version)",
