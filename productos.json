@@ -6289,25 +6289,14 @@
         "l": "https://uv-store-guatemala.super.site/entrega-inmediata/shoretrooper-squad-leader",
         "marca": "Hot Toys",
         "escala": "1:6 - 30CM",
-        "estado": "Exhibido",
+        "estado": "",
         "disp": "Entrega Inmediata",
         "precio": "2500",
-        "precio_d": "",
-        "reserva": "",
-        "entrega": "",
         "cantidad": "1",
         "content": [
           {
-            "t": "notion-heading-2",
-            "x": "Descripción"
-          },
-          {
             "t": "notion-text",
-            "x": "Los Shoretrooper son soldados especializados destinados al cuartel militar imperial ultrasecreto de Scarif, patrullando playas y búnkeres del complejo planetario. Equipados para entornos costeros y operaciones de alta seguridad, representan una variante táctica clave dentro del Ejército Imperial. Sideshow y Hot Toys presentan el Shoretrooper Squad Leader™ en escala 1/6, inspirado en su aparición en Rogue One: A Star Wars Story. Esta figura altamente precisa recrea el casco y la armadura con efectos de desgaste, un uniforme finamente confeccionado, armamento característico y una base de exhibición temática."
-          },
-          {
-            "t": "notion-heading-2",
-            "x": "Especificaciones"
+            "x": "OFERTA STAR WARS: 5% de descuento pagando por transferencia o depósito. Precio con descuento: Q2,375. Precio regular (tarjeta): Q2,500.\n\nDescripción\nLos Shoretrooper son soldados especializados destinados al cuartel militar imperial ultrasecreto de Scarif, patrullando playas y búnkeres del complejo planetario. Equipados para entornos costeros y operaciones de alta seguridad, representan una variante táctica clave dentro del Ejército Imperial. Sideshow y Hot Toys presentan el Shoretrooper Squad Leader™ en escala 1/6, inspirado en su aparición en Rogue One: A Star Wars Story. Esta figura altamente precisa recrea el casco y la armadura con efectos de desgaste, un uniforme finamente confeccionado, armamento característico y una base de exhibición temática.\nEspecificaciones"
           },
           {
             "t": "notion-bulleted-list",
@@ -6322,7 +6311,7 @@
             "x": "Articulación: 30+ puntos"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Incluye"
           },
           {
@@ -6346,7 +6335,7 @@
             "x": "Base de exhibición con logo de Star Wars y placa con el nombre del personaje"
           },
           {
-            "t": "notion-heading-2",
+            "t": "notion-text",
             "x": "Características"
           },
           {
@@ -6382,10 +6371,9 @@
             "x": "Botas blindadas"
           }
         ],
-        "yt": "",
         "franquicia": "Star Wars",
         "destacado": false,
-        "oferta": false,
+        "oferta": true,
         "fotos": [
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/907516/shoretrooper-squad-leader_star-wars_gallery_5ffcab4f40c92.jpg",
           "https://www.sideshow.com/cdn-cgi/image/width=850,quality=90,f=auto/https://www.sideshow.com/storage/product-images/907516/shoretrooper-squad-leader_star-wars_gallery_5ffcab4f88708.jpg",
@@ -6396,7 +6384,10 @@
           "https://www.sideshow.com/cdn-cgi/image/quality=90,f=auto/https://www.sideshow.com/storage/product-images/907516/shoretrooper-squad-leader_star-wars_gallery_5ffcab51135fb.jpg"
         ],
         "id": "shoretrooper-squad-leader",
-        "content_ok": true
+        "content_ok": true,
+        "agotado": false,
+        "agotado_r": false,
+        "agotado_d": false
       },
       {
         "n": "Katsuki Bakugo",
